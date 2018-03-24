@@ -1,6 +1,6 @@
 # Operação Viriato wiki!
 wiki do projecto para fechar todos os serviços não livres que usei durante tempo demais.
 
-* [antigoogle](/wiki/antigoogle.md)
-* [antifacebook](/wiki/antifacebook.md)
+* [antigoogle](/viriato/wiki/antigoogle.md)
+* [antifacebook](/viriato/wiki/antifacebook.md)
 
