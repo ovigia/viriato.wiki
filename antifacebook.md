@@ -1,7 +1,15 @@
 # **~~facebook~~** is evil
 ![](imagens/stopfb.png)
 
-#### **info sobre a verdadeira face do ~~facebook~~**  
+#### **info sobre a verdadeira face do ~~facebook~~**
+
+![](imagens/markz-personalidade.jpeg)
+via [Businessinsider](https://web.archive.org/web/20180325184019/https://www.businessinsider.com/well-these-new-zuckerberg-ims-wont-help-facebooks-privacy-problems-2010-5 "Well, These New Zuckerberg IMs Won't Help Facebook's Privacy Problems") mais info nas quatro entradas do meu antigo blog [Tracebook, Trickbook, Thiefbook ou Facebook? Nascimento de uma fraude com ligações pouco recomendáveis. (IV e última parte)](
+https://ovigia.wordpress.com/2010/03/29/tracebook-trickbook-thiefbook-ou-facebook-nascimento-de-uma-fraude-com-ligacoes-pouco-recomendaveis-iv-e-ultima-parte/)
+
+[Web creator Tim Berners-Lee blasts Facebook, saying it makes his invention easy to ‘weaponize’](https://www.marketwatch.com/story/webs-creator-blasts-the-tech-giants-that-make-his-invention-easy-to-weaponize-2018-03-12)
+
+> “The fact that power is concentrated among so few companies has made it possible to weaponize the web at scale.” ~ Tim Berners-Lee, inventor of the World Wide Web 
 
 [**compilação cronológica de tudo o que está errado com o ~~Facebook~~**](https://np.reddit.com/r/AntiFacebook/wiki/timeline "global")
 
@@ -23,6 +31,15 @@
 	- [Bryan Lunduke - Facebook and Cambridge Analytica: Just the tip of the iceberg](https://www.youtube.com/watch?v=WxIzTUSK2Q4)
 	- [FACEBOOK EXPOSED "YOU'RE BEING PROGRAMMED"](https://www.youtube.com/watch?v=RimJVNSUR-s)
 	- [Do You Have a Facebook?](https://www.youtube.com/watch?v=JotAOgXFxSs)
+	- [Estamos criando uma distopia só para fazer as pessoas clicarem em anúncios](https://www.ted.com/talks/zeynep_tufekci_we_re_building_a_dystopia_just_to_make_people_click_on_ads?language=pt-br&utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare)
+	
+	
+
+* **artigos**
+	- [Ex-Facebook Executive: “You Don’t Realize It But You Are Being Programmed”](
+https://medium.com/@MustaphaItani/ex-facebook-executive-you-dont-realize-it-but-you-are-being-programmed-2b35db8a421)
+	- [Ask Slashdot: Is There a Good Alternative to Facebook?Ask Slashdot: Is There a Good Alternative to Facebook?](
+https://tech.slashdot.org/story/18/03/25/0039218/ask-slashdot-is-there-a-good-alternative-to-facebook)
 	
 	
 	
@@ -33,5 +50,27 @@
 * **como apagar todos os serviços relacionados com o ~~facebook~~**
 
 [And finally follow the the guide how to leave Facebook/WhatsApp/Instagram](https://np.reddit.com/r/AntiFacebook/wiki/guide)
+	1. fazer backup de tudo o que o ~~facebook~~ guardou [ Facebook Settings > General > Download a copy of your Facebook data > Start My Archive](https://www.facebook.com/settings)
+	2. verificar se tem sites que se autenticam usando o ~~facebook~~ [Facebook Settings > Apps](https://www.facebook.com/settings?tab=applications)
+
+* **alternativas**
+
+	- [Stopped to use Facebook & Google. Here's my list of alternatives](
+https://www.reddit.com/r/dropgoogle/comments/86bh6y/stopped_to_use_facebook_google_heres_my_list_of/)
+	- [All the URLs you need to block to *actually* stop using Facebook](
+https://qz.com/1234502/how-to-block-facebook-all-the-urls-you-need-to-block-to-actually-stop-using-facebook/)
+ 	- [Think Like the Internet – or How to Fight Facebook, and Win](
+https://blogg.forteller.net/2011/think-internet/)
+	- 
+
+
+
+
+
+
+
+
+
+
 
 
