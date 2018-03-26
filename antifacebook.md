@@ -38,8 +38,9 @@ https://ovigia.wordpress.com/2010/03/29/tracebook-trickbook-thiefbook-ou-faceboo
 * **artigos**
 	- [Ex-Facebook Executive: “You Don’t Realize It But You Are Being Programmed”](
 https://medium.com/@MustaphaItani/ex-facebook-executive-you-dont-realize-it-but-you-are-being-programmed-2b35db8a421)
-	- [Ask Slashdot: Is There a Good Alternative to Facebook?Ask Slashdot: Is There a Good Alternative to Facebook?](
-https://tech.slashdot.org/story/18/03/25/0039218/ask-slashdot-is-there-a-good-alternative-to-facebook)
+    - [Facebook Says It Is Deleting Accounts at the Direction of the U.S. and Israeli Governments](https://theintercept.com/2017/12/30/facebook-says-it-is-deleting-accounts-at-the-direction-of-the-u-s-and-israeli-governments/)
+    - [Facebook guarda histórico de chamadas e mensagens dos utilizadores](https://zap.aeiou.pt/facebook-historico-chamadas-mensagens-196766)
+    - [Facebook scraped call, text message data for years from Android phones [Updated]](https://arstechnica.com/information-technology/2018/03/facebook-scraped-call-text-message-data-for-years-from-android-phones/)
 	
 	
 	
@@ -50,8 +51,9 @@ https://tech.slashdot.org/story/18/03/25/0039218/ask-slashdot-is-there-a-good-al
 * **como apagar todos os serviços relacionados com o ~~facebook~~**
 
 [And finally follow the the guide how to leave Facebook/WhatsApp/Instagram](https://np.reddit.com/r/AntiFacebook/wiki/guide)
-	1. fazer backup de tudo o que o ~~facebook~~ guardou [ Facebook Settings > General > Download a copy of your Facebook data > Start My Archive](https://www.facebook.com/settings)
-	2. verificar se tem sites que se autenticam usando o ~~facebook~~ [Facebook Settings > Apps](https://www.facebook.com/settings?tab=applications)
+
+1. fazer backup de tudo o que o ~~facebook~~ guardou [ Facebook Settings > General > Download a copy of your Facebook data > Start My Archive](https://www.facebook.com/settings)
+2. verificar se tem sites que se autenticam usando o ~~facebook~~ [Facebook Settings > Apps](https://www.facebook.com/settings?tab=applications)
 
 * **alternativas**
 
@@ -61,7 +63,8 @@ https://www.reddit.com/r/dropgoogle/comments/86bh6y/stopped_to_use_facebook_goog
 https://qz.com/1234502/how-to-block-facebook-all-the-urls-you-need-to-block-to-actually-stop-using-facebook/)
  	- [Think Like the Internet – or How to Fight Facebook, and Win](
 https://blogg.forteller.net/2011/think-internet/)
-	- 
+	- [Ask Slashdot: Is There a Good Alternative to Facebook?](
+https://tech.slashdot.org/story/18/03/25/0039218/ask-slashdot-is-there-a-good-alternative-to-facebook)
 
 
 
