@@ -48,13 +48,16 @@ https://medium.com/@MustaphaItani/ex-facebook-executive-you-dont-realize-it-but-
 
 	[Check the list of Scientific Papers/Reports about the Facebook Problems](https://np.reddit.com/r/AntiFacebook/wiki/papers)
 
-* **como apagar todos os serviços relacionados com o ~~facebook~~**
+* **guia passo a passo para apagar todos os serviços relacionados com o ~~facebook~~**
 
 [And finally follow the the guide how to leave Facebook/WhatsApp/Instagram](https://np.reddit.com/r/AntiFacebook/wiki/guide)
 
+por forma a informar quem o segue, família e amigos, que vai apagar a sua conta e serviços deve seguir estas 3 estapas:
+
 1. fazer backup de tudo o que o ~~facebook~~ guardou [ Facebook Settings > General > Download a copy of your Facebook data > Start My Archive](https://www.facebook.com/settings)
 2. verificar se tem sites que se autenticam usando o ~~facebook~~ [Facebook Settings > Apps](https://www.facebook.com/settings?tab=applications)
-3. 
+3. remover todos os serviços/aplicações relacionado com o ~~facebook~~ (Facebook Messenger, Instagram, Facebook Moments and Facebook Home) bem como o Facebook Integration se estiver instalado no seu tablet ou telemóvel.
+4. a partir deste momento use apenas o ~~facebook~~ de preferência num outro browser ou perfil (o Firefox permite criar diferentes perfis ou até containers) e fixe uma entrada onde explica as suas razões, pede o favor dos seus seguidores não colocarem mais informação sobre si nas páginas destes e indica contactos (email, novas redes sociais abertas e livres como Mastodon, Minds, Steemit, Friendica, Diaspora, GNU Social bem como contactos para instant messaging que use o protocolo Jabber ou Matrix/Riot entre outros)
 
 * **alternativas**
 
