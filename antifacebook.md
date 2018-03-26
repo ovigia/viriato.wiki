@@ -54,17 +54,22 @@ https://medium.com/@MustaphaItani/ex-facebook-executive-you-dont-realize-it-but-
 
 1. fazer backup de tudo o que o ~~facebook~~ guardou [ Facebook Settings > General > Download a copy of your Facebook data > Start My Archive](https://www.facebook.com/settings)
 2. verificar se tem sites que se autenticam usando o ~~facebook~~ [Facebook Settings > Apps](https://www.facebook.com/settings?tab=applications)
+3. 
 
 * **alternativas**
 
-	- [Stopped to use Facebook & Google. Here's my list of alternatives](
+    - [prismBreak](https://prism-break.org/en/all/#social-networks)
+    - [privacy tools io](https://www.privacytools.io/)
+
+	    - [Stopped to use Facebook & Google. Here's my list of alternatives](
 https://www.reddit.com/r/dropgoogle/comments/86bh6y/stopped_to_use_facebook_google_heres_my_list_of/)
-	- [All the URLs you need to block to *actually* stop using Facebook](
+	    - [All the URLs you need to block to *actually* stop using Facebook](
 https://qz.com/1234502/how-to-block-facebook-all-the-urls-you-need-to-block-to-actually-stop-using-facebook/)
- 	- [Think Like the Internet – or How to Fight Facebook, and Win](
+ 	    - [Think Like the Internet – or How to Fight Facebook, and Win](
 https://blogg.forteller.net/2011/think-internet/)
-	- [Ask Slashdot: Is There a Good Alternative to Facebook?](
+	    - [Ask Slashdot: Is There a Good Alternative to Facebook?](
 https://tech.slashdot.org/story/18/03/25/0039218/ask-slashdot-is-there-a-good-alternative-to-facebook)
+        - [How Minds.com Protects Your Privacy](https://www.minds.com/blog/view/823256224013205504?__e_ct_guid=458257310154756096&campaign=announcement-22-03-18&validator=093e98a119d251a2ee90ee2d280944954a67d4c8)
 
 
 
