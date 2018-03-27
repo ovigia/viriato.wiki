@@ -80,9 +80,14 @@ nesta etapa ainda está no ~~facebook~~, tendo já indicado quando irá apagar o
 
 por exemplo caso alguém o contacte via ~~facebook messenger~~, indique que já não usa esse serviço, indique o novo e como usar, por exemplo [XMPP/Jabber](https://www.reddit.com/r/AntiFacebook/wiki/guide#wiki_chat_-_xmpp.2Fjabber).
 
+ao mesmo tempo vá colocando entradas na sua feed mostrando as razões que levam ao seu abandono, aumentando assim a probabilidade de amigos e familiares também deixarem esta rede perniciosa.
 
+após duas a três semanas envie um email e coloque nova entrada com a mensagem acima indicando que está na hora de abandonar o ~~facebook~~
 
+**etapa 3/3** - apagar perfil
 
+1. por forma a apagar definitivamente o perfil e serviços, dirija-se a este endereço [~~facebook~~](https://www.facebook.com/help/delete_account)
+2. 
 
 
 * **alternativas**
