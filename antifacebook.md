@@ -78,7 +78,7 @@ pode-se também editar a imagem de perfil e colocar a mensagem uma vez que a ima
 
 nesta etapa ainda está no ~~facebook~~, tendo já indicado quando irá apagar o perfil, o objectivo é continuar a informar, disseminar novos serviços e explicar como estes funcionam.
 
-por exemplo caso alguém o contacte via ~~facebook messenger~~, indique que já não usa esse serviço e indique o novo e como usar, por exemplo XMPP/Jabber.
+por exemplo caso alguém o contacte via ~~facebook messenger~~, indique que já não usa esse serviço, indique o novo e como usar, por exemplo [XMPP/Jabber](https://www.reddit.com/r/AntiFacebook/wiki/guide#wiki_chat_-_xmpp.2Fjabber).
 
 
 
