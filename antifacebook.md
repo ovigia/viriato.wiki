@@ -54,6 +54,8 @@ https://medium.com/@MustaphaItani/ex-facebook-executive-you-dont-realize-it-but-
 
 por forma a informar quem o segue, família e amigos, que vai apagar a sua conta e serviços deve seguir estas 3 estapas:
 
+**etapa 1/3** - antes de apagar a conta e serviços
+
 1. fazer backup de tudo o que o ~~facebook~~ guardou [ Facebook Settings > General > Download a copy of your Facebook data > Start My Archive](https://www.facebook.com/settings)
 2. verificar se tem sites que se autenticam usando o ~~facebook~~ [Facebook Settings > Apps](https://www.facebook.com/settings?tab=applications)
 3. remover todos os serviços/aplicações relacionados com o ~~facebook~~ (Facebook Messenger, Instagram, Facebook Moments and Facebook Home) bem como o Facebook Integration se estiver instalado no seu tablet ou telemóvel.
@@ -65,9 +67,23 @@ exemplo de como informar familiares e amigos que vai fechar o ~~facebook~~
 >Olá a todos,  
 Deixarei de estar presente nesta rede social a partir da \<inserir data\> uma vez que pretendo apagar o meu perfil pelas razões que a seguir cito.  
 Estarei contactável através do meu telemóvel habitual bem como do eu@email.com, através das aplicações de conversação, audio e vídeo eu@jabber.org, eu@riot eu@signal eu@retroshare bem como das redes eu@mastodon eu@minds eu @steemit eu@friendica.  
-Por pavor não coloquem nos vossos perfis informação que me diga respeito, incluindo conversas ou fotos.
-Agradeço que respeitem a minha privacidade,
-Obrigado, 
+Por pavor não coloquem nos vossos perfis informação que me diga respeito, incluindo conversas ou fotos.  
+Agradeço que respeitem a minha privacidade,  
+Obrigado,  
+
+
+pode-se também editar a imagem de perfil e colocar a mensagem uma vez que a imagem é sempre pública.
+
+**etapa 2/3** - fazendo a ponte entre o antigo serviço e os novos
+
+nesta etapa ainda está no ~~facebook~~, tendo já indicado quando irá apagar o perfil, o objectivo é continuar a informar, disseminar novos serviços e explicar como estes funcionam.
+
+por exemplo caso alguém o contacte via ~~facebook messenger~~, indique que já não usa esse serviço e indique o novo e como usar, por exemplo XMPP/Jabber.
+
+
+
+
+
 
 * **alternativas**
 
