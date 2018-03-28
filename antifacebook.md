@@ -109,3 +109,14 @@ https://blogg.forteller.net/2011/think-internet/)
 	  	- [Ask Slashdot: Is There a Good Alternative to Facebook?](
 https://tech.slashdot.org/story/18/03/25/0039218/ask-slashdot-is-there-a-good-alternative-to-facebook)
        	- [How Minds.com Protects Your Privacy](https://www.minds.com/blog/view/823256224013205504?__e_ct_guid=458257310154756096&campaign=announcement-22-03-18&validator=093e98a119d251a2ee90ee2d280944954a67d4c8)
+
+
+### aplicações
+	
+- [gajim](https://gajim.org/index.php?lang=en)
+- [conversations](https://conversations.im/)
+- [xabber](https://www.xabber.com/)
+- [pidgin](https://pidgin.im/)
+- [psi+](https://psi-plus.com/)
+- [bitlbee](https://www.bitlbee.org/main.php/news.r.html)
+- [mudar](http://cybione.org/~irssi-xmpp/)
