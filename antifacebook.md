@@ -96,6 +96,9 @@ após duas a três semanas envie um email e coloque nova entrada com a mensagem 
 	- [prismBreak](https://prism-break.org/en/all/#social-networks)
 	- [privacy tools io](https://www.privacytools.io/)
 
+        - [Have you considered the alternative?](https://homebrewserver.club/have-you-considered-the-alternative.html)
+        -[Picking and setting up modern XMPP clients](https://homebrewserver.club//picking-modern-xmpp-clients.html)
+
 		- [Stopped to use Facebook & Google. Here's my list of alternatives](
 https://www.reddit.com/r/dropgoogle/comments/86bh6y/stopped_to_use_facebook_google_heres_my_list_of/)
 	 	- [All the URLs you need to block to *actually* stop using Facebook](
