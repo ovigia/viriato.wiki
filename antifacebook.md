@@ -97,6 +97,7 @@ após duas a três semanas envie um email e coloque nova entrada com a mensagem 
 	- [privacy tools io](https://www.privacytools.io/)
 
         - [Have you considered the alternative?](https://homebrewserver.club/have-you-considered-the-alternative.html)
+       
         -[Picking and setting up modern XMPP clients](https://homebrewserver.club//picking-modern-xmpp-clients.html)
 
 		- [Stopped to use Facebook & Google. Here's my list of alternatives](
