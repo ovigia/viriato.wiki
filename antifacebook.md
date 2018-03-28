@@ -91,29 +91,3 @@ após duas a três semanas envie um email e coloque nova entrada com a mensagem 
 3. para remover o serviço ~~whatsapp~~, no seu telemóvel vá a [Menu->Definições->Conta->Apagar Conta (colocar o seu número de telemóvel na forma internacional +3519xxxxxxxx) e toque em Apagar a Conta](https://www.whatsapp.com/faq/en/android/21119703)
 4. para remover o serviço ~~instagram~~, no browser (Firefox) [entre nesta página](https://instagram.com/accounts/remove/request/permanent/), no menu seleccionar uma opção no "porque estás a eliminar a tua conta", colocar novamente a password e clicar no [ELIMINAR PERMANENTEMENTE A MINHA CONTA](https://help.instagram.com/370452623149242)
 
-* **alternativas**
-
-  - [prismBreak](https://prism-break.org/en/all/#social-networks)  
-  - [privacy tools io](https://www.privacytools.io/)
-
-	    - [Stopped to use Facebook & Google. Here's my list of alternatives](
-https://www.reddit.com/r/dropgoogle/comments/86bh6y/stopped_to_use_facebook_google_heres_my_list_of/)
-	    - [All the URLs you need to block to *actually* stop using Facebook](
-https://qz.com/1234502/how-to-block-facebook-all-the-urls-you-need-to-block-to-actually-stop-using-facebook/)
- 	    - [Think Like the Internet – or How to Fight Facebook, and Win](
-https://blogg.forteller.net/2011/think-internet/)
-	    - [Ask Slashdot: Is There a Good Alternative to Facebook?](
-https://tech.slashdot.org/story/18/03/25/0039218/ask-slashdot-is-there-a-good-alternative-to-facebook)
-        - [How Minds.com Protects Your Privacy](https://www.minds.com/blog/view/823256224013205504?__e_ct_guid=458257310154756096&campaign=announcement-22-03-18&validator=093e98a119d251a2ee90ee2d280944954a67d4c8)
-
-
-
-
-
-
-
-
-
-
-
-
