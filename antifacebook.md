@@ -93,7 +93,7 @@ após duas a três semanas envie um email e coloque nova entrada com a mensagem 
 
 * **alternativas**
 
-    - [prismBreak](https://prism-break.org/en/all/#social-networks)
+    - [prismBreak](https://prism-break.org/en/all/#social-networks)  
     - [privacy tools io](https://www.privacytools.io/)
 
 	    - [Stopped to use Facebook & Google. Here's my list of alternatives](
