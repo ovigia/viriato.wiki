@@ -90,6 +90,7 @@ após duas a três semanas envie um email e coloque nova entrada com a mensagem 
 2. após efectuar o pedido de remoção do perfil **NÃO VOLTE A ACEDER AO** ~~facebook~~ uma vez que caso o faça este faz um reset ao pedido, anulando-o.
 3. para remover o serviço ~~whatsapp~~, no seu telemóvel vá a [Menu->Definições->Conta->Apagar Conta (colocar o seu número de telemóvel na forma internacional +3519xxxxxxxx) e toque em Apagar a Conta](https://www.whatsapp.com/faq/en/android/21119703)
 4. para remover o serviço ~~instagram~~, no browser (Firefox) [entre nesta página](https://instagram.com/accounts/remove/request/permanent/), no menu seleccionar uma opção no "porque estás a eliminar a tua conta", colocar novamente a password e clicar no ELIMINAR PERMANENTEMENTE A MINHA CONTA
+
 ![](imagens/removidoInstagram.jpg)
 
 
