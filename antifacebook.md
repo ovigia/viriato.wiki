@@ -88,7 +88,7 @@ após duas a três semanas envie um email e coloque nova entrada com a mensagem 
 
 1. por forma a apagar definitivamente o perfil e serviços, dirija-se a este endereço [facebook](https://www.facebook.com/help/delete_account)
 2. após efectuar o pedido de remoção do perfil **NÃO VOLTE A ACEDER AO** ~~facebook~~ uma vez que caso o faça este faz um reset ao pedido, anulando-o.
-3. para remover o serviço ~~whatsapp~~, no seu telemóvel vá a [MENU->DEFINIÇÕES->CONTA->APAGAR CONTA (colocar o seu número de telemóvel na forma internacional +3519xxxxxxxx) E CARREGUE EM APAGAR ACONTA](https://www.whatsapp.com/faq/en/android/21119703)
+3. para remover o serviço ~~whatsapp~~, no seu telemóvel vá a [Menu->Definições->Conta->Apagar Conta (colocar o seu número de telemóvel na forma internacional +3519xxxxxxxx) e toque em Apagar a Conta](https://www.whatsapp.com/faq/en/android/21119703)
 
 
 * **alternativas**
