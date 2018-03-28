@@ -92,9 +92,8 @@ após duas a três semanas envie um email e coloque nova entrada com a mensagem 
 4. para remover o serviço ~~instagram~~, no browser (Firefox) [entre nesta página](https://instagram.com/accounts/remove/request/permanent/), no menu seleccionar uma opção no "porque estás a eliminar a tua conta", colocar novamente a password e clicar no [ELIMINAR PERMANENTEMENTE A MINHA CONTA](https://help.instagram.com/370452623149242)
 
 * **alternativas**
-
-    - [prismBreak](https://prism-break.org/en/all/#social-networks)  
-    - [privacy tools io](https://www.privacytools.io/)
+[prismBreak](https://prism-break.org/en/all/#social-networks)  
+[privacy tools io](https://www.privacytools.io/)
 
 	    - [Stopped to use Facebook & Google. Here's my list of alternatives](
 https://www.reddit.com/r/dropgoogle/comments/86bh6y/stopped_to_use_facebook_google_heres_my_list_of/)
