@@ -2,9 +2,9 @@
 ![](imagens/stopfb.png)
 
 ## Indíce
- 1. [info sobre a verdadeira face do ~~facebook~~](#info-sobre-a-verdadeira-face-do~~facebook~~)
+ 1. [info sobre a verdadeira face do ~~facebook~~](#info-sobre-a-verdadeira-face-do-facebook)
  2. [guia passo a passo para apagar todos os serviços relacionados com o facebook](#guia-passo-a-passo-para-apagar-todos-os-serviços-relacionados-com-o-facebook)
- 3. [alternativas ao ~~facebook~~](#alternativas-ao-~~facebook~~)
+ 3. [alternativas ao ~~facebook~~](#alternativas-ao-facebook)
  	- [redes e protocolos](#redes-e-protocolos)
  	- [aplicações](#aplicações)
  	- [redes sociais](#redes-sociais)
