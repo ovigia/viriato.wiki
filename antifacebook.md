@@ -1,7 +1,15 @@
 # **~~facebook~~** is evil
 ![](imagens/stopfb.png)
 
-#### **info sobre a verdadeira face do ~~facebook~~**
+## Indíce
+ 1. [info sobre a verdadeira face do ~~facebook~~](#info sobre a verdadeira face do ~~facebook~~)
+ 2. [guia passo a passo para apagar todos os serviços relacionados com o facebook](#guia passo a passo para apagar todos os serviços relacionados com o facebook)
+ 3. [alternativas ao ~~facebook~~](#alternativas ao ~~facebook~~)
+ 	- [redes e protocolos](#redes e protocolos)
+ 	- [aplicações](#aplicações)
+ 	- [redes sociais](#redes sociais)
+
+#### info sobre a verdadeira face do ~~facebook~~
 
 ![](imagens/markz-personalidade.jpeg)
 via [Businessinsider](https://web.archive.org/web/20180325184019/https://www.businessinsider.com/well-these-new-zuckerberg-ims-wont-help-facebooks-privacy-problems-2010-5 "Well, These New Zuckerberg IMs Won't Help Facebook's Privacy Problems") mais info nas quatro entradas do meu antigo blog [Tracebook, Trickbook, Thiefbook ou Facebook? Nascimento de uma fraude com ligações pouco recomendáveis. (IV e última parte)](
@@ -11,18 +19,17 @@ https://ovigia.wordpress.com/2010/03/29/tracebook-trickbook-thiefbook-ou-faceboo
 
 > “The fact that power is concentrated among so few companies has made it possible to weaponize the web at scale.” ~ Tim Berners-Lee, inventor of the World Wide Web 
 
-[**compilação cronológica de tudo o que está errado com o ~~facebook~~**](https://np.reddit.com/r/AntiFacebook/wiki/timeline "global")
-
+* [**compilação cronológica de tudo o que está errado com o ~~facebook~~**](https://np.reddit.com/r/AntiFacebook/wiki/timeline "global")
 * [censura](https://np.reddit.com/r/AntiFacebook/search?q=flair%3A%27Censorship%27&restrict_sr=on&sort=new&t=all)
 * [modelo de negócio](https://np.reddit.com/r/AntiFacebook/search?q=flair%3A%27Business+Model%27&restrict_sr=on&sort=new&t=all)
 * [vigilância](https://np.reddit.com/r/AntiFacebook/search?q=flair%3A%27Surveillance%27&restrict_sr=on&sort=new&t=all)
 * [privacidade](https://np.reddit.com/r/AntiFacebook/search?q=flair%3A%27Privacy%27&restrict_sr=on&sort=new&t=all)
 * [net neutrality](https://np.reddit.com/r/AntiFacebook/search?q=flair%3A%27Net+Neutrality%27&restrict_sr=on&sort=new&t=all)
 
-**[collection of videos about the problems of ~~facebook~~](https://np.reddit.com/r/AntiFacebook/wiki/videos)**
+
 
 * **documentários**
-
+	- **[collection of videos about the problems of ~~facebook~~](https://np.reddit.com/r/AntiFacebook/wiki/videos)**
 	- [Facebookistan](http://facebookistan.org/)
 	- [Facebook: Cracking the code](http://thoughtmaybe.com/facebook-cracking-the-code/)
 
@@ -33,14 +40,13 @@ https://ovigia.wordpress.com/2010/03/29/tracebook-trickbook-thiefbook-ou-faceboo
 	- [Do You Have a Facebook?](https://www.youtube.com/watch?v=JotAOgXFxSs)
 	- [Estamos criando uma distopia só para fazer as pessoas clicarem em anúncios](https://www.ted.com/talks/zeynep_tufekci_we_re_building_a_dystopia_just_to_make_people_click_on_ads?language=pt-br&utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare)
 	
-	
-
 * **artigos**
 	- [Ex-Facebook Executive: “You Don’t Realize It But You Are Being Programmed”](
 https://medium.com/@MustaphaItani/ex-facebook-executive-you-dont-realize-it-but-you-are-being-programmed-2b35db8a421)
     - [Facebook Says It Is Deleting Accounts at the Direction of the U.S. and Israeli Governments](https://theintercept.com/2017/12/30/facebook-says-it-is-deleting-accounts-at-the-direction-of-the-u-s-and-israeli-governments/)
     - [Facebook guarda histórico de chamadas e mensagens dos utilizadores](https://zap.aeiou.pt/facebook-historico-chamadas-mensagens-196766)
     - [Facebook scraped call, text message data for years from Android phones [Updated]](https://arstechnica.com/information-technology/2018/03/facebook-scraped-call-text-message-data-for-years-from-android-phones/)
+    - [Redes sociais. O Facebook pode custar vidas — e então? “Nós ligamos as pessoas. Ponto final”](https://www.publico.pt/2018/03/30/tecnologia/noticia/executivo-do-facebook-defende-rede-social-mesmo-que-esta-possa-ser-usada-para-tirar-vidas-1808591)
 	
 	
 	
@@ -111,12 +117,43 @@ https://tech.slashdot.org/story/18/03/25/0039218/ask-slashdot-is-there-a-good-al
        	- [How Minds.com Protects Your Privacy](https://www.minds.com/blog/view/823256224013205504?__e_ct_guid=458257310154756096&campaign=announcement-22-03-18&validator=093e98a119d251a2ee90ee2d280944954a67d4c8)
 
 
-### aplicações
-	
+### alternativas ao ~~facebook~~
+
+#### redes e protocolos
+sobre este tema haveria muito que escrever, deixo apenas a seguinte informação tendo em conta que na realidades as coisas são um pouco diferentes na mistura de redes e protocolos.
+
+para conversação tipo ~~whatsapp~~, ~~facebook messenger~~ escolhi dois tipos de redes/protocolos o [**XMPP**](https://en.wikipedia.org/wiki/XMPP) o standard de facto para este tipo de _instant messaging_ que foi usado quer pela ~~google~~ quer pelo ~~facebook~~ que o abandonaram depois para criarem protocolos fechados que não comunicam entre si e o novo [**matrix**](https://en.wikipedia.org/wiki/Matrix_(communication_protocol))
+
+as minhas escolhas:
+* [Movim](https://en.wikipedia.org/wiki/Movim) que usa o XMPP
+* [Riot](https://about.riot.im/what-is-riot/) que usa o matrix
+
+
+#### redes sociais
+aqui o mais importante é separar as baseadas em tecnologia [**blockchain**](https://en.wikipedia.org/wiki/Blockchain) a mesma usada nas bitcoins e afins e as federadas que permitem a interligação entre elas usando diferentes instãncias/pods, tal como o email que habitualmente usamos que independentemente do domínio a que pertence comunica com os outros todos, um endereço do gmail comunica com um do sapo, netcabo etc.
+
+as minhas escolhas:
+
+* [Mastodon](https://en.wikipedia.org/wiki/Mastodon_(software))
+* [Minds!](https://en.wikipedia.org/wiki/Minds)
+* [Friendica](https://en.wikipedia.org/wiki/Friendica)
+* [Diaspora*](https://en.wikipedia.org/wiki/Diaspora_(software))
+
+#### aplicações
+
 - [gajim](https://gajim.org/index.php?lang=en)
 - [conversations](https://conversations.im/)
 - [xabber](https://www.xabber.com/)
 - [pidgin](https://pidgin.im/)
 - [psi+](https://psi-plus.com/)
 - [bitlbee](https://www.bitlbee.org/main.php/news.r.html)
-- [mudar](http://cybione.org/~irssi-xmpp/)
+- [irssi](https://irssi.org//)
+- [weechat](https://en.wikipedia.org/wiki/WeeChat) IRC
+
+
+
+
+
+
+
+
