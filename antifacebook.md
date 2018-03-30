@@ -69,15 +69,19 @@ por forma a informar quem o segue, família e amigos, que vai apagar a sua conta
 exemplo de como informar familiares e amigos que vai fechar o ~~facebook~~  
 [Get your loved ones off Facebook](http://www.salimvirani.com/facebook/)
 
->Olá a todos,  
-Deixarei de estar presente nesta rede social a partir da \<inserir data\> uma vez que pretendo apagar o meu perfil pelas razões que a seguir cito.  
-Estarei contactável através do meu telemóvel habitual bem como do eu@email.com, através das aplicações de conversação, audio e vídeo eu@jabber.org, eu@riot eu@signal eu@retroshare bem como das redes eu@mastodon eu@minds eu @steemit eu@friendica.  
+>Olá a todos,
+
+Deixarei de estar presente nesta rede social a partir da \<inserir data\> uma vez que pretendo apagar o meu perfil pelas razões que a seguir cito.
+
+Estarei contactável através do meu telemóvel habitual bem como do eu@email.com, através das aplicações de conversação, audio e vídeo eu@jabber.org, eu@riot eu@signal eu@retroshare bem como das redes eu@mastodon eu@minds eu @steemit eu@friendica.
+
 Por pavor não coloquem nos vossos perfis informação que me diga respeito, incluindo conversas ou fotos.  
-Agradeço que respeitem a minha privacidade,  
+Agradeço que respeitem a minha privacidade,
+
 Obrigado,  
 
 
-pode-se também editar a imagem de perfil e colocar a mensagem uma vez que a imagem é sempre pública.
+**_pode-se também editar a imagem de perfil e colocar a mensagem uma vez que a imagem é sempre pública._**
 
 **etapa 2/3** - fazendo a ponte entre o antigo serviço e os novos
 
