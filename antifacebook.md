@@ -152,6 +152,7 @@ as minhas escolhas:
 - [bitlbee](https://www.bitlbee.org/main.php/news.r.html)
 - [irssi](https://irssi.org//)
 - [weechat](https://en.wikipedia.org/wiki/WeeChat) IRC
+- [Retroshare](https://en.wikipedia.org/wiki/RetroShare)
 
 
 
