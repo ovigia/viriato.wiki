@@ -54,7 +54,7 @@ https://medium.com/@MustaphaItani/ex-facebook-executive-you-dont-realize-it-but-
 
 	[Check the list of Scientific Papers/Reports about the Facebook Problems](https://np.reddit.com/r/AntiFacebook/wiki/papers)
 
-* **guia passo a passo para apagar todos os serviços relacionados com o ~~facebook~~**
+### guia passo a passo para apagar todos os serviços relacionados com o ~~facebook~~
 
 [And finally follow the the guide how to leave Facebook/WhatsApp/Instagram](https://np.reddit.com/r/AntiFacebook/wiki/guide)
 
