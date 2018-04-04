@@ -48,6 +48,7 @@ https://medium.com/@MustaphaItani/ex-facebook-executive-you-dont-realize-it-but-
     - [Facebook scraped call, text message data for years from Android phones [Updated]](https://arstechnica.com/information-technology/2018/03/facebook-scraped-call-text-message-data-for-years-from-android-phones/)
     - [Redes sociais. O Facebook pode custar vidas — e então? “Nós ligamos as pessoas. Ponto final”](https://www.publico.pt/2018/03/30/tecnologia/noticia/executivo-do-facebook-defende-rede-social-mesmo-que-esta-possa-ser-usada-para-tirar-vidas-1808591)
     - [Facebook and Cambridge Analytica - Schneier on Security](https://www.schneier.com/blog/archives/2018/03/facebook_and_ca.html)
+    - [Facebook Scans What You Send Other People on Messenger App](https://www.bloomberg.com/news/articles/2018-04-04/facebook-scans-what-you-send-to-other-people-on-messenger-app)
 
 * **estudos**
 
