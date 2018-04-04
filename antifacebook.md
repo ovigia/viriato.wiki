@@ -19,6 +19,8 @@ https://ovigia.wordpress.com/2010/03/29/tracebook-trickbook-thiefbook-ou-faceboo
 
 > “The fact that power is concentrated among so few companies has made it possible to weaponize the web at scale.” ~ Tim Berners-Lee, inventor of the World Wide Web 
 
+> “It’s addictive, it’s not good for you and there’s outside forces trying to manipulate you to use it.” ~ Salesforce CEO Marc Benioff
+
 * [**compilação cronológica de tudo o que está errado com o ~~facebook~~**](https://np.reddit.com/r/AntiFacebook/wiki/timeline "global")
 * [censura](https://np.reddit.com/r/AntiFacebook/search?q=flair%3A%27Censorship%27&restrict_sr=on&sort=new&t=all)
 * [modelo de negócio](https://np.reddit.com/r/AntiFacebook/search?q=flair%3A%27Business+Model%27&restrict_sr=on&sort=new&t=all)
