@@ -5,5 +5,5 @@ Página dedicada ao unlock e uso de ROMs Android sem qualquer aplicação ~~goog
 - [Objectivo](#Objectivo)
 - [Links](#Links)
 - [Tools](#Tools)
-- [Unlock](#Executar Unlock)
-- [ROMs](#Instalar ROM)
+- [Unlock](#Executar_Unlock)
+- [ROMs](#Instalar_ROM)
