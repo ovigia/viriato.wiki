@@ -19,6 +19,8 @@ https://ovigia.wordpress.com/2010/03/29/tracebook-trickbook-thiefbook-ou-faceboo
 
 > “The fact that power is concentrated among so few companies has made it possible to weaponize the web at scale.” ~ Tim Berners-Lee, inventor of the World Wide Web 
 
+> “It’s addictive, it’s not good for you and there’s outside forces trying to manipulate you to use it.” ~ Salesforce CEO Marc Benioff
+
 * [**compilação cronológica de tudo o que está errado com o ~~facebook~~**](https://np.reddit.com/r/AntiFacebook/wiki/timeline "global")
 * [censura](https://np.reddit.com/r/AntiFacebook/search?q=flair%3A%27Censorship%27&restrict_sr=on&sort=new&t=all)
 * [modelo de negócio](https://np.reddit.com/r/AntiFacebook/search?q=flair%3A%27Business+Model%27&restrict_sr=on&sort=new&t=all)
@@ -48,6 +50,8 @@ https://medium.com/@MustaphaItani/ex-facebook-executive-you-dont-realize-it-but-
     - [Facebook scraped call, text message data for years from Android phones [Updated]](https://arstechnica.com/information-technology/2018/03/facebook-scraped-call-text-message-data-for-years-from-android-phones/)
     - [Redes sociais. O Facebook pode custar vidas — e então? “Nós ligamos as pessoas. Ponto final”](https://www.publico.pt/2018/03/30/tecnologia/noticia/executivo-do-facebook-defende-rede-social-mesmo-que-esta-possa-ser-usada-para-tirar-vidas-1808591)
     - [Facebook and Cambridge Analytica - Schneier on Security](https://www.schneier.com/blog/archives/2018/03/facebook_and_ca.html)
+    - [Facebook Scans What You Send Other People on Messenger App](https://www.bloomberg.com/news/articles/2018-04-04/facebook-scans-what-you-send-to-other-people-on-messenger-app)
+    - ["Facebook: "This is their information. They own it" BBC: "And you won’t sell it?" FB: "No! Of course not." Please help this 2009 interview of Facebook's CEO get seen by people who don't use Twitter."](https://twitter.com/Snowden/status/978714961450061826) [Here's a download link so you can pull and repost it:](https://www.sendspace.com/file/wqwtq5) ~ Edward Snowden
 
 * **estudos**
 
