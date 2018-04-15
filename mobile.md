@@ -13,8 +13,8 @@ Página dedicada ao unlock e uso de ROMs Android sem qualquer aplicação ~~goog
 1. [Objectivo](#Objectivo)
 2. [Links](#Links)
 3. [Tools](#Tools)
-4. [Unlock](#Executar_Unlock)
-5. [ROMs](#Instalar_ROM)
+4. [Procedimento Unlock](#Executar_Unlock)
+5. [Procedimento ROMs](#Instalar_ROM)
 
 
 
@@ -49,5 +49,7 @@ Para o backup das SMS, usando a loja livre [F-Droid](https://f-droid.org/) insta
 
 Os contactos também estarão na conta da ~~google~~.
 
-**Procedimentos**
-Antes de iniciar o processo, há que colocar o Moto G2 em modo Programador
+Antes de iniciar o processo, há que colocar o Moto G2 em modo Programador:
+```
+Definições -> Acerca do telefone -> Número de compilação (neste tocar 7 vezes e aparece a mensagem que entrou no modo programador)
+```
