@@ -7,3 +7,19 @@ Página dedicada ao unlock e uso de ROMs Android sem qualquer aplicação ~~goog
 - [Tools](#Tools)
 - [Unlock](#Executar_Unlock)
 - [ROMs](#Instalar_ROM)
+
+
+
+
+
+
+#### Objectivo
+Fazer unlock e instalar ROM, LineageOS no Moto G2 Titan (2014) por forma a retirar todas as aplicações da ~~google~~, usando apenas a versão open source do Android.
+
+#### Links
+* [Unlocking Motorola Bootloader on Linux with Fastboot Moto G Android Lollipop](https://hooktube.com/watch?v=XedyPLzXKSk)
+* [UNLOCK YOUR BOOTLOADER](https://motorola-global-portal.custhelp.com/app/standalone/bootloader/unlock-your-device-a)
+* [UNLOCK YOUR BOOTLOADER / STEP 2 - GET YOUR DEVICE ID & UNLOCK CODE](https://motorola-global-portal.custhelp.com/app/standalone%2Fbootloader%2Funlock-your-device-b/session/L3RpbWUvMTUyMzcyMjExOC9zaWQvZlVmdlplWWZ3NTZNa0pMa2UydGZtWmRYUTNZYyU3RURzM1ZKTEtpYjRGZWRvNWtwZXNIbV9WeEYyd2tSWGdzT1dEX2RqTHBPckVwYVlZNjRiaVp4ZHl3TUE3YjFGS01OeWVaeUZNWFU4d0hGbFFkRUV6YSU3RXF2bFdHdyUyMSUyMS9wdGEvMQ==)
+
+
+
