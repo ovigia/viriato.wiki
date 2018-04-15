@@ -1,6 +1,9 @@
 # Moto G2 (2014 - Titan)
 Página dedicada ao unlock e uso de ROMs Android sem qualquer aplicação ~~google~~
 
+![MotoG2Titan2014][/imagens/]
+- --The 2014 Moto G is the successor to Motorola's best selling phone of the same name. It features a 5" 720p IPS LCD display, 1.2GHZ quad-core Cortex-A7, 1GB of RAM and either 8GB or 16GB or internal storage. It has an 8MP primary camera and 2MP secondary camera. The Moto G is powered by a non-removable 2070mAh battery. Software-wise, the Moto G runs on pure Android, with no custom launcher to be seen. There's also an optional dual-SIM device variant for those are regular travellers.-- via https://forum.xda-developers.com/moto-g-2014
+
 ### Índice
 - [Objectivo](#Objectivo)
 - [Links](#Links)
