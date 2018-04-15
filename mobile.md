@@ -75,4 +75,5 @@ podemos ver se o nosso GNU/Linux detectou o Moto G2 executando
 podemos ter de ir dar o OK no Moto G2 após dar-mos o comando para reboot, por vezes ele pede para identificar o dispositivo que está a tentar ligar-se a ele, tipo chave RSA como se fosse uma ligação ssh.
 
 se tudo correr bem deveremos ficar com algo semelhante à imagem seguinte:
+
 ![reboot](imagens/fastbootmotog2.jpg)
