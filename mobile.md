@@ -53,3 +53,9 @@ Antes de iniciar o processo, há que colocar o Moto G2 em modo Programador:
 ```
 Definições -> Acerca do telefone -> Número de compilação (neste tocar 7 vezes e aparece a mensagem que entrou no modo programador)
 ```
+Nas Definições irá aparecer *Opções de programador*, colocar activa caso o botão esteja desligado e depois activar a opção *Depuração USB*
+
+```
+Definições -> Opções de programador (activar botão caso não esteja activo) -> Depuração USB
+```
+
