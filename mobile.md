@@ -10,11 +10,11 @@ Página dedicada ao unlock e uso de ROMs Android sem qualquer aplicação ~~goog
 ~ via https://forum.xda-developers.com/moto-g-2014
 
 ### Índice
-- [Objectivo](#Objectivo)
-- [Links](#Links)
-- [Tools](#Tools)
-- [Unlock](#Executar_Unlock)
-- [ROMs](#Instalar_ROM)
+1. [Objectivo](#Objectivo)
+2. [Links](#Links)
+3. [Tools](#Tools)
+4. [Unlock](#Executar_Unlock)
+5. [ROMs](#Instalar_ROM)
 
 
 
