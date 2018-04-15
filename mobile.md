@@ -9,6 +9,8 @@ Página dedicada ao unlock e uso de ROMs Android sem qualquer aplicação ~~goog
 
 ~ via https://forum.xda-developers.com/moto-g-2014
 
+Outra opção, UBPorts, ou seja, Ubuntu mobile, [UBports Welcomes Moto G2 as First Community Device](https://ubports.com/blog/ubports-blog-1/post/a-titan-in-the-community-93)
+
 ### Índice
 1. [Objectivo](#Objectivo)
 2. [Links](#Links)
