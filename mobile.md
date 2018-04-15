@@ -1,7 +1,7 @@
 # Moto G2 (2014 - Titan) - XT1068 Global GSM, Dual-SIM, EU, Colombia
 Página dedicada ao unlock e uso de ROMs Android sem qualquer aplicação ~~google~~
 
-![MotoG2Titan2014][/imagens/Titan_Front_BLK.png]
+![MotoG2Titan2014][./imagens/Titan_Front_BLK.png]
 
 [Moto G (2nd generation)](https://en.wikipedia.org/wiki/Moto_G_(2nd_generation))
 
