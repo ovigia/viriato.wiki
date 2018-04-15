@@ -39,3 +39,10 @@ Fazer unlock e instalar ROM, LineageOS no Moto G2 Titan (2014) por forma a retir
 Software a instalar numa distro GNU/Linux, meu caso [Debian](https://www.debian.org/) ou derivados como a [MXLinux](https://mxlinux.org/)
 
 
+#### Executar Unlock
+Antes de mexer, fazer backup de tudo o que precisamos, como por exemplo, fotografias, SMS, contactos etc
+
+Para o backup das SMS, usando a loja livre [F-Droid](https://f-droid.org/) instalar e configurar a aplicação [SMS Backup+](https://f-droid.org/en/packages/com.zegoggles.smssync/) que irá efectuar o backup para a conta de email do ~~google~~ que está configurada no telemóvel.
+
+Os contactos também estarão na conta da ~~google~~.
+
