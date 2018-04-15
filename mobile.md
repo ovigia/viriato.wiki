@@ -43,7 +43,7 @@ Software a instalar numa distro GNU/Linux, meu caso [Debian](https://www.debian.
 ```
 
 #### Executar Unlock
-Antes de mexer, fazer backup de tudo o que precisamos, como por exemplo, fotografias, SMS, contactos etc
+Antes de mexer, fazer backup de tudo o que precisamos, como por exemplo, fotografias, SMS, contactos etc uma vez que por motivos de segurança **assim que colocarmos o código enviado pela Motorola o telemóvel fará RESET e apagará os dados todos.**
 
 Para o backup das SMS, usando a loja livre [F-Droid](https://f-droid.org/) instalar e configurar a aplicação [SMS Backup+](https://f-droid.org/en/packages/com.zegoggles.smssync/) que irá efectuar o backup para a conta de email do ~~google~~ que está configurada no telemóvel.
 
