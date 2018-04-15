@@ -40,6 +40,7 @@ Software a instalar numa distro GNU/Linux, meu caso [Debian](https://www.debian.
 
 ``` shell
 #apt install android-tools-* abootimg
+```
 
 #### Executar Unlock
 Antes de mexer, fazer backup de tudo o que precisamos, como por exemplo, fotografias, SMS, contactos etc
