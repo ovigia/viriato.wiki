@@ -49,3 +49,5 @@ Para o backup das SMS, usando a loja livre [F-Droid](https://f-droid.org/) insta
 
 Os contactos também estarão na conta da ~~google~~.
 
+**Procedimentos**
+Antes de iniciar o processo, há que colocar o Moto G2 em modo Programador
