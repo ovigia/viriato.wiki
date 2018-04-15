@@ -9,7 +9,7 @@ Página dedicada ao unlock e uso de ROMs Android sem qualquer aplicação ~~goog
 
 ~ via https://forum.xda-developers.com/moto-g-2014
 
-Outra opção, UBPorts, ou seja, Ubuntu mobile, [UBports Welcomes Moto G2 as First Community Device](https://ubports.com/blog/ubports-blog-1/post/a-titan-in-the-community-93)
+Outra opção, UBports, ou seja, Ubuntu mobile, [UBports Welcomes Moto G2 as First Community Device](https://ubports.com/blog/ubports-blog-1/post/a-titan-in-the-community-93)
 
 ### Índice
 1. [Objectivo](#Objectivo)
@@ -60,4 +60,16 @@ Nas Definições irá aparecer *Opções de programador*, colocar activa caso o 
 ```
 Definições -> Opções de programador (activar botão caso não esteja activo) -> Depuração USB
 ```
+Depois destes passos iniciais, ligamos um cabo USB, pode ser o que vem com o Moto G2 ao nosso GNU/Linux e efectuamos os seguintes comandos:
+
+1. fazer reboot usando as tools instaladas acima
+```
+#adb reboot bootloader
+```
+podemos ver se o nosso GNU/Linux detectou o Moto G2 executando
+```
+#adb devices
+```
+podemos ter de ir dar o OK no Moto G2 após dar-mos o comando para reboot, por vezes ele pede para identificar o dispositivo que está a tentar ligar-se a ele, tipo chave RSA como se fosse uma ligação ssh.
+
 
