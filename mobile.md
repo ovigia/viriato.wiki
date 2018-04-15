@@ -31,6 +31,8 @@ Fazer unlock e instalar ROM, LineageOS no Moto G2 Titan (2014) por forma a retir
 * [UNLOCK YOUR BOOTLOADER](https://motorola-global-portal.custhelp.com/app/standalone/bootloader/unlock-your-device-a)
 * [UNLOCK YOUR BOOTLOADER / STEP 2 - GET YOUR DEVICE ID & UNLOCK CODE](https://motorola-global-portal.custhelp.com/app/standalone%2Fbootloader%2Funlock-your-device-b/session/L3RpbWUvMTUyMzcyMjExOC9zaWQvZlVmdlplWWZ3NTZNa0pMa2UydGZtWmRYUTNZYyU3RURzM1ZKTEtpYjRGZWRvNWtwZXNIbV9WeEYyd2tSWGdzT1dEX2RqTHBPckVwYVlZNjRiaVp4ZHl3TUE3YjFGS01OeWVaeUZNWFU4d0hGbFFkRUV6YSU3RXF2bFdHdyUyMSUyMS9wdGEvMQ==)
 * [Install LineageOS on titan](https://wiki.lineageos.org/devices/titan/install)
+* [How to root and install TWRP recovery on Moto G2 2014](https://www.droidthunder.com/root-install-twrp-recovery-moto-g2-2014/)
+* [ADB and Fastboot commands](https://www.rootjunky.com/learn-android/adb-and-fastboot-setup-commands/)
 
 
 #### Tools
@@ -72,4 +74,5 @@ podemos ver se o nosso GNU/Linux detectou o Moto G2 executando
 ```
 podemos ter de ir dar o OK no Moto G2 após dar-mos o comando para reboot, por vezes ele pede para identificar o dispositivo que está a tentar ligar-se a ele, tipo chave RSA como se fosse uma ligação ssh.
 
-
+se tudo correr bem deveremos ficar com algo semelhante à imagem seguinte:
+![reboot](imagens/fastbootmotog2.jpg)
