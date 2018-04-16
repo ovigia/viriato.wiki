@@ -94,4 +94,9 @@ se tudo correr bem deveremos ficar com algo semelhante à imagem seguinte:
 #### Apps_Livres
 [Simple Mobile Tools](https://simplemobiletools.github.io/ "Simple Mobile Tools")
 
-"A group of simple, stupid, open source Android apps with customizable widgets, without annoying ads and unnecessary permissions."
+*"A group of simple, stupid, open source Android apps with customizable widgets, without annoying ads and unnecessary permissions."*
+
+[Signal](https://signal.org/ "Signal")
+
+*"Fast, simple, secure. Privacy that fits in your pocket."*
+
