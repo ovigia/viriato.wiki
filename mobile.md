@@ -100,3 +100,8 @@ se tudo correr bem deveremos ficar com algo semelhante à imagem seguinte:
 
 *"Fast, simple, secure. Privacy that fits in your pocket."*
 
+[Riot](https://about.riot.im/ "Riot")
+
+*"Chat descentralizado, encriptado & colaborativo alimentado por [matrix]"*
+
+
