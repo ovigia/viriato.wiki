@@ -17,6 +17,7 @@ Outra opção, UBports, ou seja, Ubuntu mobile, [UBports Welcomes Moto G2 as Fir
 3. [Tools](#Tools)
 4. [Procedimento Unlock](#Executar_Unlock)
 5. [Procedimento ROMs](#Instalar_ROM)
+6. [Apps Livres](#Apps_Livres)
 
 
 
@@ -77,3 +78,21 @@ podemos ter de ir dar o OK no Moto G2 após dar-mos o comando para reboot, por v
 se tudo correr bem deveremos ficar com algo semelhante à imagem seguinte:
 
 ![reboot](imagens/fastbootmotog2.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+#### Apps_Livres
+Simple Mobile Tools
+https://simplemobiletools.github.io/
+
+"A group of simple, stupid, open source Android apps with customizable widgets, without annoying ads and unnecessary permissions."
