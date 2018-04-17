@@ -40,6 +40,13 @@ Fazer unlock e instalar ROM, LineageOS no Moto G2 Titan (2014) por forma a retir
 * [TWRP for titan](https://dl.twrp.me/titan/)
 * [Builds for titan - LineageOS](https://download.lineageos.org/titan)
 * [addonSU - LineageOS extras](https://download.lineageos.org/extras)
+* [LineageOS for microG](https://lineage.microg.org/"Access all the Google services
+without proprietary closed software")
+
+#### App Store
+* [f-droid](https://f-droid.org)
+* [fossdroid](https://fossdroid.com/)
+* [yalpstore](https://github.com/yeriomin/YalpStore)
 
 Software a instalar numa distro GNU/Linux, meu caso [Debian](https://www.debian.org/) ou derivados como a [MXLinux](https://mxlinux.org/)
 
