@@ -49,7 +49,7 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
 	
 	* [Firefox](https://www.mozilla.org/pt-PT/firefox/new/)
 	* [Firefox Nightly](https://www.mozilla.org/pt-PT/firefox/channel/desktop/)
-		* ***Extensões (addons)** - _privacidade/remoção de publicidade etc_
+		* **Extensões (addons)** - _privacidade/remoção de publicidade etc_
 			1. [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
 			2. [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/)
 			3. [Privacy Badger](https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/)
