@@ -85,7 +85,7 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
 			17. [KeePassXC-Browser](https://addons.mozilla.org/en-US/firefox/addon/keepassxc-browser/) ; [KeePassHttp-Connector](https://addons.mozilla.org/en-US/firefox/addon/keepasshttp-connector/)
 
 #### Motores de busca
-Esquecer ~~google~~, ~~bing~~, ~~yahoo~~ a não ser que devidamente compartamentalizados via proxy e _metasearch engines_ casos do Startpage, SearX etc
+Esquecer ~~google~~, ~~bing~~, ~~yahoo~~ a não ser que devidamente compartimentalizados via proxy e _metasearch engines_ casos do Startpage, SearX etc
 
 Não uso o duckduckgo (ddg), **principalmente** porque está alojado nos EUA e como tal sujeito a leis que não respeitam a segurança e privacidade dos utilizadores, também não gosto das [letrinhas pequeninas no TOS](https://duckduckgo.com/privacy).
 
