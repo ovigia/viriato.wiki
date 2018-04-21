@@ -91,7 +91,6 @@ Não uso o duckduckgo (ddg), **principalmente** porque está alojado nos EUA e c
 
 >We also save searches, but again, not in a personally identifiable way, as we do not store IP addresses or unique User agent strings.
 
-
 [Best Private Search Engines for 2018](https://restoreprivacy.com/private-search-engine/)
 
 1. [Startpage](https://www.startpage.com/do/mypage.pl?prf=dccfe8d08f09aaf68f9a5bb6edc12c1e) - baseado na Europa
