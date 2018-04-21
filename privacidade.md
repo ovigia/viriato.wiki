@@ -1,4 +1,4 @@
-Página dedicada a dicas (PC «desktop e laptop») para tentar manter a privacidade e o anomimato enquanto se navega usando sempre [Software Livre](https://ansol.org/filosofia).
+Página dedicada a dicas (PC «desktop e laptop») para tentar manter a privacidade e o anonimato enquanto se navega, usando sempre [Software Livre](https://ansol.org/filosofia).
 
 Relativamente a telemóveis/spyphones ver a página [Mobile](./mobile)
 
