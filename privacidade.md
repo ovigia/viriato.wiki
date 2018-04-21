@@ -49,7 +49,7 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
 	
 	* [Firefox](https://www.mozilla.org/pt-PT/firefox/new/)
 	* [Firefox Nightly](https://www.mozilla.org/pt-PT/firefox/channel/desktop/)
-		* ***Extensões (addons)** - privacidade/remoção de publicidade etc
+		* ***Extensões (addons)** - _privacidade/remoção de publicidade etc_
 			1. [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
 			2. [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/)
 			3. [Privacy Badger](https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/)
@@ -64,8 +64,7 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
 				1. [Google Container](https://addons.mozilla.org/en-US/firefox/addon/google-container/)
 				2. [Facebook Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/)
 				3. [Twitter Container](https://addons.mozilla.org/en-US/firefox/addon/twitter-container/)
-		* ***Outras***
-
+		* ***Outras*** - 
 		_Podem colocar em causa a privacidade_
 			1. [Foxy Gestures](https://addons.mozilla.org/en-US/firefox/addon/foxy-gestures/)
 			2. [Feedbro](https://addons.mozilla.org/en-US/firefox/addon/feedbroreader/)
