@@ -97,13 +97,12 @@ Não uso o duckduckgo (ddg), **principalmente** porque está alojado nos EUA e c
 2. [Qwant](https://www.qwant.com/) - baseado na Europa
 3. [SearX](https://www.searx.me/)
 
-	_**Outros**_
-	Torrents e open directories
-		
-                1. [snowfl](https://snowfl.com/)
-		2. [prebdme](https://predb.me/)
-		3. [zooqle](https://zooqle.com/)
-		4. [lumpysoft](https://lumpysoft.com/)
+_**Outros**_
+Torrents e open directories		
+1. [snowfl](https://snowfl.com/)
+2. [prebdme](https://predb.me/)
+3. [zooqle](https://zooqle.com/)
+4. [lumpysoft](https://lumpysoft.com/)
 
 
 
