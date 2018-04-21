@@ -21,7 +21,7 @@ Relativamente a telemóveis/spyphones ver a página [Mobile](./mobile)
 #### Sites
 * [privacytoolsIO](https://www.privacytools.io/)
 * [prism break](https://prism-break.org/en/)
-* [reddit privacytoolsis](https://www.reddit.com/r/privacytoolsIO/)
+* [reddit privacytoolsIO](https://www.reddit.com/r/privacytoolsIO/)
 * [reddit privacy](https://www.reddit.com/r/privacy/ "ver lado direito, subreddits relacionados")
 
 
