@@ -60,7 +60,7 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
 			8. [Privacy Settings](https://addons.mozilla.org/en-US/firefox/addon/privacy-settings/)
 			9. [Firefox Multi-Account Containers](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/)
 			10. [Context Plus](https://addons.mozilla.org/en-US/firefox/addon/context-plus/)
-			_Para quem [ainda não viu](/antifacebook) [a luz](/antigoogle), mais estas três_
+			_Para quem [ainda não viu](./antifacebook) [a luz](./antigoogle), mais estas três_
 				1. [Google Container](https://addons.mozilla.org/en-US/firefox/addon/google-container/)
 				2. [Facebook Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/)
 				3. [Twitter Container](https://addons.mozilla.org/en-US/firefox/addon/twitter-container/)
