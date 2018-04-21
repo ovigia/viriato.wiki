@@ -99,7 +99,8 @@ Não uso o duckduckgo (ddg), **principalmente** porque está alojado nos EUA e c
 
 	_**Outros**_
 	Torrents e open directories
-		1. [snowfl](https://snowfl.com/)
+		
+                1. [snowfl](https://snowfl.com/)
 		2. [prebdme](https://predb.me/)
 		3. [zooqle](https://zooqle.com/)
 		4. [lumpysoft](https://lumpysoft.com/)
