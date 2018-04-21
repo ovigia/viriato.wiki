@@ -7,18 +7,24 @@ Relativamente a telemóveis/spyphones ver a página [Mobile](./mobile)
 * [Filosofia do Projeto GNU](https://www.gnu.org/philosophy/philosophy.pt-br.html)
 * [FSF Europe](https://fsfe.org/about/about.pt.html)
 
-### Índice
+## Índice
 
 - [Sites](#Sites)
 - [Sistemas Operativos](#Sistemas_Operativos)
 - [Aplicações](#Aplicações)
 
 
-
+---
 
 
 
 #### Sites
+* [privacytoolsIO](https://www.privacytools.io/)
+* [prism break](https://prism-break.org/en/)
+* [reddit privacytoolsis](https://www.reddit.com/r/privacytoolsIO/)
+* [reddit privacy](https://www.reddit.com/r/privacy/ "ver lado direito, subreddits relacionados")
+
+
 
 
 #### Sistemas Operativos
