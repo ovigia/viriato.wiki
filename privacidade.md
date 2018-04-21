@@ -12,6 +12,7 @@ Relativamente a telemóveis/spyphones ver a página [Mobile](./mobile)
 - [Sites](#Sites)
 - [Sistemas Operativos](#Sistemas_Operativos)
 - [Aplicações](#Aplicações)
+- [Motores de busca](#Motores_de_busca)
 
 
 ---
@@ -23,14 +24,92 @@ Relativamente a telemóveis/spyphones ver a página [Mobile](./mobile)
 * [prism break](https://prism-break.org/en/)
 * [reddit privacytoolsIO](https://www.reddit.com/r/privacytoolsIO/)
 * [reddit privacy](https://www.reddit.com/r/privacy/ "ver lado direito, subreddits relacionados")
-
-
+* [restore privacy](https://restoreprivacy.com/)
+* [EFF privacy](https://www.eff.org/issues/privacy)
 
 
 #### Sistemas Operativos
+Qualquer versão livre seja ela uma distribuição [GNU/Linux](https://en.wikipedia.org/wiki/Linux), seja um [BSD](https://en.wikipedia.org/wiki/Berkeley_Software_Distribution).
+Relativamente a distribuições GNU/Linux uso sempre Debian based ou mesmo a original quando quero algo talhado a meu gosto via netinstall (sempre sem [~~systemd~~](https://without-systemd.org/wiki/index.php/Main_Page)).
 
+Actualmente e por ordem de preferência:
+1. [MXLinux](https://mxlinux.org/ "debian stable sem systemd e com xfce4")
+2. [SolydK](https://solydxk.com/ "debian stable com systemd e kde5 plasma, tb tem xfce4")
+3. [Xubuntu](https://xubuntu.org/ "debian/ubuntu based com systemd e xfce4")
+4. [LinuxMint](https://linuxmint.com/download.php "debian/ubuntu based com systemd e diversos desktop managers «cinnamon, xfce4, mate, kde»")
+
+Também gosto de me aventurar com [FreeBSD](https://www.freebsd.org/) e [TrueOS](https://www.trueos.org/), na forja [OpenBSD](https://www.openbsd.org/) no portátil mais velhinho.
 
 
 #### Aplicações
-* [Firefox](https://www.mozilla.org/pt-PT/firefox/new/)
-* [Firefox Nightly](https://www.mozilla.org/pt-PT/firefox/channel/desktop/)
+
+
+* **Browsers**
+Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en.wikipedia.org/wiki/Gecko_(software))) ou derivados merecem a confiança, esqueçam tudo o que seja baseado em tecnologia da ~~google~~ (via [blink](https://en.wikipedia.org/wiki/Blink_(web_engine))) como chrome, chromium, iridium, brave etc, excepção para o [qutebrowser](https://qutebrowser.org/) que usa [webkit](https://en.wikipedia.org/wiki/WebKit)
+	
+	* [Firefox](https://www.mozilla.org/pt-PT/firefox/new/)
+	* [Firefox Nightly](https://www.mozilla.org/pt-PT/firefox/channel/desktop/)
+		* ***Extensões (addons) privacidade/remoção de publicidade etc***
+			1. [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
+			2. [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/)
+			3. [Privacy Badger](https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/)
+			4. [uMatrix](https://addons.mozilla.org/en-US/firefox/addon/umatrix/)
+			5. [Smart HTTPS](https://addons.mozilla.org/en-US/firefox/addon/smart-https-revived/)
+			6. [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/)
+			7. [Cookie AutoDelete](https://addons.mozilla.org/en-US/firefox/addon/cookie-autodelete/)
+			8. [Privacy Settings](https://addons.mozilla.org/en-US/firefox/addon/privacy-settings/)
+			9. [Firefox Multi-Account Containers](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/)
+			10. [Context Plus](https://addons.mozilla.org/en-US/firefox/addon/context-plus/)
+			_Para quem [ainda não viu](/antifacebook) [a luz](/antigoogle), mais estas três_
+				1. [Google Container](https://addons.mozilla.org/en-US/firefox/addon/google-container/)
+				2. [Facebook Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/)
+				3. [Twitter Container](https://addons.mozilla.org/en-US/firefox/addon/twitter-container/)
+		* ***Outras***
+		_Podem colocar em causa a privacidade_
+			1. [Foxy Gestures](https://addons.mozilla.org/en-US/firefox/addon/foxy-gestures/)
+			2. [Feedbro](https://addons.mozilla.org/en-US/firefox/addon/feedbroreader/)
+			3. [hooktube Redirector](https://addons.mozilla.org/en-US/firefox/addon/hooktube-redirector/) (deixar de usar o ~~youtube~~, opções [bitchute](https://www.bitchute.com/), [dtube](https://d.tube/), [ipfs](https://ipfs.io/), [kill youtube](https://www.reddit.com/r/privacy/comments/81d630/kill_youtube_now_dtube_is_more_than_a/)
+			4. [Incognito This Tab](https://addons.mozilla.org/en-US/firefox/addon/incognito-this-tab/)
+			5. [Owl - For comfortable reading](https://addons.mozilla.org/en-US/firefox/addon/owl/)
+			6. [Print Edit WE](https://addons.mozilla.org/en-US/firefox/addon/print-edit-we/)
+			7. [Save Tab URLs](https://addons.mozilla.org/en-US/firefox/addon/save-tab-urls/)
+			8. [server-spy2](https://addons.mozilla.org/en-US/firefox/addon/server-spy2/)
+			9. [Show/hide passwords](https://addons.mozilla.org/en-US/firefox/addon/showhide-passwords/) (preferencialmente não guardar passwords no browser nem na cloud/online mas sim no [KeepassXC](https://keepassxc.org/))
+			10. [Stylus](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)
+			11. [Tab Suspender (memory saver)](https://addons.mozilla.org/en-US/firefox/addon/tab-suspender-tab-unloader/)
+			12. [Tree Tabs](https://addons.mozilla.org/en-US/firefox/addon/tree-tabs/)
+			13. [Group Speed Dial](https://addons.mozilla.org/en-US/firefox/addon/groupspeeddial/)
+			14. [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
+			15. [Select After Closing Current](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) enquanto não há TabMixPlus
+			16. [Enhancer for YouTube™](https://addons.mozilla.org/en-US/firefox/addon/enhancer-for-youtube/) ver (iii, deixar de usar ~~youtube~~)
+			17. [KeePassXC-Browser](https://addons.mozilla.org/en-US/firefox/addon/keepassxc-browser/) ; [KeePassHttp-Connector](https://addons.mozilla.org/en-US/firefox/addon/keepasshttp-connector/)
+
+#### Motores de busca
+Esquecer ~~google~~, ~~bing~~, ~~yahoo~~ a não ser que devidamente compartamentalizados via proxy e _metasearch engines_ casos do Startpage, SearX etc
+
+Não uso o duckduckgo (ddg), **principalmente** porque está alojado nos EUA e como tal sujeito a leis que não respeitam a segurança e privacidade dos utilizadores, também não gosto das [letrinhas pequeninas no TOS](https://duckduckgo.com/privacy).
+
+>We also save searches, but again, not in a personally identifiable way, as we do not store IP addresses or unique User agent strings.
+
+
+[Best Private Search Engines for 2018](https://restoreprivacy.com/private-search-engine/)
+
+1. [Startpage](https://www.startpage.com/do/mypage.pl?prf=dccfe8d08f09aaf68f9a5bb6edc12c1e) - baseado na Europa
+2. [Qwant](https://www.qwant.com/) - baseado na Europa
+3. [SearX](https://www.searx.me/)
+
+	_**Outros**_
+	Torrents e open directories
+		1. [snowfl](https://snowfl.com/)
+		2. [prebdme](https://predb.me/)
+		3. [zooqle](https://zooqle.com/)
+		4. [lumpysoft](https://lumpysoft.com/)
+
+
+
+
+
+
+
+
+
