@@ -59,7 +59,8 @@ https://medium.com/@MustaphaItani/ex-facebook-executive-you-dont-realize-it-but-
 
 ### guia passo a passo para apagar todos os serviços relacionados com o ~~facebook~~
 
-[And finally follow the the guide how to leave Facebook/WhatsApp/Instagram](https://np.reddit.com/r/AntiFacebook/wiki/guide)
+- [And finally follow the the guide how to leave Facebook/WhatsApp/Instagram](https://np.reddit.com/r/AntiFacebook/wiki/guide)
+- [How To Permanently Delete A Facebook Account](https://deletefacebook.com/)
 
 por forma a informar quem o segue, família e amigos, que vai apagar a sua conta e serviços deve seguir estas 3 estapas:
 
