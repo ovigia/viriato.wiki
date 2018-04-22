@@ -61,6 +61,7 @@ https://medium.com/@MustaphaItani/ex-facebook-executive-you-dont-realize-it-but-
 
 - [And finally follow the the guide how to leave Facebook/WhatsApp/Instagram](https://np.reddit.com/r/AntiFacebook/wiki/guide)
 - [How To Permanently Delete A Facebook Account](https://deletefacebook.com/)
+- [Delete Instagram Account](http://www.deleteinstagram.com/)
 
 por forma a informar quem o segue, família e amigos, que vai apagar a sua conta e serviços deve seguir estas 3 estapas:
 
