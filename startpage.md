@@ -3,4 +3,4 @@
 #### Objectivos
   1. hospedada online (hubzilla??, github.io??)
   2. usar o [buku](https://github.com/jarun/Buku) para bookmarks???
-  3. ou o [shaarli](https://shaarli.readthedocs.io/en/master/); [A serious theme for Shaarli](https://github.com/mrjovanovic/serious-theme-shaarli)
+  3. ou o [shaarli](https://shaarli.readthedocs.io/en/master/); [A serious theme for Shaarli](https://github.com/mrjovanovic/serious-theme-shaarli); [exemplo](http://sebsauvage.net/wiki/doku.php?id=php:shaarli#screenshots)
