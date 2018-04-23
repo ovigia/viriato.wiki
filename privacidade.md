@@ -83,6 +83,7 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
 			15. [Select After Closing Current](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) enquanto não há TabMixPlus
 			16. [Enhancer for YouTube™](https://addons.mozilla.org/en-US/firefox/addon/enhancer-for-youtube/) ver (iii, deixar de usar ~~youtube~~)
 			17. [KeePassXC-Browser](https://addons.mozilla.org/en-US/firefox/addon/keepassxc-browser/) ; [KeePassHttp-Connector](https://addons.mozilla.org/en-US/firefox/addon/keepasshttp-connector/)
+                        18. [Refined GitHub ](https://addons.mozilla.org/en-US/firefox/addon/refined-github-/)
 
 #### Motores de busca
 Esquecer ~~google~~, ~~bing~~, ~~yahoo~~ a não ser que devidamente compartimentalizados via proxy e _metasearch engines_ casos do Startpage, SearX etc
