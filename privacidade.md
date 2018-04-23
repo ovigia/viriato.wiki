@@ -70,7 +70,7 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
 		_Podem colocar em causa a privacidade_
 			1. [Foxy Gestures](https://addons.mozilla.org/en-US/firefox/addon/foxy-gestures/)
 			2. [Feedbro](https://addons.mozilla.org/en-US/firefox/addon/feedbroreader/)
-			3. [hooktube Redirector](https://addons.mozilla.org/en-US/firefox/addon/hooktube-redirector/) (deixar de usar o ~~youtube~~, opções [bitchute](https://www.bitchute.com/), [dtube](https://d.tube/), [ipfs](https://ipfs.io/), [peertube](https://github.com/Chocobozzz/PeerTube), [popchest](https://popchest.com/new), [kill youtube](https://www.reddit.com/r/privacy/comments/81d630/kill_youtube_now_dtube_is_more_than_a/)
+			3. [hooktube Redirector](https://addons.mozilla.org/en-US/firefox/addon/hooktube-redirector/) (deixar de usar o ~~youtube~~, opções [bitchute](https://www.bitchute.com/), [dtube](https://d.tube/), [ipfs](https://ipfs.io/), [peertube](https://github.com/Chocobozzz/PeerTube), [popchest](https://popchest.com/new), [kill youtube](https://www.reddit.com/r/privacy/comments/81d630/kill_youtube_now_dtube_is_more_than_a/))
 			4. [Incognito This Tab](https://addons.mozilla.org/en-US/firefox/addon/incognito-this-tab/)
 			5. [Owl - For comfortable reading](https://addons.mozilla.org/en-US/firefox/addon/owl/)
 			6. [Print Edit WE](https://addons.mozilla.org/en-US/firefox/addon/print-edit-we/)
