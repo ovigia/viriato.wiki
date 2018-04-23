@@ -26,6 +26,8 @@ Relativamente a telemóveis/spyphones ver a página [Mobile](./mobile)
 * [reddit privacy](https://www.reddit.com/r/privacy/ "ver lado direito, subreddits relacionados")
 * [restore privacy](https://restoreprivacy.com/)
 * [EFF privacy](https://www.eff.org/issues/privacy)
+* [Is your browser safe against tracking?](https://panopticlick.eff.org/about)
+* [The Complete Firefox Privacy and Security Guide](https://www.bestvpn.com/firefox-privacy-security-guide/)
 
 
 #### Sistemas Operativos
@@ -84,6 +86,7 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
 			16. [Enhancer for YouTube™](https://addons.mozilla.org/en-US/firefox/addon/enhancer-for-youtube/) ver (iii, deixar de usar ~~youtube~~)
 			17. [KeePassXC-Browser](https://addons.mozilla.org/en-US/firefox/addon/keepassxc-browser/) ; [KeePassHttp-Connector](https://addons.mozilla.org/en-US/firefox/addon/keepasshttp-connector/)
             18. [Refined GitHub ](https://addons.mozilla.org/en-US/firefox/addon/refined-github-/)
+            19. [Firefox test pilot](https://testpilot.firefox.com/)
       
       
 
