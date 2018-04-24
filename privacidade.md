@@ -14,12 +14,21 @@ Relativamente a telemóveis/spyphones ver a página [Mobile](./mobile)
 - [Aplicações](#Aplicações)
 - [Motores de busca](#Motores_de_busca)
 
+>In 2013, Edward Snowden blew the whistle on the systematic US spy program he helped to architect. Perhaps the largest revelation to come out of the trove of documents he released were the details of **PRISM, an NSA program that collects internet communications data from US telecommunications companies like Microsoft, Yahoo, Google, Facebook and Apple. The data collected included audio and video chat logs, photographs, emails, documents and connection logs of anyone using the services of 9 leading US internet companies.** PRISM benefited from changes to FISA that allowed warrantless domestic surveillance of any target without the need for probable cause. Bill Binney, former US intelligence official, explains how, for instances **where corporate control wasn’t achievable, the NSA enticed third party countries to clandestinely tap internet communication lines on the internet backbone via the RAMPART-A program.
+What this means is that the NSA was able to assemble near complete dossiers of all web activity carried out by anyone using the internet.**
+(...) **Elsewhere, JTRIG, a unit of GCHQ _(UK)_ have intercepted private facebook pictures, changed the results of online polls and spoofed websites in real time. A lot of these techniques have been made possible by the 2016 Investigatory Powers Act which Snowden describes as the most _“extreme surveillance in the history of western democracy”_.**
+~*[Lets Get Rid of the “Nothing to Hide, Nothing to Fear” Mentality](https://behindthebrowser.space/index.php/2018/04/22/nothing-to-fear-nothing-to-hide/)*
 
----
+>**_"If you aren't doing anything wrong, what do you have to hide?"_**
+Some clever answers: **_"If I'm not doing anything wrong, then you have no cause to watch me." "Because the government gets to define what's wrong, and they keep changing the definition." "Because you might do something wrong with my information."_** My problem with quips like these – as right as they are – **is that they accept the premise that privacy is about hiding a wrong. It's not. Privacy is an inherent human right, and a requirement for maintaining the human condition with dignity and respect.**
+Two proverbs say it best: **_Quis custodiet custodes ipsos? ("Who watches the watchers?") and "Absolute power corrupts absolutely."_**
+~ Bruce Schneier *[The Eternal Value of Privacy](https://www.wired.com/2006/05/the-eternal-value-of-privacy/)*
 
 
 
 #### Sites
+* [Why should I care about privacy?](https://www.reddit.com/r/privacy/wiki/index)
+* [Why do I care about privacy if I don't have anything to hide?](https://www.reddit.com/r/privacy/wiki/index#wiki_why_do_i_care_about_privacy_if_i_don.27t_have_anything_to_hide.3F)
 * [privacytoolsIO](https://www.privacytools.io/)
 * [prism break](https://prism-break.org/en/)
 * [reddit privacytoolsIO](https://www.reddit.com/r/privacytoolsIO/)
