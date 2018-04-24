@@ -44,10 +44,11 @@ Qualquer versão livre seja ela uma distribuição [GNU/Linux](https://en.wikipe
 Relativamente a distribuições GNU/Linux uso sempre Debian based ou mesmo a original quando quero algo talhado a meu gosto via netinstall (sempre sem [~~systemd~~](https://without-systemd.org/wiki/index.php/Main_Page)).
 
 Actualmente e por ordem de preferência:
-1. [MXLinux](https://mxlinux.org/ "debian stable sem systemd e com xfce4")
-2. [SolydK](https://solydxk.com/ "debian stable com systemd e kde5 plasma, tb tem xfce4")
-3. [Xubuntu](https://xubuntu.org/ "debian/ubuntu based com systemd e xfce4")
-4. [LinuxMint](https://linuxmint.com/download.php "debian/ubuntu based com systemd e diversos desktop managers «cinnamon, xfce4, mate, kde»")
+1. [Debian](https://www.debian.org/)
+2. [MXLinux](https://mxlinux.org/ "debian stable sem systemd e com xfce4")
+3. [SolydK](https://solydxk.com/ "debian stable com systemd e kde5 plasma, tb tem xfce4")
+4. [Xubuntu](https://xubuntu.org/ "debian/ubuntu based com systemd e xfce4")
+5. [LinuxMint](https://linuxmint.com/download.php "debian/ubuntu based com systemd e diversos desktop managers «cinnamon, xfce4, mate, kde»")
 
 Também gosto de me aventurar com [FreeBSD](https://www.freebsd.org/) e [TrueOS](https://www.trueos.org/), na forja [OpenBSD](https://www.openbsd.org/) no portátil mais velhinho.
 
