@@ -8,7 +8,6 @@ Relativamente a telemóveis/spyphones ver a página [Mobile](./mobile)
 * [FSF Europe](https://fsfe.org/about/about.pt.html)
 
 ## Índice
-
 - [Sites](#Sites)
 - [Sistemas Operativos](#Sistemas-Operativos)
 - [Aplicações](#Aplicações)
