@@ -98,7 +98,7 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
             18. [Refined GitHub ](https://addons.mozilla.org/en-US/firefox/addon/refined-github-/)
             19. [Firefox test pilot](https://testpilot.firefox.com/)
             20. [Chrome Store Foxified ](https://addons.mozilla.org/pt-PT/firefox/addon/chrome-store-foxified/)
-      
+            21. [Copy as Markdown](https://addons.mozilla.org/en-GB/firefox/addon/copy-as-markdown/)
       
 
 #### Motores de busca
