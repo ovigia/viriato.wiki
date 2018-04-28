@@ -5,4 +5,6 @@ wiki do projecto para fechar todos os serviços não livres que usei durante tem
 
 * [antigoogle](/ovigia/viriato/wiki/antigoogle)
 * [antifacebook](/ovigia/viriato/wiki/antifacebook)
-
+* [mobile](./mobile)
+* [privacidade](./privacidade)
+* [startpage](./startpage)
