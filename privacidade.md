@@ -118,7 +118,7 @@ Torrents e open directories
 
 1. [snowfl](https://snowfl.com/)
 2. [prebdme](https://predb.me/)
-3. [zooqle](https://zooqle.com/)
+3. [zooqle](https://zooqle.com/) ou via proxy _opennic_ [Zooqle: Verified torrents](http://proxy.opennicproject.org/proxy.php?q=aHR0cHM6Ly96b29xbGUuY29tLw%3D%3D)
 4. [lumpysoft](https://lumpysoft.com/)
 5. [The Proxy Bay - Unblock The Pirate Bay](https://proxybay.bz/)
 
