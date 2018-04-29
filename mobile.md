@@ -111,6 +111,8 @@ se tudo correr bem deveremos ficar com algo semelhante à imagem seguinte:
 
 *"Chat descentralizado, encriptado & colaborativo alimentado por [matrix]"*
 
+[Telegram Messenger](https://telegram.org/)
+
 [Why Isn’t Telegram End-to-End Encrypted by Default?  – Telegraph](http://telegra.ph/Why-Isnt-Telegram-End-to-End-Encrypted-by-Default-08-14)
 
 >"I've been getting this question more often this year. It's based on the wrong assumption that some other popular messaging apps such as WhatsApp are "end-to-end encrypted by default", while Telegram is not. This post is intended to disprove this myth that has been so carefully crafted by Facebook/WhatsApp marketing efforts. Let’s start from the basics."
