@@ -38,7 +38,6 @@ Two proverbs say it best: **_Quis custodiet custodes ipsos? ("Who watches the wa
 * [The Complete Firefox Privacy and Security Guide](https://www.bestvpn.com/firefox-privacy-security-guide/)
 * [The ultimate Online Privacy Test Resource List](https://www.ghacks.net/2015/12/28/the-ultimate-online-privacy-test-resource-list/)
 
-#privacy 
 
 
 #### Sistemas Operativos
