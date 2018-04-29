@@ -53,7 +53,7 @@ Também gosto de me aventurar com [FreeBSD](https://www.freebsd.org/) e [TrueOS]
 
 
 #### Aplicações
-
+* [Free and Open Source Software (FOSS) | Gadgeteer](https://gadgeteer.co.za/opensourcesoftware)
 
 * **Browsers**
 Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en.wikipedia.org/wiki/Gecko_(software))) ou derivados merecem a confiança, esqueçam tudo o que seja baseado em tecnologia da ~~google~~ (via [blink](https://en.wikipedia.org/wiki/Blink_(web_engine))) como chrome, chromium, iridium, brave etc, excepção para o [qutebrowser](https://qutebrowser.org/) que usa [webkit](https://en.wikipedia.org/wiki/WebKit)
