@@ -26,4 +26,4 @@ wiki do projecto para fechar todos os serviços não livres que usei durante tem
 
 ~ Chamath Palihapitiya (who joined Facebook in 2007 and became its vice president for user growth)
 
-[![Chamath Palihapitiya, Founder and CEO Social Capital, on Money as an Instrument of Change](https://img.youtube.com/vi/PMotykw0SIk/0.jpg)](https://hooktube.com/watch?v=PMotykw0SIk "Chamath Palihapitiya, Founder and CEO Social Capital, on Money as an Instrument of Change")
+[![Chamath Palihapitiya, Founder and CEO Social Capital, on Money as an Instrument of Change](https://img.youtube.com/vi/PMotykw0SIk/0.jpg)](https://hooktube.com/watch?v=PMotykw0SIk " VIDEO - Chamath Palihapitiya, Founder and CEO Social Capital, on Money as an Instrument of Change")
