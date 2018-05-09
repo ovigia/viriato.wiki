@@ -27,6 +27,8 @@ Outra opção, UBports, ou seja, Ubuntu mobile, [UBports Welcomes Moto G2 as Fir
 #### Objectivo
 Fazer unlock e instalar ROM, LineageOS no Moto G2 Titan (2014) por forma a retirar todas as aplicações da ~~google~~, usando apenas a versão open source do Android.
 
+[![Unlocking Motorola Bootloader on Linux with Fastboot Moto G Android Lollipop](http://img.youtube.com/vi/XedyPLzXKSk/0.jpg)](https://hooktube.com/watch?v=XedyPLzXKSk "VIDEO - Unlocking Motorola Bootloader on Linux with Fastboot Moto G Android Lollipop")
+
 #### Links
 * [Unlocking Motorola Bootloader on Linux with Fastboot Moto G Android Lollipop](https://hooktube.com/watch?v=XedyPLzXKSk)
 * [UNLOCK YOUR BOOTLOADER](https://motorola-global-portal.custhelp.com/app/standalone/bootloader/unlock-your-device-a)
