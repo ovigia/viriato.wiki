@@ -102,7 +102,7 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
             20. [Chrome Store Foxified ](https://addons.mozilla.org/pt-PT/firefox/addon/chrome-store-foxified/)
             21. [Copy as Markdown](https://addons.mozilla.org/en-GB/firefox/addon/copy-as-markdown/)
 
-* **youtube-dl**
+* **youtube-dl**  
 em vez de aceder ao youtube, na linha de comandos usando o [youtube-dl](https://rg3.github.io/youtube-dl/) e este script [Shell script cron job to download YouTube videos from your subscription feed · GitHub](https://gist.github.com/vmassuchetto/10338703) bem como um video player.
 
   * [mpv.io](https://mpv.io/)
