@@ -101,7 +101,13 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
             19. [Firefox test pilot](https://testpilot.firefox.com/)
             20. [Chrome Store Foxified ](https://addons.mozilla.org/pt-PT/firefox/addon/chrome-store-foxified/)
             21. [Copy as Markdown](https://addons.mozilla.org/en-GB/firefox/addon/copy-as-markdown/)
-      
+
+* **youtube-dl**
+em vez de aceder ao youtube, na linha de comandos usando o [youtube-dl](https://rg3.github.io/youtube-dl/) e este script [Shell script cron job to download YouTube videos from your subscription feed · GitHub](https://gist.github.com/vmassuchetto/10338703) bem como um video player.
+
+  * [mpv.io](https://mpv.io/)
+  * [VLC - VideoLAN](https://www.videolan.org/vlc/index.pt.html)
+  * [SMPlayer - Reprodutor multimédia para Windows e Linux - Site oficial](https://www.smplayer.info/)
 
 #### Motores de busca
 Esquecer ~~google~~, ~~bing~~, ~~yahoo~~ a não ser que devidamente compartimentalizados via proxy e _metasearch engines_ casos do Startpage, SearX etc
