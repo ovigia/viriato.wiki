@@ -112,7 +112,7 @@ em vez de aceder ao youtube, na linha de comandos usando o [youtube-dl](https://
 * **WWWOFFLE**
 para navegar offline usando um proxy.
 
-* [WWWOFFLE Homepage](https://www.gedanken.org.uk/software/wwwoffle/)
+  * [WWWOFFLE Homepage](https://www.gedanken.org.uk/software/wwwoffle/)
 
 
 #### Motores de busca
