@@ -109,7 +109,7 @@ em vez de aceder ao youtube, na linha de comandos usando o [youtube-dl](https://
   * [VLC - VideoLAN](https://www.videolan.org/vlc/index.pt.html)
   * [SMPlayer - Reprodutor multimédia para Windows e Linux - Site oficial](https://www.smplayer.info/)
 
-* **WWWOFFLE**
+* **WWWOFFLE**  
 para navegar offline usando um proxy.
 
   * [WWWOFFLE Homepage](https://www.gedanken.org.uk/software/wwwoffle/)
