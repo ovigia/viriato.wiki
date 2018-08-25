@@ -143,6 +143,7 @@ Torrents e open directories
 * [quidsup/notrack: NoTrack is a network-wide DNS server which blocks Tracking sites](https://github.com/quidsup/notrack)
 * [How to Install and Configure NoTrack](https://hooktube.com/watch?v=MHsrdGT5DzE)
 * [Let's Encrypt - Free SSL/TLS Certificates](https://letsencrypt.org/)
+* [How To Use DNSCrypt To Encrypt DNS Traffic On Linux](https://www.addictivetips.com/ubuntu-linux-tips/dnscrypt-to-encrypt-dns-traffic-linux/)
 
 
 
