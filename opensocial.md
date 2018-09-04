@@ -80,16 +80,26 @@ But the web GUI is rather limited and weird, as far as I can tell after just som
   Hubzilla: MySQL/MariaDB or PostgreSQL, PHP on the server, Clients: don't know, didn't care so far.  
   Mastodon: PostgreSQL, Ruby on the server, Clients: many iOS and Android clients available
 
+[Privacy and Tracking on the Fediverse | Lainblog](https://blog.soykaf.com/post/privacy-and-tracking-on-the-fediverse/)
+>“Unlisted” posts are not even in the ActivityPub standard. There’s no reason to expect any non-Mastodon server to respect the ‘unlisted’ setting, and they will most probably display those posts like public posts.
 
+>There is no end-to-end encryption on the Fediverse. Even direct messages are sent unencrypted. That means that the admin of any server that your message travelled to can read it by looking it up in the database. With the recent addition of an ElasticSearch server, this has become easier, although it was always possible. In the end, you’ll have to trust your admin and the admin of all the recipients with your data, so better keep that in mind when posting personal information.
 
+>While it is true that no fediverse software includes tracking by default, there is zero reason why it can’t be added. You will still have to evaluate the tracking status of the server you are on and can’t just rely on the software it uses. This is true for all fediverse servers, be they GNU Social, Hubzilla, PostActiv, Friendica, Mastodon or Pleroma.  
+Some people are afraid of corporations buying other services to get the users’ data. There is nothing that prevents this on the fediverse.
 
+[How Federation Works | Lainblog](https://blog.soykaf.com/post/how-federation-works/)
+>You follow someone  
+This is probably the easiest to understand: If you follow someone, their posts will reach your server, because their server will send the posts to your server.
 
+>Someone directly mentions you  
+Someone directly mentioning you will send the post to your server, so this post will end up in the federated timeline.
 
+>A post is repeated / boosted.  
+This will pull in the repeated post.
 
-
-
-
-
+>A post is favorited.  
+This is maybe less obvious, but Pleroma will pull in all the favorites of all the users that people are following on your instance as well. This is a mechanism that helps to make the federated timeline more likely to contain posts that you might like, but have not seen. Because of this, even small Pleroma instances often have a rather lively federated TL.
 
 
 
