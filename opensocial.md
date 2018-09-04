@@ -1,6 +1,8 @@
 # opensocial
 página dedicada às redes sociais abertas (free/open source software) e que permitem 'federation' tal como o email em que não precisamos de estar todos no mesmo provedor e mesmo assim conseguimos enviar email a toda a gente.
 
+![](https://matrix.org/_matrix/media/v1/thumbnail/matrix.org/yObexofIMCyNPHOgahJIsULu?width=800&height=600)
+
 ### links
 * [Hubzilla Announcements - announcements@project.hubzilla.org](https://project.hubzilla.org/channel/announcements/?f=&jsdisabled=0)
 
