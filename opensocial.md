@@ -24,8 +24,9 @@ página dedicada às redes sociais abertas (free/open source software) e que per
 * [TwitRSS.me - rss of twitter user feeds by screenscraping with perl](https://twitrss.me/)
 
 ### fediverse e federation
-![](https://cdn-images-1.medium.com/max/1043/1*3pEK-Fwq7bNOVcnXfVdNuQ.png)
-![](https://cdn-images-1.medium.com/max/1043/1*rEa3EGO1v1vC90E1t82UGA.png)
+![](https://matrix.org/_matrix/media/v1/thumbnail/matrix.org/enZUrDbULdyDmNQGCZGkKQLn?width=800&height=600)
+![](https://matrix.org/_matrix/media/v1/thumbnail/matrix.org/zEdVhlmvVkNWxIhAMnxNHaxq?width=800&height=600)
+
 
 * [A quick guide to The Free Network – We Distribute – Medium](https://medium.com/we-distribute/a-quick-guide-to-the-free-network-c069309f334)
 >The **Fediverse** has historically operated as a microblogging network, and uses the OStatus protocol for servers to communicate with one another. In all, it pulls together six different platforms: **GNU Social, postActiv, Pleroma, Mastodon, Friendica, and Hubzilla.**
