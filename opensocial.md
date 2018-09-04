@@ -8,6 +8,12 @@ página dedicada às redes sociais abertas (free/open source software) e que per
 
 ### links
 * [Hubzilla Announcements - announcements@project.hubzilla.org](https://project.hubzilla.org/channel/announcements/?f=&jsdisabled=0)
+* [I’ve been playing around with #friendica , #hubzilla , and #mastodo…](https://joindiaspora.com/posts/12523993#fa9eaac08efb0136869752540061b601)
+* [Got Zot — Mike Macgirvin – We Distribute – Medium](https://medium.com/we-distribute/got-zot-mike-macgirvin-45287601ff19)
+* 
+
+
+
 
 
 ### software / home server
