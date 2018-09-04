@@ -6,6 +6,7 @@ página dedicada às redes sociais abertas (free/open source software) e que per
 
 
 ### software / home server
+* [hubzilla · GitLab](https://framagit.org/hubzilla/)
 * [MediaGoblin](https://www.mediagoblin.org/)
 * [IPFS is the Distributed Web](https://ipfs.io/)
 * 
@@ -35,4 +36,5 @@ página dedicada às redes sociais abertas (free/open source software) e que per
 * [IWroteThis.co.uk Live: Distributed social networking in 2017: a review](https://iwrotethislive.blogspot.com/2017/11/distributed-social-networking-in-2017.html)
 * [My journey into the Fediverse: Three-ish days of overcoming friction and joining Mastodon.](https://hackernoon.com/my-journey-into-mastodon-three-ish-days-of-overcoming-friction-d8d80285c23c)
 * [The Do-Everything System: An in-depth review of Hubzilla 3.0.](https://medium.com/we-distribute/the-do-everything-system-an-in-depth-review-of-hubzilla-3-0-692204177d4e)
+* [I’ve been playing around with #friendica , #hubzilla , and #mastodo…](https://mondiaspora.net/posts/1997039)
 * 
