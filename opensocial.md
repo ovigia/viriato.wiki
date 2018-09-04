@@ -23,6 +23,10 @@ página dedicada às redes sociais abertas (free/open source software) e que per
 * [Pinafore – Home](https://pinafore.social/)
 * [Find your Twitter friends on Mastodon - Mastodon Bridge](https://bridge.joinmastodon.org/)
 * [TwitRSS.me - rss of twitter user feeds by screenscraping with perl](https://twitrss.me/)
+* [ovigia — Write.as](https://write.as/ovigia/)
+* [PixelFed - Federated Image Sharing](https://pixelfed.org/)
+>[pixelfed (@pixelfed@mastodon.social) - Mastodon](https://mastodon.social/@pixelfed)
+
 
 ### fediverse e federation
 ![](https://matrix.org/_matrix/media/v1/thumbnail/matrix.org/enZUrDbULdyDmNQGCZGkKQLn?width=800&height=600)
@@ -40,7 +44,8 @@ página dedicada às redes sociais abertas (free/open source software) e que per
 * [Fediverse](https://fediverse.party/)
 * [the federation - a statistics hub](https://the-federation.info/)
 
-
+* [Bringing blogging to the fediverse — Matt](https://write.as/matt/bringing-blogging-to-the-fediverse)
+>
 
 
 ### instâncias
