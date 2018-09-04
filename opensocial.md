@@ -19,6 +19,7 @@ página dedicada às redes sociais abertas (free/open source software) e que per
 
 ### online tools
 * [Halcyon for Mastodon](https://halcyon.cybre.space/login)
+* [Mastodon instances](https://instances.social/)
 * [Pinafore – Home](https://pinafore.social/)
 * [Find your Twitter friends on Mastodon - Mastodon Bridge](https://bridge.joinmastodon.org/)
 * [TwitRSS.me - rss of twitter user feeds by screenscraping with perl](https://twitrss.me/)
@@ -41,6 +42,12 @@ página dedicada às redes sociais abertas (free/open source software) e que per
 
 
 
+
+### instâncias
+* [mstdn.io - Mastodon](https://mstdn.io/about)
+* [Hubzilla ⟩⟩ Start](https://start.hubzilla.org/)
+* [Mastodon.host](https://mastodon.host/)
+* 
 
 
 
