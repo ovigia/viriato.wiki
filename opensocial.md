@@ -45,7 +45,9 @@ página dedicada às redes sociais abertas (free/open source software) e que per
 * [the federation - a statistics hub](https://the-federation.info/)
 
 * [Bringing blogging to the fediverse — Matt](https://write.as/matt/bringing-blogging-to-the-fediverse)
->
+>So far, most developers in the fediverse have been remaking centralized web services with ActivityPub support. There's PeerTube for video, PixelFed for social photos, Plume or Microblog.pub for blogging, and of course Mastodon and Pleroma for microblogging — among many others. I've loved watching the ecosystem grow over the past several months, but I also think more can be done, and getting AP support in Write.as was the first step to making this happen.
+
+>Today my idea is to split reading and writing across two ActivityPub-enabled products, Write.as and Read.as. The former will stay focused on writing and publishing; AP support will be almost invisible. Blogs can be followed via the web, RSS, email (soon), or ActivityPub-speaking services (for example, I can follow blogs with my Mastodon account, and then favorite or boost any posts to my followers there). Then Read.as would be the read-only counterpart; you go there when you want to stare at your screen for a while and read something interesting. It would be minimally social, avoid interrupting your life, and preserve your privacy — just like Write.as. 
 
 
 ### instâncias
