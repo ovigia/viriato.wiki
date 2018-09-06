@@ -107,6 +107,9 @@ This will pull in the repeated post.
 >A post is favorited.  
 This is maybe less obvious, but Pleroma will pull in all the favorites of all the users that people are following on your instance as well. This is a mechanism that helps to make the federated timeline more likely to contain posts that you might like, but have not seen. Because of this, even small Pleroma instances often have a rather lively federated TL.
 
+[Can I assume that these services (e.g. Mastodon and hubzilla) can talk to each o... | Hacker News](https://news.ycombinator.com/item?id=16669161)
+>As long as the two services implement a shared protocol like ActivityPub [1], then yes they can communicate! For instance, both Mastodon and PeerTube (p2p youtube clone) implement ActivityPub, and so can communicate. And although according to [2], hubzilla doesn't appear to currently implement ActivityPub, however there is an intermediary "Bridgy Fed" [3] which can bridge between Mastodon and hubzilla.
+[1] https://www.w3.org/TR/activitypub/ [2] https://activitypub.rocks/implementation-report/ [3] https://fed.brid.gy/ 
 
 
 
