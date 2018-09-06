@@ -20,7 +20,7 @@ página dedicada às redes sociais abertas (free/open source software) e que per
 * [hubzilla · GitLab](https://framagit.org/hubzilla/); [Hubzilla Demo](https://demo.hubzilla.org/network)
 * [MediaGoblin](https://www.mediagoblin.org/)
 * [IPFS is the Distributed Web](https://ipfs.io/)
-* 
+* [Kickball/awesome-selfhosted: This is a list of Free Software network services and web applications which can be hosted locally. Selfhosting is the process of locally hosting and managing applications instead of renting from SaaS providers.](https://github.com/Kickball/awesome-selfhosted)
 
 
 ### online tools
