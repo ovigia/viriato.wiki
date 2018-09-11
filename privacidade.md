@@ -146,6 +146,9 @@ Torrents e open directories
 * [How to Install and Configure NoTrack](https://hooktube.com/watch?v=MHsrdGT5DzE)
 * [Let's Encrypt - Free SSL/TLS Certificates](https://letsencrypt.org/)
 * [How To Use DNSCrypt To Encrypt DNS Traffic On Linux](https://www.addictivetips.com/ubuntu-linux-tips/dnscrypt-to-encrypt-dns-traffic-linux/)
+* [raw.githubusercontent.com/LukeSmithxyz/etc/master/ips](https://raw.githubusercontent.com/LukeSmithxyz/etc/master/ips)
+* [StevenBlack/hosts: Extending and consolidating hosts files from several well-curated sources like adaway.org, mvps.org, malwaredomainlist.com, someonewhocares.org, and potentially others. You can optionally invoke extensions to block additional sites by category.](https://github.com/StevenBlack/hosts)
+* 
 
 
 
