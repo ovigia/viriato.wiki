@@ -1,0 +1,36 @@
+# colectivismo
+página dedicada ao colectivismo reinante no mundo e do qual a UE é um dos exemplos mais claros, a par claro está dos USA, Austrália, Nova Zelândia, Canadá, Reino Unido etc
+
+bem como à máfia do copyright.
+
+[![G. Edward Griffin: How Socialism, Communism, Fascism are All the Same](https://i.ytimg.com/vi/005cahIsSXE/hqdefault.jpg)](https://www.youtube.com/watch?v=005cahIsSXE "G. Edward Griffin: How Socialism, Communism, Fascism are All the Same")
+
+## links
+* [Países - EUROPA | União Europeia](https://europa.eu/european-union/about-eu/countries_pt#tab-0-0)
+
+### máfia
+* [É o fim dos memes (e muito mais). PE aprova novas regras de Direitos de Autor](https://zap.aeiou.pt/luz-verde-internet-direitos-de-autor-217889#comment-315908)
+>Os opositores desta reforma – sobretudo plataformas Google, Apple, Facebook e Amazon, mas também organizações como a Electronic Frontier Foundation e figuras como o criador da World Wide Web, Tim Berners-Lee, ou o cofundador da Wikipedia, Jimmy Wales – alegam que o projeto vai colocar em perigo a gratuitidade de vários sites e vai penalizar o pluralismo na sociedade.
+
+* [GitHub: Changes to EU copyright law could derail open source distribution | ZDNet](https://www.zdnet.com/article/github-changes-to-eu-copyright-law-could-derail-open-source-distribution/)
+>A proposed European law would mandate that content providers utilize some kind of content filter to make sure rights holders get their royalties. But for a public open source code repository, such a contraption could be a nuisance, or it could be catastrophic.
+
+>"Automated upload filtering of code would require entirely new technology," stated GitHub Policy Director Mike Linksvayer, in a note to ZDNet Wednesday, "and would result in either vast numbers of false positives -- causing software to become much more fragile, literally breaking builds -- or vast numbers of false negatives -- because most software, including proprietary software, includes some open source components."
+
+>"Upload filters are especially concerning for software developers," wrote GitHub Policy Liaison Abby Vollmer, in a company blog post last March, "given that software developers create copyrightable works -- their code -- and those who choose an open source license want to allow that code to be shared."
+
+* [EU wants to require platforms to filter uploaded content (including code) | The GitHub Blog](https://blog.github.com/2018-03-14-eu-proposal-upload-filters-code/)
+>Upload filters (“censorship machines”) are one of the most controversial elements of the copyright proposal, raising a number of concerns, including:
+
+>* Privacy: Upload filters are a form of surveillance, effectively a “general monitoring obligation”
+prohibited by EU law
+
+>* Free speech: Requiring platforms to monitor content contradicts intermediary liability protections
+ in EU law and creates incentives to remove content
+
+>* Ineffectiveness: Content detection tools are flawed (generate false positives, don’t fit all kinds of content) and overly burdensome, especially for small and medium-sized businesses that might not be able to 
+afford them or the resulting litigation
+
+
+
+
