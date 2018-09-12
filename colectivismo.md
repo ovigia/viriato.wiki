@@ -31,6 +31,13 @@ prohibited by EU law
 >* Ineffectiveness: Content detection tools are flawed (generate false positives, don’t fit all kinds of content) and overly burdensome, especially for small and medium-sized businesses that might not be able to 
 afford them or the resulting litigation
 
+* [European MPs vote in favor of controversial copyright laws](https://www.engadget.com/2018/09/12/EU-copyright-directive-article-11-13-law-internet-ruling-censorship/)
+>The EU has voted on copyright reform (again), with members of European Parliament this time voting in favor of the extremely controversial Articles 11 and 13. The 438 to 226 vote, described as "the worst possible outcome" by some quarters, could have significant repercussions on the way we use the internet.
+
+>Article 11, also known as the "link tax", would require online platforms such as Google and Facebook to pay media companies to link to their content, while Article 13, the "upload filter", would force them to check all content uploaded to their sites and remove any copyrighted material.
+
+* [European Parliament Votes in Favor of Controversial Copyright Laws - Slashdot](https://tech.slashdot.org/story/18/09/12/1129224/european-parliament-votes-in-favor-of-controversial-copyright-laws)
+
 
 
 
