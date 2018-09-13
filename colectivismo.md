@@ -40,5 +40,27 @@ afford them or the resulting litigation
 
 [![EU Copyright Directive Passed: Is This How It Ends?](https://i.ytimg.com/vi/-D89qZ1jgzM/hqdefault.jpg)](https://www.bitchute.com/video/-D89qZ1jgzM/ "EU Copyright Directive Passed: Is This How It Ends?")
 
+![](https://juliareda.eu/wp-content/uploads/2018/09/copyright-plenary-13voss.png)
+
+* [Julia Reda – European Parliament endorses upload filters and “link tax”](https://juliareda.eu/2018/09/ep-endorses-upload-filters/)
+>Today’s decision is a severe blow to the free and open internet. By endorsing new legal and technical limits on what we can post and share online, the European Parliament is putting corporate profits over freedom of speech and abandoning long-standing principles that made the internet what it is today.
+
+>The Parliament’s version of Article 13 (366 for, 297 against) seeks to make all but the smallest internet platforms liable for any copyright infringements committed by their users. This law leaves sites and apps no choice but to install error-prone upload filters. Anything we want to publish will need to first be approved by these filters, and perfectly legal content like parodies and memes will be caught in the crosshairs.
+
+>The adopted version of Article 11 (393 for, 279 against) allows only “individual words” of news articles to be reproduced for free, including in hyperlinks – closely following an existing German law. Five years after the ‘link tax’ came into force in Germany, no journalist or publisher has made an extra penny, startups in the news sector have had to shut down and courts have yet to clear up the legal uncertainty on exactly where to draw the line. The same quagmire will now repeat at the EU level – no argument has been made why it wouldn’t, apart from wishful thinking.
+
+* [Today, Europe Lost The Internet. Now, We Fight Back. | Electronic Frontier Foundation](https://www.eff.org/deeplinks/2018/09/today-europe-lost-internet-now-we-fight-back)
+>Today, in a vote that split almost every major EU party, Members of the European Parliament adopted every terrible proposal in the new Copyright Directive and rejected every good one, setting the stage for mass, automated surveillance and arbitrary censorship of the internet: text messages like tweets and Facebook updates; photos; videos; audio; software code -- any and all media that can be copyrighted.
+
+>Three proposals passed the European Parliament, each of them catastrophic for free expression, privacy, and the arts:
+
+>1. Article 13: the Copyright Filters. All but the smallest platforms will have to defensively adopt copyright filters that examine everything you post and censor anything judged to be a copyright infringement.
+
+>2. Article 11: Linking to the news using more than one word from the article is prohibited unless you're using a service that bought a license from the news site you want to link to. News sites can charge anything they want for the right to quote them or refuse to sell altogether, effectively giving them the right to choose who can criticise them. Member states are permitted, but not required, to create exceptions and limitations to reduce the harm done by this new right.
+
+>3. Article 12a: No posting your own photos or videos of sports matches. Only the "organisers" of sports matches will have the right to publicly post any kind of record of the match. No posting your selfies, or short videos of exciting plays. You are the audience, your job is to sit where you're told, passively watch the game and go home.
+
+
+
 
 
