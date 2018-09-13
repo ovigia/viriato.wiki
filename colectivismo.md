@@ -38,6 +38,7 @@ afford them or the resulting litigation
 
 * [European Parliament Votes in Favor of Controversial Copyright Laws - Slashdot](https://tech.slashdot.org/story/18/09/12/1129224/european-parliament-votes-in-favor-of-controversial-copyright-laws)
 
+[![EU Copyright Directive Passed: Is This How It Ends?](https://i.ytimg.com/vi/-D89qZ1jgzM/hqdefault.jpg)](https://www.bitchute.com/video/-D89qZ1jgzM/ "EU Copyright Directive Passed: Is This How It Ends?")
 
 
 
