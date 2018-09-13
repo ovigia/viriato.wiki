@@ -60,6 +60,12 @@ afford them or the resulting litigation
 
 >3. Article 12a: No posting your own photos or videos of sports matches. Only the "organisers" of sports matches will have the right to publicly post any kind of record of the match. No posting your selfies, or short videos of exciting plays. You are the audience, your job is to sit where you're told, passively watch the game and go home.
 
+* [Eurodeputados apertam controlo dos direitos de autor na Internet | Direitos de autor | PÚBLICO](https://www.publico.pt/2018/09/12/tecnologia/noticia/eurodeputados-avancam-com-novas-leis-para-os-direitos-de-autor-1843803)
+>Tal como na votação anterior, a maioria dos eurodeputados portugueses votou favoravelmente a proposta. Desta vez, os socialistas Ana Gomes e Manuel dos Santos também estiveram a favor. Em Julho, Gomes tinha rejeitado a proposta e dos Santos tinha-se abstido.  
+A favor votaram ainda os eurodeputados portugueses António Marinho e Pinto, Carlos Coelho, José Inácio Faria, José Manuel Fernandes, Paulo Rangel, Fernando Ruas, Liliana Rodrigues, Maria João Rodrigues, Ricardo Serrão Santos, Nuno Melo, Pedro Silva Pereira e Carlos Zorrinho.
+
+>Contra estiveram João Ferreira, Marisa Matias, João Pimenta Lopes, Miguel Viegas, e Francisco Assis.  
+Cláudia Monteiro de Aguiar e Sofia Ribeiro não participaram na votação.
 
 
 
