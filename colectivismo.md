@@ -70,8 +70,10 @@ Cláudia Monteiro de Aguiar e Sofia Ribeiro não participaram na votação.
 ### SJWs - os idiotas dos marxistas "social justice warriors" 
 e a sua destruição da **meritocracia**.
 
-- [![THE ABSOLUTE STATE OF LINUX (Chad Stoicism)](https://i.ytimg.com/vi/pwn3gIipCjU/hqdefault.jpg)](https://www.bitchute.com/video/pwn3gIipCjU/ "THE ABSOLUTE STATE OF LINUX (Chad Stoicism)")
-- [![The Culture Wars Have Come to Linux](https://i.ytimg.com/vi/Oxbexh7wGj4/hqdefault.jpg)](https://www.bitchute.com/video/Oxbexh7wGj4/ "The Culture Wars Have Come to Linux")
+[![THE ABSOLUTE STATE OF LINUX (Chad Stoicism)](https://i.ytimg.com/vi/pwn3gIipCjU/hqdefault.jpg)](https://www.bitchute.com/video/pwn3gIipCjU/ "THE ABSOLUTE STATE OF LINUX (Chad Stoicism)")
+
+[![The Culture Wars Have Come to Linux](https://i.ytimg.com/vi/Oxbexh7wGj4/hqdefault.jpg)](https://www.bitchute.com/video/Oxbexh7wGj4/ "The Culture Wars Have Come to Linux")
+
 - [Linux devs threaten to pull contributions - Training & Development - iTnews](https://www.itnews.com.au/news/linux-devs-threaten-to-pull-contributions-513008)
 - [Linux developers threaten to pull “kill switch” – LULZ](https://lulz.com/linux-devs-threaten-killswitch-coc-controversy-1252/)
 - [CodeOfConflict\Documentation - kernel/git/torvalds/linux.git - Linux kernel source tree](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/CodeOfConflict?id=ddbd2b7ad99a418c60397901a0f3c997d030c65e)
