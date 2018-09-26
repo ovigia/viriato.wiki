@@ -139,5 +139,9 @@ Contributors: You were promised something, you laboured for that promise, and no
 Additionally, regarding those who promoted the Code of Conduct to be used against the linux kernel contributors, knowing full well the effect it would have and desiring those effects; recovery for the ejected contributors via a tortious interference claim may be possible. 
 ```
 
+- [Linux-Kernel Archive: On holy wars, and a plea for peace](http://lkml.iu.edu/hypermail/linux/kernel/1809.2/06864.html "Eric Raymond")
+- [Groklaw - The Non-Revocable GPL](http://www.groklaw.net/article.php?story=2006062204552163)
+- [open source - Can GPL licensed code be close sourced later by the author? - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/98774/can-gpl-licensed-code-be-close-sourced-later-by-the-author/98775)
+- 
 
 
