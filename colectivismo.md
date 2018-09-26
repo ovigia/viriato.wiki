@@ -142,6 +142,12 @@ Additionally, regarding those who promoted the Code of Conduct to be used agains
 - [Linux-Kernel Archive: On holy wars, and a plea for peace](http://lkml.iu.edu/hypermail/linux/kernel/1809.2/06864.html "Eric Raymond")
 - [Groklaw - The Non-Revocable GPL](http://www.groklaw.net/article.php?story=2006062204552163)
 - [open source - Can GPL licensed code be close sourced later by the author? - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/98774/can-gpl-licensed-code-be-close-sourced-later-by-the-author/98775)
-- 
+- [New Code of Conduct with Linux Kernel Development - YouTube](https://www.youtube.com/watch?v=mh0s_6_1C1A)
+- [Linux vs Social Justice Warriors - YouTube](https://www.youtube.com/watch?v=ddD6Yn3XZuM)
+
+
+
+
+
 
 
