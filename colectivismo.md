@@ -67,8 +67,8 @@ A favor votaram ainda os eurodeputados portugueses António Marinho e Pinto, Car
 >Contra estiveram João Ferreira, Marisa Matias, João Pimenta Lopes, Miguel Viegas, e Francisco Assis.  
 Cláudia Monteiro de Aguiar e Sofia Ribeiro não participaram na votação.
 
-### SJWs - os idiotas dos "social justice warriors" 
-e a sua destruição da meritocracia.
+### SJWs - os idiotas dos marxistas "social justice warriors" 
+e a sua destruição da **meritocracia**.
 
 - [THE ABSOLUTE STATE OF LINUX (Chad Stoicism)](https://www.bitchute.com/video/pwn3gIipCjU/)
 - [The Culture Wars Have Come to Linux](https://www.bitchute.com/video/Oxbexh7wGj4/)
