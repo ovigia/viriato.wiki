@@ -67,6 +67,42 @@ A favor votaram ainda os eurodeputados portugueses António Marinho e Pinto, Car
 >Contra estiveram João Ferreira, Marisa Matias, João Pimenta Lopes, Miguel Viegas, e Francisco Assis.  
 Cláudia Monteiro de Aguiar e Sofia Ribeiro não participaram na votação.
 
+### SJWs - os idiotas dos "social justice warriors" 
+e a sua destruição da meritocracia.
 
+- [THE ABSOLUTE STATE OF LINUX (Chad Stoicism)](https://www.bitchute.com/video/pwn3gIipCjU/)
+- [The Culture Wars Have Come to Linux](https://www.bitchute.com/video/Oxbexh7wGj4/)
+- [Linux devs threaten to pull contributions - Training & Development - iTnews](https://www.itnews.com.au/news/linux-devs-threaten-to-pull-contributions-513008)
+- [Linux developers threaten to pull “kill switch” – LULZ](https://lulz.com/linux-devs-threaten-killswitch-coc-controversy-1252/)
+- [CodeOfConflict\Documentation - kernel/git/torvalds/linux.git - Linux kernel source tree](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/CodeOfConflict?id=ddbd2b7ad99a418c60397901a0f3c997d030c65e)
+>Code of Conflict
+----------------
 
+>The Linux kernel development effort is a very personal process compared
+to "traditional" ways of developing software.  Your code and ideas
+behind it will be carefully reviewed, often resulting in critique and
+criticism.  The review will almost always require improvements to the
+code before it can be included in the kernel.  Know that this happens
+because everyone involved wants to see the best possible solution for
+the overall success of Linux.  This development process has been proven
+to create the most robust operating system kernel ever, and we do not
+want to do anything to cause the quality of submission and eventual
+result to ever decrease.
+
+>If however, anyone feels personally abused, threatened, or otherwise
+uncomfortable due to this process, that is not acceptable.  If so,
+please contact the Linux Foundation's Technical Advisory Board at
+<tab@lists.linux-foundation.org>, or the individual members, and they
+will work to resolve the issue to the best of their ability.  For more
+information on who is on the Technical Advisory Board and what their
+role is, please see:
+	http://www.linuxfoundation.org/programs/advisory-councils/tab
+
+>As a reviewer of code, please strive to keep things civil and focused on
+the technical issues involved.  We are all humans, and frustrations can
+be high on both sides of the process.  Try to keep in mind the immortal
+words of Bill and Ted, "Be excellent to each other."
+
+- [kernel/git/torvalds/linux.git - Linux kernel source tree](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8a104f8b5867c682d994ffa7a74093c54469c11f)
+- 
 
