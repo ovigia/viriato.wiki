@@ -149,6 +149,7 @@ Additionally, regarding those who promoted the Code of Conduct to be used agains
 
 >**"And I'm still not apologising for my gender or the colour of my skin, or the fact that I happen to have the common sexual orientation"** 
 
+- [Eric S. Raymond Speaks in Regards to the Linux Code of Conduct [Updated] - SoylentNews](https://soylentnews.org/article.pl?sid=18/09/26/127239)
 - 
 
 
