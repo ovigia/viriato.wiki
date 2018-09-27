@@ -144,6 +144,8 @@ Additionally, regarding those who promoted the Code of Conduct to be used agains
 - [open source - Can GPL licensed code be close sourced later by the author? - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/98774/can-gpl-licensed-code-be-close-sourced-later-by-the-author/98775)
 - [New Code of Conduct with Linux Kernel Development - YouTube](https://www.youtube.com/watch?v=mh0s_6_1C1A)
 - [Linux vs Social Justice Warriors - YouTube](https://www.youtube.com/watch?v=ddD6Yn3XZuM)
+- [Linus Torvalds: 'I'll never be cuddly but I can be more polite' (BBC) [LWN.net]](https://lwn.net/Articles/766903/)
+>The BBC [talked with Linus Torvalds](https://www.bbc.co.uk/news/technology-45664640) about recent events. **"Will everybody be happy? No. People who don't like my blunt behaviour even when I'm not being actively nasty about it will just see that as 'look, nothing changed'. I'm trying to get rid of my outbursts, and be more polite about things, but technically wrong is still technically wrong, and I won't start accepting bad code just to make people feel better about themselves."**
 
 
 
