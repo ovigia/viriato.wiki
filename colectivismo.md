@@ -147,7 +147,9 @@ Additionally, regarding those who promoted the Code of Conduct to be used agains
 - [Linus Torvalds: 'I'll never be cuddly but I can be more polite' (BBC) [LWN.net]](https://lwn.net/Articles/766903/)
 >The BBC [talked with Linus Torvalds](https://www.bbc.co.uk/news/technology-45664640) about recent events. **"Will everybody be happy? No. People who don't like my blunt behaviour even when I'm not being actively nasty about it will just see that as 'look, nothing changed'. I'm trying to get rid of my outbursts, and be more polite about things, but technically wrong is still technically wrong, and I won't start accepting bad code just to make people feel better about themselves."**
 
+>**"And I'm still not apologising for my gender or the colour of my skin, or the fact that I happen to have the common sexual orientation"** 
 
+- 
 
 
 
