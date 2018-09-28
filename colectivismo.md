@@ -152,8 +152,14 @@ Additionally, regarding those who promoted the Code of Conduct to be used agains
 - [Eric S. Raymond Speaks in Regards to the Linux Code of Conduct [Updated] - SoylentNews](https://soylentnews.org/article.pl?sid=18/09/26/127239)
 - [Linux programmers opposed to new Code of Conduct threaten to pull code from project | Packt Hub](https://hub.packtpub.com/linux-programmers-opposed-to-new-code-of-conduct-threaten-to-pull-code-from-project/)
 
-
-
+### Banca (dinheiro é débito)
+- [Who Controls All of Our Money? - YouTube](https://www.youtube.com/watch?v=mQUhJTxK5mA)
+- [Money vs Currency - Hidden Secrets Of Money Episode 1 - Mike Maloney - YouTube](https://www.youtube.com/watch?v=DyV0OfU3-FU)
+- [Hidden Secrets Of Money - Mike Maloney T1 • E2 Seven Stages Of Empire - Hidden Secrets Of Money Episode 2 - Mike Maloney GoldSilver (w/ Mike Maloney) • 1,4 M visualizações](https://www.youtube.com/watch?v=EdSq5H7awi8)
+- [Hidden Secrets Of Money - Mike Maloney T1 • E3 Death Of The US Dollar On A Timeline - Hidden Secrets Of Money Episode 3 - Mike Maloney GoldSilver (w/ Mike Maloney) • 1,2 M visualizações](https://www.youtube.com/watch?v=y-IemeM-Ado)
+- [Century of Enslavement: The History of The Federal Reserve : The Corbett Report](https://www.corbettreport.com/federalreserve/)
+- [Century of Enslavement: The History of The Federal Reserve - YouTube](https://www.youtube.com/watch?v=5IJeemTQ7Vk&t=4819s)
+-
 
 
 
