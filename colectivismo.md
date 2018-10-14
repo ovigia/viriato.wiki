@@ -164,6 +164,7 @@ Additionally, regarding those who promoted the Code of Conduct to be used agains
 
 ## cgwhoax
 - [The IPCC Prepares to Release More Hot Air — Steemit](https://steemit.com/climate/@corbettreport/the-ipcc-prepares-to-release-more-hot-air)
+>Hailed as the measured conclusion of the world's leading experts in the relevant scientific fields, the IPCC's assessment reports are in fact political documents written largely by political appointees and based not on peer-reviewed research, but on the activist literature of globalist-funded environmental organizations. This is not even controversial. Veteran journalist Donna Laframboise's well-reviewed 2011 IPCC exposé, The Delinquent Teenager Who Was Mistaken for the World's Top Climate Expert, documents in exhaustive detail the grad students, political operatives and non-credentialed laymen who are largely responsible for the report, and proves that the IPCC's claim to be based purely on peer-reviewed scientific literature is a bald-faced lie.
 - [Hubzilla Start](https://start.hubzilla.org/search?search=%23cgwhoax+)
 
 
