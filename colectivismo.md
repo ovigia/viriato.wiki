@@ -162,4 +162,8 @@ Additionally, regarding those who promoted the Code of Conduct to be used agains
 -
 
 
+## cgwhoax
+- [The IPCC Prepares to Release More Hot Air — Steemit](https://steemit.com/climate/@corbettreport/the-ipcc-prepares-to-release-more-hot-air)
+- [Hubzilla Start](https://start.hubzilla.org/search?search=%23cgwhoax+)
+
 
