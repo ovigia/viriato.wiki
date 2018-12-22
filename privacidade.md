@@ -103,6 +103,162 @@ Apenas os browsers da [Mozilla](https://www.mozilla.org) (via [gecko](https://en
             19. [Firefox test pilot](https://testpilot.firefox.com/)
             20. [Chrome Store Foxified ](https://addons.mozilla.org/pt-PT/firefox/addon/chrome-store-foxified/)
             21. [Copy as Markdown](https://addons.mozilla.org/en-GB/firefox/addon/copy-as-markdown/)
+            22. [Night Owl – Get this Extension for 🦊 Firefox (en-US)](https://addons.mozilla.org/en-US/firefox/addon/night_owl/)
+            23. [Mozilla removed the add-on? · Issue #82 · iamadamdev/bypass-paywalls-firefox](https://github.com/iamadamdev/bypass-paywalls-firefox/issues/82#issuecomment-441105276)
+            24. [Form History Control – Get this Extension for 🦊 Firefox (en-US)](https://addons.mozilla.org/en-US/firefox/addon/form-history-control/)
+            25. [Enhancer for YouTube™ – Get this Extension for 🦊 Firefox (en-US)](https://addons.mozilla.org/en-US/firefox/addon/enhancer-for-youtube/)
+            26. [Open With – Get this Extension for 🦊 Firefox (en-US)](https://addons.mozilla.org/en-US/firefox/addon/open-with/)
+            27. [Simple Translate – Get this Extension for 🦊 Firefox (en-US)](https://addons.mozilla.org/en-US/firefox/addon/simple-translate/)
+            28. [Midnight Lizard – Get this Extension for 🦊 Firefox (en-US)](https://addons.mozilla.org/en-US/firefox/addon/midnight-lizard-quantum/)
+            29. 
+
+```
+Name: Awesome RSS
+Version: 1.3.5
+Enabled: true
+ID: {97d566da-42c5-4ef4-a03b-5a2e5f7cbcb2}
+
+Name: Bypass Paywalls
+Version: 1.4.3
+Enabled: true
+ID: iamadamdev@hotmail.com
+
+Name: Context Plus
+Version: 0.6.0
+Enabled: true
+ID: {bb682c45-3136-4213-bf29-5f5833080bf4}
+
+Name: Cookie AutoDelete
+Version: 2.2.0
+Enabled: true
+ID: CookieAutoDelete@kennydo.com
+
+Name: Copy as Markdown
+Version: 2.3.0
+Enabled: true
+ID: jid1-tfBgelm3d4bLkQ@jetpack
+
+Name: Decentraleyes
+Version: 2.0.8
+Enabled: true
+ID: jid1-BoFifL9Vbdl2zQ@jetpack
+
+Name: Enhancer for YouTube™
+Version: 2.0.81
+Enabled: true
+ID: enhancerforyoutube@maximerf.addons.mozilla.org
+
+Name: Feedbro
+Version: 3.37.8
+Enabled: true
+ID: {a9c2ad37-e940-4892-8dce-cd73c6cbbc0c}
+
+Name: Firefox Multi-Account Containers
+Version: 6.0.1
+Enabled: true
+ID: @testpilot-containers
+
+Name: Form History Control (II)
+Version: 2.3.0.0
+Enabled: true
+ID: formhistory@yahoo.com
+
+Name: Foxy Gestures
+Version: 1.2.4
+Enabled: true
+ID: {e839c3f9-298e-4cd0-99e0-464431cb7c34}
+
+Name: Google Container
+Version: 1.3.4
+Enabled: true
+ID: @contain-google
+
+Name: KeePassHttp-Connector
+Version: 1.0.11
+Enabled: true
+ID: keepasshttp-connector@addons.brandt.tech
+
+Name: Midnight Lizard
+Version: 10.1.6
+Enabled: true
+ID: {8fbc7259-8015-4172-9af1-20e1edfbbd3a}
+
+Name: Native Dark
+Version: 1.6
+Enabled: true
+ID: {cdb8acd8-90c1-456d-add2-608ceeeb15bc}
+
+Name: Night Owl🔥
+Version: 0.3.3
+Enabled: true
+ID: {74997d71-ea10-4020-921b-47056dd7d28c}
+
+Name: Open With
+Version: 7.2
+Enabled: true
+ID: openwith@darktrojan.net
+
+Name: Print Edit WE
+Version: 23.6
+Enabled: true
+ID: printedit-we@DW-dev
+
+Name: Privacy Badger
+Version: 2018.12.17
+Enabled: true
+ID: jid1-MnnxcxisBPnSXQ@jetpack
+
+Name: Privacy Settings
+Version: 0.3.7
+Enabled: true
+ID: jid1-CKHySAadH4nL6Q@jetpack
+
+Name: Save Page WE
+Version: 12.6
+Enabled: true
+ID: savepage-we@DW-dev
+
+Name: server-spy
+Version: 1.2
+Enabled: true
+ID: {304aab2b-aa32-4cda-a7d6-42287db16a34}
+
+Name: Simple Translate
+Version: 1.9.1
+Enabled: true
+ID: simple-translate@sienori
+
+Name: Smart HTTPS
+Version: 0.2.5
+Enabled: true
+ID: {b3e677f4-1150-4387-8629-da738260a48e}
+
+Name: Tab Suspender (memory saver)
+Version: 0.2.6
+Enabled: true
+ID: {e225ac78-5e83-484b-a16b-b6ed0924212f}
+
+Name: Tree Tabs
+Version: 1.8.9
+Enabled: true
+ID: TreeTabs@jagiello.it
+
+Name: Twitter Container
+Version: 1.3.1
+Enabled: true
+ID: @contain-twitter
+
+Name: uBlock Origin
+Version: 1.17.4
+Enabled: true
+ID: uBlock0@raymondhill.net
+
+Name: KeePassXC-Browser
+Version: 1.3.0
+Enabled: false
+ID: keepassxc-browser@keepassxc.org
+```
+
 
 * **youtube-dl**  
 em vez de aceder ao youtube, na linha de comandos usando o [youtube-dl](https://rg3.github.io/youtube-dl/) e este script [Shell script cron job to download YouTube videos from your subscription feed · GitHub](https://gist.github.com/vmassuchetto/10338703) bem como um video player.
