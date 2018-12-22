@@ -296,6 +296,7 @@ Torrents e open directories
 3. [zooqle](https://zooqle.com/) ou via proxy _opennic_ [Zooqle: Verified torrents](http://proxy.opennicproject.org/proxy.php?q=aHR0cHM6Ly96b29xbGUuY29tLw%3D%3D)
 4. [lumpysoft](https://lumpysoft.com/)
 5. [The Proxy Bay - Unblock The Pirate Bay](https://proxybay.bz/)
+6. [The Official Home of YIFY Movies Torrent Download - YTS](https://yts.pt/)
 
 #### DNS e SSL
 * [quidsup/notrack: NoTrack is a network-wide DNS server which blocks Tracking sites](https://github.com/quidsup/notrack)
