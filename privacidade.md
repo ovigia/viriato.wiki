@@ -297,6 +297,7 @@ Torrents e open directories
 4. [lumpysoft](https://lumpysoft.com/)
 5. [The Proxy Bay - Unblock The Pirate Bay](https://proxybay.bz/)
 6. [The Official Home of YIFY Movies Torrent Download - YTS](https://yts.pt/)
+7. [Download music, movies, games, software! The Pirate Bay - The galaxy's most resilient BitTorrent site](https://pirateproxy.id/)
 
 #### DNS e SSL
 * [quidsup/notrack: NoTrack is a network-wide DNS server which blocks Tracking sites](https://github.com/quidsup/notrack)
