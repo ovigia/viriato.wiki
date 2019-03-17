@@ -286,7 +286,8 @@ Não uso o duckduckgo (ddg), **principalmente** porque está alojado nos EUA e c
 1. [Startpage](https://www.startpage.com/do/mypage.pl?prf=dccfe8d08f09aaf68f9a5bb6edc12c1e) - baseado na Europa
 2. [Qwant](https://www.qwant.com/) - baseado na Europa
 3. [SearX](https://www.searx.me/); [Search the Web Privately with Your Own Locally Hosted Searx Instance](https://www.youtube.com/watch?v=fKOorVJzQas&list=PL4zzNO1AFRUl8HhXpDFH8u-lIiqaBKuGT)
-4. [Search results without being spyed on. no 'filter bubble'.](https://search.fuckoffgoogle.net/)
+4. [searx](https://search.disroot.org/)
+5. [Search results without being spyed on. no 'filter bubble'.](https://search.fuckoffgoogle.net/)
 
 _**Outros**_  
 Torrents e open directories		
