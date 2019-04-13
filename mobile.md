@@ -56,9 +56,11 @@ without proprietary closed software")
 * [yalpstore](https://github.com/yeriomin/YalpStore)
 
 #### Projectos
+* [These are the best custom ROMs for Android | AndroidPIT](https://www.androidpit.com/best-custom-roms-for-android#Lineage-microg)
 * [LineageOS – LineageOS Android Distribution](https://www.lineageos.org/)
 * [Replicant](https://www.replicant.us/)
-* 
+* [Resurrection Remix OS | Get Resurrected](https://www.resurrectionremix.com/)
+
 
 
 Software a instalar numa distro GNU/Linux, meu caso [Debian](https://www.debian.org/) ou derivados como a [MXLinux](https://mxlinux.org/)
