@@ -37,7 +37,7 @@ Fazer unlock e instalar ROM, LineageOS no Moto G2 Titan (2014) por forma a retir
 * [How to root and install TWRP recovery on Moto G2 2014](https://www.droidthunder.com/root-install-twrp-recovery-moto-g2-2014/)
 * [ADB and Fastboot commands](https://www.rootjunky.com/learn-android/adb-and-fastboot-setup-commands/)
 * [How to Avoid Funding the American Deep State | Minds](https://www.minds.com/KevinSarpei/blog/how-to-avoid-funding-the-american-deep-state-857779708451414016)
-
+* [Privacy on Android: A Definitive Guide - YouTube](https://www.youtube.com/watch?v=WSNGK9gmdpg)
 
 #### Tools
 * [TWRP for titan](https://dl.twrp.me/titan/)
@@ -48,6 +48,7 @@ without proprietary closed software")
 
 #### App Store
 * [f-droid](https://f-droid.org)
+* [Aptoide | Transfere, encontra e partilha os melhores jogos e apps para Android](https://pt.aptoide.com/)
 * [fossdroid](https://fossdroid.com/)
 * [yalpstore](https://github.com/yeriomin/YalpStore)
 
