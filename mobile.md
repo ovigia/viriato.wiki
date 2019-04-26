@@ -63,7 +63,7 @@ without proprietary closed software")
 * [LineageOS – LineageOS Android Distribution](https://www.lineageos.org/)
 * [Replicant](https://www.replicant.us/)
 * [Resurrection Remix OS | Get Resurrected](https://www.resurrectionremix.com/)
-
+* [/e/ solutions – /e/](https://e.foundation/e-solutions/)
 
 
 Software a instalar numa distro GNU/Linux, meu caso [Debian](https://www.debian.org/) ou derivados como a [MXLinux](https://mxlinux.org/)
