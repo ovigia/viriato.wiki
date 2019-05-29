@@ -32,7 +32,8 @@ página dedicada às redes sociais abertas (free/open source software) e que per
 * [ovigia — Write.as](https://write.as/ovigia/)
 * [PixelFed - Federated Image Sharing](https://pixelfed.org/)
 >[pixelfed (@pixelfed@mastodon.social) - Mastodon](https://mastodon.social/@pixelfed)
-
+* [scuttlebutt . Introduction · GitBook](https://www.scuttlebutt.nz/)
+* [Scuttlebutt - a decentralized secure p2p social networking platform - YouTube](https://www.youtube.com/watch?v=esEUlrBKIn8)
 
 ### fediverse e federation
 ![](https://matrix.org/_matrix/media/v1/thumbnail/matrix.org/enZUrDbULdyDmNQGCZGkKQLn?width=800&height=600)
