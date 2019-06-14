@@ -7,7 +7,7 @@ bem como à máfia do copyright.
 
 [![Vladimir Bukovsky: EU = USSR - YouTube](https://i.ytimg.com/vi/m41Tdl5mvdg/hqdefault.jpg)](https://www.youtube.com/watch?v=m41Tdl5mvdg "Vladimir Bukovsky: EU = USSR")
 
-[![Yuri Bezmenov: Deception Was My Job (Complete) - YouTube](https://i.ytimg.com/vi/y3qkf3bajd4/hqdefault.jpg))](https://www.youtube.com/watch?v=y3qkf3bajd4 "Yuri Bezmenov: Deception Was My Job (Complete)")
+[![Yuri Bezmenov: Deception Was My Job (Complete) - YouTube](https://i.ytimg.com/vi/y3qkf3bajd4/hqdefault.jpg)](https://www.youtube.com/watch?v=y3qkf3bajd4 "Yuri Bezmenov: Deception Was My Job (Complete)")
 
 ## links
 * [Países - EUROPA | União Europeia](https://europa.eu/european-union/about-eu/countries_pt#tab-0-0)
