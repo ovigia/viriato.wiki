@@ -5,6 +5,10 @@ bem como à máfia do copyright.
 
 [![G. Edward Griffin: How Socialism, Communism, Fascism are All the Same](https://i.ytimg.com/vi/005cahIsSXE/hqdefault.jpg)](https://www.youtube.com/watch?v=005cahIsSXE "G. Edward Griffin: How Socialism, Communism, Fascism are All the Same")
 
+[![Vladimir Bukovsky: EU = USSR - YouTube](https://i.ytimg.com/vi/m41Tdl5mvdg/hqdefault.jpg)](https://www.youtube.com/watch?v=m41Tdl5mvdg "Vladimir Bukovsky: EU = USSR")
+
+[Yuri Bezmenov: Deception Was My Job (Complete) - YouTube](https://www.youtube.com/watch?v=y3qkf3bajd4)
+
 ## links
 * [Países - EUROPA | União Europeia](https://europa.eu/european-union/about-eu/countries_pt#tab-0-0)
 
