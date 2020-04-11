@@ -165,6 +165,8 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 - [Coronavirus - Wikipedia](https://en.wikipedia.org/wiki/Coronavirus)
 
 
+[top](#)
+
 
 #### [1] Estado de Emergência
 
@@ -172,6 +174,8 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 - [Estado de emergência: o que diz o decreto, que implicações tem e quanto tempo dura – Executive Digest](https://executivedigest.sapo.pt/estado-de-emergencia-o-que-diz-o-decreto-que-implicacoes-tem-e-quanto-tempo-dura/)
 - [Estado de emergência: O que tem de estar aberto ou fechado - ZAP](https://zap.aeiou.pt/estado-emergencia-aberto-fechado-314991)
 
+
+[top](#)
 
 
 #### [2] Direitos Liberdades e garantias
@@ -181,7 +185,7 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 - [Polícias pedem comprovativos de deslocações, mas lei não permite - ZAP](https://zap.aeiou.pt/comprovativos-deslocacoes-lei-permite-316279)
 
 
-
+[top](#)
 
 
 #### [3] Credibilidade dos números apresentados
@@ -255,7 +259,9 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 	
 > *In other words, the number of people infected in Britain is either very large, very small, or middling. This may sound unhelpful, but that is precisely the point. **“We need much more data about who has been exposed to inform policy,”** Klenerman said.*
 	
-	
+
+[top](#)
+
 
 #### [4] Especialistas contestam números e procedimentos
 
@@ -354,8 +360,8 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 	
 > ***The pandemics in 1918 (H1N1), 1957 (H2N2) and 1968 (H3N2) were characterised by major excess morbidity and mortality as a consequence of viral reassortment. For the same reason, the novel influenza A (H1N1) virus was suspected to be highly pathogenic since its rapid spread in Mexico in 2009.** Therefore, the emergence of novel H1N1 influenza in 2009 has been a major challenge for public health and medical institutions and a global pandemic was declared in July 2009 [3].*
 	
-	
-	
+
+[top](#)
 
 
 #### [5] Consequências das medidas tomadas
@@ -367,6 +373,7 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 
 
 
+[top](#)
 
 
 
@@ -410,6 +417,10 @@ em nenhuma outra pandemia as pessoas saudáveis foram colocadas em quarentena e 
 - [Coronavírus. Glovo transportou amostras de sangue do hospital Beatriz Ângelo para o Instituto Ricardo Jorge? - Polígrafo](https://poligrafo.sapo.pt/fact-check/coronavirus-hospital-beatriz-angelo-contratou-glovo-para-recolher-amostras-de-sangue)
 
 
+[top](#)
+
+
+
 ### O COVID-19 ocorreu de forma natural ou é uma experiência ou uma arma biológica?
 - [Chinese Biological Experiments To Infect Humans With Coronavirus Exposed In 2015 By Italian State Media | Zero Hedge](https://www.zerohedge.com/geopolitical/chinese-biological-experiments-infect-humans-coronavirus-exposed-2015-italian-state)
 - [Inside the Chinese lab poised to study world's most dangerous pathogens : Nature News & Comment](https://www.nature.com/news/inside-the-chinese-lab-poised-to-study-world-s-most-dangerous-pathogens-1.21487)
@@ -428,6 +439,6 @@ em nenhuma outra pandemia as pessoas saudáveis foram colocadas em quarentena e 
 
 
 
-
+[top](#)
 
 
