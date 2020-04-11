@@ -173,12 +173,10 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 - [Governo declara Estado de Alerta em todo o país (e anuncia 30 medidas) - ZAP](https://zap.aeiou.pt/governo-declara-estado-alerta-todo-pais-313537)
 - [Estado de emergência: o que diz o decreto, que implicações tem e quanto tempo dura – Executive Digest](https://executivedigest.sapo.pt/estado-de-emergencia-o-que-diz-o-decreto-que-implicacoes-tem-e-quanto-tempo-dura/)
 - [Estado de emergência: O que tem de estar aberto ou fechado - ZAP](https://zap.aeiou.pt/estado-emergencia-aberto-fechado-314991)
-- [France Developing Surveillance App Called "StopCovid" To Mitigate Virus Spread | Zero Hedge](https://www.zerohedge.com/technology/france-developing-surveillance-app-called-stopcovid-mitigate-virus-spread)
-- [World Is "Sleepwalking Into Surveillance State" As COVID-19 Crackdowns Escalate | Zero Hedge](https://www.zerohedge.com/technology/world-sleepwalking-surveillance-state-covid-19-crackdowns-escalate)
-> ***HRW notes that 24 countries have already installed widespread surveillance tools that track people for quarantine enforcement purposes.*** 
-> ***Edward Snowden, last week warned that the temporary mass surveillance, built to combat the virus, will not be so temporary, and the new measures are the new normal. He said the virus is the perfect cover to usher in the Orwellian mass surveillance state and will long outlast the virus.***
 
-- [Episode 375 – Corona World Order : The Corbett Report](https://www.corbettreport.com/coronaworldorder/)
+
+
+
 
 
 [top](#)
@@ -189,6 +187,57 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 - [PSP com listas atualizadas de pessoas obrigadas a confinamento - TSF](https://www.tsf.pt/portugal/sociedade/psp-com-listas-atualizadas-de-pessoas-obrigadas-a-confinamento-11993268.html)
 - [Cidadãos denunciam cidadãos. Câmara de Setúbal reformula linha de alerta - TSF](https://www.tsf.pt/portugal/politica/cidadaos-denunciam-cidadaos-camara-de-setubal-reformula-linha-de-alerta-11986718.html)
 - [Polícias pedem comprovativos de deslocações, mas lei não permite - ZAP](https://zap.aeiou.pt/comprovativos-deslocacoes-lei-permite-316279)
+- [Em Portimão toca uma sirene sempre que alguém sai de casa sem justificação - TSF](https://www.tsf.pt/portugal/sociedade/em-portimao-toca-uma-sirene-sempre-que-alguem-sai-de-casa-sem-justificacao-12050993.html)
+
+Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Condicionamento_cl%C3%A1ssico)
+
+> Ao toque da sirene, a ordem é clara: recolher obrigatório de todos aqueles que não precisem mesmo de estar na rua. A sirene dos bombeiros de Portimão vai tocar cada vez que uma pessoa sair à rua desnecessariamente. 
+> O objetivo é evitar que os cidadãos desobedeçam à quarentena em vigor devido à pandemia da Covid-19.
+
+- [France Developing Surveillance App Called "StopCovid" To Mitigate Virus Spread | Zero Hedge](https://www.zerohedge.com/technology/france-developing-surveillance-app-called-stopcovid-mitigate-virus-spread)
+- [World Is "Sleepwalking Into Surveillance State" As COVID-19 Crackdowns Escalate | Zero Hedge](https://www.zerohedge.com/technology/world-sleepwalking-surveillance-state-covid-19-crackdowns-escalate)
+> ***HRW notes that 24 countries have already installed widespread surveillance tools that track people for quarantine enforcement purposes.*** 
+> ***Edward Snowden, last week warned that the temporary mass surveillance, built to combat the virus, will not be so temporary, and the new measures are the new normal. He said the virus is the perfect cover to usher in the Orwellian mass surveillance state and will long outlast the virus.***
+
+- [Episode 375 – Corona World Order : The Corbett Report](https://www.corbettreport.com/coronaworldorder/)
+- [Is The COVID-19 Outbreak A Trojan Horse To Increase Smartphone Surveillance? | Zero Hedge](https://www.zerohedge.com/technology/covid-19-outbreak-trojan-horse-increase-smartphone-surveillance)
+> The coronavirus outbreak is proving to be the Trojan horse that justifies increased digital surveillance via our smartphones.
+> in China citizens now require a smartphone application’s permission to travel around the country and internationally.
+> Israel and Poland have also implemented their own spying to monitor those suspected or confirmed to be infected with the COVID-19 virus. Israel has gone the more extreme route, and has now given itself authority to surveil any citizen without a court warrant.
+> Poland on the other hand is requiring those diagnosed with COVID-19 ordered to self-isolate to send authorities a selfie using an app. Which, if Poles don’t respond back in 20 minutes with a smiling face, they risk a visit from police.
+> Singapore has asked citizens to download an app which uses Bluetooth to track whether they’ve been near anyone diagnosed with the virus; and Taiwan, although not using a smartphone, has introduced “electronic fences” which alert police if suspected patients leave their homes.
+> in the U.S. as reported by the Washington Post, smartphones are being used by a variety of companies to “anonymously” collect user data and track if social distancing orders are being adhered to. (...) the government wants to work with big social tech giants like Google, Facebook, and others, to track the spread of COVID-19.
+> A new live index shows the increase of the police state by Top10VPN, a Digital Rights group. Top10VPN lists a total of 15 countries which have already started measures to track the phones of coronavirus patients, ranging from anonymized aggregated data to monitor the movement of people more generally, to the tracking of individual suspected patients and their contacts, known as “contact tracing.”
+> Unacast that collects and analyzes phone GPS location data also launched one. Except this is a “Social Distancing Scoreboard” that grades, county by county, monitoring who is following social distancing rules.
+> (...) these measures being put into place now will likely remain long after the pandemic has stopped and the virus has run its course. That’s the everlasting effect that COVID-19 will have on our society. 
+
+- [COVID-19 Digital Rights Tracker](https://www.top10vpn.com/news/surveillance/covid-19-digital-rights-tracker/)
+> This live tracker documents new measures introduced in response to COVID-19 that pose a risk to digital rights around the world. 
+
+- [Ed Snowden Warns: Surveillance Measures Will Outlast The Pandemic | Zero Hedge](https://www.zerohedge.com/geopolitical/ed-snowden-warns-surveillance-measures-will-outlast-pandemic)
+> Edward Snowden has a warning for those who are giving up liberty for a false sense of security: the temporary mass surveillance measures put in place will be anything but temporary. Snowden says that these measures are not worth giving up even more liberty.
+> “When we see emergency measures passed, particularly today, they tend to be sticky,” Snowden said in an interview with the Copenhagen International Documentary Film Festival.
+The emergency tends to be expanded. Then the authorities become comfortable with some new power. They start to like it.
+> “They already know what you’re looking at on the internet,” he said. “They already know where your phone is moving. Now they know what your heart rate is, what your pulse is. What happens when they start to mix these and apply artificial intelligence to it?
+
+- [A New World Is Being Born:  What Will It Be? - PaulCraigRoberts.org](https://www.paulcraigroberts.org/2020/04/07/a-new-world-is-being-born-what-will-it-be/)
+> Big Pharma sees massive profits in the virus, Government sees more power to control
+> Powerful vested interests, such as Bill Gates and Big Pharma, are determined to vaccinate us all, and to control our movements with an internal passport called “vaccinated, health cleared” or other words to that effect.  New tracking procedures and technologies are to be put in operation reminiscent of the “mark of the beast” to police the access of varous categories of people to various areas and benefits. 
+
+- [Bill Gates Crosses The Digital Rubicon, Says "Mass Gatherings" May Not Return Without Global Vaccine | Zero Hedge](https://www.zerohedge.com/geopolitical/bill-gates-crosses-digital-rubicon-says-mass-gatherings-may-not-return-without-global)
+> But that certainly has not stopped Microsoft founder Bill Gates, who has been warning about a global pandemic for years, from pushing such controversial technologies on all of us.
+> In September 2019, just three months before the coronavirus first appeared in China, ID2020, a San Francisco-based biometric company that counts Microsoft as one of its founding members, quietly announced it was undertaking a new project that involves the “exploration of multiple biometric identification technologies for infants” that is based on “infant immunization” and only uses the “most successful approaches”.
+> Researchers at the Massachusetts Institute of Technology (MIT) have developed what is essentially a hi-tech ‘tattoo’ that stores data in invisible dye under the skin. The ‘mark’ would be delivered together with a vaccine, most likely administered by Gavi, the global vaccine agency that also falls under the umbrella of the Bill & Melinda Gates Foundation.
+> Pepe Escobar provided a compelling argument that the coronavirus, which is driving the world towards a New Great Depression, is “being used as cover for the advent of a new, digital financial system, complete with a forced vaccine cum nanochip creating a full, individual, digital identity.
+
+- [Bill Gates will use microchip implants to fight coronavirus – Biohackinfo](https://biohackinfo.com/news-bill-gates-id2020-vaccine-implant-covid-19-digital-certificates/)
+> Microsoft co-founder Bill Gates will launch human-implantable capsules that have ‘digital certificates’ which can show who has been tested for the coronavirus and who has been vaccinated against it.
+> “Eventually we will have some digital certificates to show who has recovered or been tested recently or when we have a vaccine who has received it.”
+> The quantum-dot tattoos will likely be supplemented with Bill Gates’ other undertaking called ID2020, which is an ambitious project by Microsoft to solve the problem of over 1 billion people who live without an officially recognized identity.
+> for over 6 years, the Gates Foundation has been funding another project that incorporates human-implantable microchip implants. This project, also spearheaded by MIT, is a birth control microchip implant that will allow women to control contraceptive hormones in their bodies.
+> As for ID2020, to see it through, Microsoft has formed an alliance with four other companies, namely; Accenture, IDEO, Gavi, and the Rockefeller Foundation. The project is supported by the United Nations and has been incorporated into the UN’s Sustainable Development Goals initiative.
+
+
 
 
 [top](#)
