@@ -173,6 +173,12 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 - [Governo declara Estado de Alerta em todo o país (e anuncia 30 medidas) - ZAP](https://zap.aeiou.pt/governo-declara-estado-alerta-todo-pais-313537)
 - [Estado de emergência: o que diz o decreto, que implicações tem e quanto tempo dura – Executive Digest](https://executivedigest.sapo.pt/estado-de-emergencia-o-que-diz-o-decreto-que-implicacoes-tem-e-quanto-tempo-dura/)
 - [Estado de emergência: O que tem de estar aberto ou fechado - ZAP](https://zap.aeiou.pt/estado-emergencia-aberto-fechado-314991)
+- [France Developing Surveillance App Called "StopCovid" To Mitigate Virus Spread | Zero Hedge](https://www.zerohedge.com/technology/france-developing-surveillance-app-called-stopcovid-mitigate-virus-spread)
+- [World Is "Sleepwalking Into Surveillance State" As COVID-19 Crackdowns Escalate | Zero Hedge](https://www.zerohedge.com/technology/world-sleepwalking-surveillance-state-covid-19-crackdowns-escalate)
+> ***HRW notes that 24 countries have already installed widespread surveillance tools that track people for quarantine enforcement purposes.*** 
+> ***Edward Snowden, last week warned that the temporary mass surveillance, built to combat the virus, will not be so temporary, and the new measures are the new normal. He said the virus is the perfect cover to usher in the Orwellian mass surveillance state and will long outlast the virus.***
+
+- [Episode 375 – Corona World Order : The Corbett Report](https://www.corbettreport.com/coronaworldorder/)
 
 
 [top](#)
