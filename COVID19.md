@@ -30,7 +30,7 @@ COVID19-plandemic 2020-04-05T14.45.00
 
 ---
 
-Olhando para os números de anos anteriores relativos aos [Influenza-like illness - Wikipedia](https://en.wikipedia.org/wiki/Influenza-like_illness) [0 Influenza-like illness](#0-Influenza-like-illness) pergunto-me se a situação que vivemos é assim tão diferente de anos anteriores, exceptuando o "Estado de Emergência" [1 Estado de Emergência](#1-Estado-de-Emergência) imposto pelos poderes de todo o mundo ou quase, com os resultados previsíveis habituais no que concerne aos direitos e liberdades dos cidadãos. [2 Direitos Liberdades e garantias](#2-Direitos-Liberdades-e-garantias)
+Olhando para os números de anos anteriores relativos aos [Influenza-like illness - Wikipedia](https://en.wikipedia.org/wiki/Influenza-like_illness) [0] Influenza-like illness](#0-Influenza-like-illness) pergunto-me se a situação que vivemos é assim tão diferente de anos anteriores, exceptuando o "Estado de Emergência" [1 Estado de Emergência](#1-Estado-de-Emergência) imposto pelos poderes de todo o mundo ou quase, com os resultados previsíveis habituais no que concerne aos direitos e liberdades dos cidadãos. [2 Direitos Liberdades e garantias](#2-Direitos-Liberdades-e-garantias)
 
 Fará algum sentido todo este aparato?
 
