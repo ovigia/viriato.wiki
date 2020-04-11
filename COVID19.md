@@ -30,7 +30,7 @@ COVID19-plandemic 2020-04-05T14.45.00
 
 ---
 
-Olhando para os números de anos anteriores relativos aos [Influenza-like illness - Wikipedia](https://en.wikipedia.org/wiki/Influenza-like_illness) [0 Influenza-like illness](#0-Influenza-like-illness) pergunto-me se a situação que vivemos é assim tão diferente de anos anteriores, exceptuando o "Estado de Emergência" [1] imposto pelos poderes de todo o mundo ou quase, com os resultados previsíveis habituais no que concerne aos direitos e liberdades dos cidadãos. [2]
+Olhando para os números de anos anteriores relativos aos [Influenza-like illness - Wikipedia](https://en.wikipedia.org/wiki/Influenza-like_illness) [0 Influenza-like illness](#0-Influenza-like-illness) pergunto-me se a situação que vivemos é assim tão diferente de anos anteriores, exceptuando o "Estado de Emergência" [1 Estado de Emergência](#1-Estado-de-Emergência) imposto pelos poderes de todo o mundo ou quase, com os resultados previsíveis habituais no que concerne aos direitos e liberdades dos cidadãos. [2 Direitos Liberdades e garantias](#2-Direitos-Liberdades-e-garantias)
 
 Fará algum sentido todo este aparato?
 
@@ -68,7 +68,7 @@ Vamos parar um pouco e olhar para tudo isto de forma racional colocando em persp
 
 - [GitHub - pcm-dpc/COVID-19: COVID-19 Italia - Monitoraggio situazione](https://github.com/pcm-dpc/COVID-19)
 
-Olhando para Itália, actualmente um dos casos mais complicados segundo os números credíveis ou não [3] que são disponibilizados.
+Olhando para Itália, actualmente um dos casos mais complicados segundo os números credíveis ou não [3 Credibilidade dos números apresentados](#3-Credibilidade-dos-números-apresentados) que são disponibilizados.
 
 - [Coronavirus COVID-19 (2019-nCoV)](https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
 
@@ -121,13 +121,13 @@ Posto isto e relativamente ao nosso país, embora se possa extrapolar para os re
 
 Questiono-me, **quantas pessoas nos anos anteriores terão morrido por falta de equipamentos (como ventiladores), que ainda hoje continuam a faltar**, ainda que tal não faça qq sentido tendo em conta que segundo os números publicados por certo eles farão falta, anualmente, nunca tendo sido adquiridos em número suficiente.
 
-Questiono-me, se q**uem declarou este Estado de Emergência se responsabilizará por mortes entre outras situações gravosas que venham a suceder** em virtude do SNS ter sido revirado de alto a baixo para resolver uma situação que pelo menos por enquanto em nada é diferente de anos anteriores com os casos ILI. [5]
+Questiono-me, se q**uem declarou este Estado de Emergência se responsabilizará por mortes entre outras situações gravosas que venham a suceder** em virtude do SNS ter sido revirado de alto a baixo para resolver uma situação que pelo menos por enquanto em nada é diferente de anos anteriores com os casos ILI. [5 Consequências das medidas tomadas](#5-Consequências-das-medidas-tomadas)
 
 - [Vaga de doentes graves nas urgências poderá deixar SNS "inacessível"](https://zap.aeiou.pt/vaga-doentes-graves-sns-inacessivel-316238)
 
 Questiono-me ainda se **estas mesmas pessoas se vão responsabilizar pela destruição da economia do país**, sim porque entre outras coisas somos em larga medida dependentes do turismo, mas não só, irão tb haver bailouts para as PMEs ou será que só a Banca é que é too big to fail? Quanto é que isto custará a todos?
 
-**Diversos especialistas** [4] também têm imensas dúvidas quanto à forma como esta situação está a ser tratada, **especialmente no que concerne à sua desproporcionalidade e métodos usados**, nomeadamente o desencadear do Estado de Emergência.
+**Diversos especialistas** [4 Especialistas contestam números e procedimentos](#4-Especialistas-contestam-números-e-procedimentos) também têm imensas dúvidas quanto à forma como esta situação está a ser tratada, **especialmente no que concerne à sua desproporcionalidade e métodos usados**, nomeadamente o desencadear do Estado de Emergência.
 
 Porque razão apenas algumas regiões chinesas sofreram a pandemia?
 
@@ -166,7 +166,7 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 
 
 
-#### [1] "Estado de Emergência"
+#### [1] Estado de Emergência
 
 - [Governo declara Estado de Alerta em todo o país (e anuncia 30 medidas) - ZAP](https://zap.aeiou.pt/governo-declara-estado-alerta-todo-pais-313537)
 - [Estado de emergência: o que diz o decreto, que implicações tem e quanto tempo dura – Executive Digest](https://executivedigest.sapo.pt/estado-de-emergencia-o-que-diz-o-decreto-que-implicacoes-tem-e-quanto-tempo-dura/)
@@ -174,7 +174,7 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 
 
 
-#### [2] Direitos, Liberdades e garantias
+#### [2] Direitos Liberdades e garantias
 
 - [PSP com listas atualizadas de pessoas obrigadas a confinamento - TSF](https://www.tsf.pt/portugal/sociedade/psp-com-listas-atualizadas-de-pessoas-obrigadas-a-confinamento-11993268.html)
 - [Cidadãos denunciam cidadãos. Câmara de Setúbal reformula linha de alerta - TSF](https://www.tsf.pt/portugal/politica/cidadaos-denunciam-cidadaos-camara-de-setubal-reformula-linha-de-alerta-11986718.html)
