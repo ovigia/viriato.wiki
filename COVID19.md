@@ -1,7 +1,19 @@
 COVID19-plandemic 2020-04-05T14.45.00
 ========================
 
+# Índice
 
+- [Links e citações](#Links-e-citações)
+    - [0 Influenza-like illness](#0-Influenza-like-illness)
+    - [1 Estado de Emergência](#1-Estado-de-Emergência)
+    - [2 Direitos Liberdades e garantias](#2-Direitos-Liberdades-e-garantias)
+    - [3 Credibilidade dos números apresentados](#3-Credibilidade-dos-números-apresentados)
+    - [4 Especialistas contestam números e procedimentos](#4-Especialistas-contestam-números-e-procedimentos)
+    - [5 Consequências das medidas tomadas](#5-Consequências-das-medidas-tomadas)
+    - [6 Vídeos](#6-Vídeos)
+    - [7 As Coincidências](#7-As-Coincidências)
+    - [8 COVID19 natural experiência ou arma](#8-COVID19-natural-experiência-ou-arma)
+    - [9 Empresas e simulações](#9-Empresas-e-simulações)
 
 ![media-o22064](media/570658453.png)
 
@@ -18,8 +30,6 @@ COVID19-plandemic 2020-04-05T14.45.00
 
 # Plandemic, as minhas dúvidas
 
-
-- [Links e citações](#Links-e-citações)
 
 `"Fear God and the stupidity of the populace".`~ Ezra Pound (Canto74)
 
@@ -653,7 +663,12 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 > ***Seasonal influenza virus infection has been shown to be associated with considerable excess mortality, particularly in elderly and comorbid patients, at least in seasons with high influenza activity.** Recently, from the 1976–1977 to the 2002–2003 seasons, an annual average of >25,000 influenza-associated respiratory and circulatory deaths (9.9 deaths per 100,000) have been calculated in the USA, mostly affecting the young (aged <5 yrs) and the elderly (aged >50 yrs) [2].*
 	
 > ***The pandemics in 1918 (H1N1), 1957 (H2N2) and 1968 (H3N2) were characterised by major excess morbidity and mortality as a consequence of viral reassortment. For the same reason, the novel influenza A (H1N1) virus was suspected to be highly pathogenic since its rapid spread in Mexico in 2009.** Therefore, the emergence of novel H1N1 influenza in 2009 has been a major challenge for public health and medical institutions and a global pandemic was declared in July 2009 [3].*
-	
+
+- [Coronavirus disease 2019 (covid-19): a guide for UK GPs | The BMJ](https://www.bmj.com/content/368/bmj.m800)
+
+
+
+
 
 [top](#)
 
@@ -673,7 +688,7 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 - [O meu filho vai voltar à escola? Vai ter de ir de máscara? Como é que vai entrar na universidade? O que vai acontecer em 48 respostas – Observad...](https://observador.pt/especiais/o-meu-filho-vai-voltar-a-escola-vai-ter-de-ir-de-mascara-como-e-que-vai-entrar-na-universidade-o-que-vai-acontecer-em-48-respostas/)
 - [Os argumentos do parecer que recomendou à DGS o uso de máscaras para todos – Observador](https://observador.pt/especiais/os-argumentos-do-parecer-que-recomendou-a-dgs-o-uso-de-mascaras-para-todos/)
 - [Banco Mundial estima mais 11 milhões de pobres na Ásia devido à Covid-19 - TSF](https://www.tsf.pt/mundo/banco-mundial-estima-mais-11-milhoes-de-pobres-na-asia-devido-a-covid-19-12008702.html)
-
+- [Coronavírus. Glovo transportou amostras de sangue do hospital Beatriz Ângelo para o Instituto Ricardo Jorge? - Polígrafo](https://poligrafo.sapo.pt/fact-check/coronavirus-hospital-beatriz-angelo-contratou-glovo-para-recolher-amostras-de-sangue)
 
 
 
@@ -707,43 +722,25 @@ UNDERGROUND INFO
 #### [7] As Coincidências
 
 - [Groupon CEO, Bill Gates, other execs and CEOs departing in 2020 - Business Insider](https://www.businessinsider.com/bob-iger-keith-block-ceos-that-stepped-down-in-2020)
-- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
----
-
-
 - [Event 201, a pandemic exercise to illustrate preparedness efforts](http://www.centerforhealthsecurity.org/event201/)
-- [Bill Gates, MIT Develop New 'Tattoo ID' to Check For Vaccinations - 21st Century Wire](https://21stcenturywire.com/2019/12/23/bill-gates-develops-new-id-tattoo-to-check-for-vaccinations/)
-- [The Global Economy Is CRASHING By Design And A One World Digital Currency IS The Endgame!!!](https://www.bitchute.com/video/DifA3odjCAU/?list=notifications&randomize=false) > cryptocurrency
-- [Groupon CEO, Bill Gates, other execs and CEOs departing in 2020 - Business Insider](https://www.businessinsider.com/bob-iger-keith-block-ceos-that-stepped-down-in-2020)
 - [Public Health Advisor (Quarantine Program) at CDC](https://jobs.cdc.gov/job/dallas/public-health-advisor-quarantine-program/250/14136286)
-	Job ID HHS-CDC-D3-20-10640010 Date posted 11/15/2019 Location Dallas, Texas, El Paso, Texas, Houston, Texas, Seattle, Washington, Anchorage, Alaska, Los Angeles, California, San Diego, California, San Francisco, California, Miami, Florida, Atlanta, Georgia, Honolulu, Hawaii, Chicago, Illinois, Boston, Massachusetts, Detroit, Michigan, Minneapolis, Minnesota, Newark, New Jersey, New York, New York, Philadelphia, Pennsylvania, San Juan
-	Department: Department of Health And Human Services
-- [O que é preciso para salvar a economia? De Espanha aos Estados Unidos, esta é a resposta - Economia - SAPO 24](https://24.sapo.pt/economia/artigos/o-que-e-preciso-para-salvar-a-economia-de-espanha-aos-estados-unidos-esta-e-a-resposta)
-- [Guia para empresas e trabalhadores num país em estado de emergência - Atualidade - SAPO 24](https://24.sapo.pt/atualidade/artigos/guia-para-empresas-e-trabalhadores-num-pais-em-estado-de-emergencia)
-- [Mandatory Lockdown In Russia Is Extended Until April 30](https://southfront.org/mandatory-lockdown-in-russia-is-extended-until-april-30/)
-- [Coronavirus disease 2019 (covid-19): a guide for UK GPs | The BMJ](https://www.bmj.com/content/368/bmj.m800)
-- [Coronavírus. Glovo transportou amostras de sangue do hospital Beatriz Ângelo para o Instituto Ricardo Jorge? - Polígrafo](https://poligrafo.sapo.pt/fact-check/coronavirus-hospital-beatriz-angelo-contratou-glovo-para-recolher-amostras-de-sangue)
+> *Job ID HHS-CDC-D3-20-10640010 Date posted 11/15/2019 Location Dallas, Texas, El Paso, Texas, Houston, Texas, Seattle, Washington, Anchorage, Alaska, Los Angeles, California, San Diego, California, San Francisco, California, Miami, Florida, Atlanta, Georgia, Honolulu, Hawaii, Chicago, Illinois, Boston, Massachusetts, Detroit, Michigan, Minneapolis, Minnesota, Newark, New Jersey, New York, New York, Philadelphia, Pennsylvania, San Juan*
+
+> *Department: Department of Health And Human Services*
+
+
+
 
 
 [top](#)
 
 
 
-#### [8] O COVID-19 ocorreu de forma natural ou é uma experiência ou uma arma biológica?
+#### [8] COVID19 natural experiência ou arma
+
+O COVID-19 ocorreu de forma natural ou é uma experiência ou uma arma biológica?
+
+
 - [Chinese Biological Experiments To Infect Humans With Coronavirus Exposed In 2015 By Italian State Media | Zero Hedge](https://www.zerohedge.com/geopolitical/chinese-biological-experiments-infect-humans-coronavirus-exposed-2015-italian-state)
 - [Inside the Chinese lab poised to study world's most dangerous pathogens : Nature News & Comment](https://www.nature.com/news/inside-the-chinese-lab-poised-to-study-world-s-most-dangerous-pathogens-1.21487)
 - [Italian scientists investigate possible earlier emergence of coronavirus - Reuters](https://www.reuters.com/article/us-health-coronavirus-italy-timing/italian-scientists-investigate-possible-earlier-emergence-of-coronavirus-idUSKBN21D2IG)
