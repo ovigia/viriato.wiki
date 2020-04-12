@@ -62,6 +62,15 @@ Vamos parar um pouco e olhar para tudo isto de forma racional colocando em persp
 
 > *"No total foram hospitalizados 1436 doentes,dos quais 193 admitidos em cuidados intensivos. Registaram-se, cumulativamente,**124.óbitos**."*
 
+- [“O milagre português”. Revista alemã Der Spiegel em busca de explicações: atuação rápida, vacina da tuberculose e… um milagre de Fát...](https://observador.pt/2020/04/11/o-milagre-portugues-revista-alema-der-spiegel-em-busca-de-explicacoes-para-numeros-da-pandemia-que-nao-sao-tao-maus-assim/)
+> *Isto apesar de Portugal ter “um sistema de saúde menos robusto” do que, por exemplo, a Alemanha – onde existem 33,9 camas de cuidados intensivos por cada 100.000 habitantes, ao passo que Portugal tinha 6,4 camas por 100.000 habitantes.*
+
+> *“em contraste com Espanha e Itália, os idosos em Portugal por regra levaram a vacina contra a tuberculose – e **um estudo recente encontrou uma possível correlação entre os países onde essa vacina foi obrigatória e uma taxa menor de mortalidade por Covid-19″**.*
+
+> *Recuperando a máxima do Marquês de Pombal – “**enterrem os mortos, cuidem dos vivos”**, após o terramoto de 1755*
+
+- [Cicatrizes nos pulmões, risco de enfarte e até problemas cerebrais. As sequelas que a Covid-19 deixa em quem recupera – Observador](https://observador.pt/especiais/cicatrizes-nos-pulmoes-risco-de-enfarte-e-ate-problemas-cerebrais-as-sequelas-que-a-covid-19-deixa-em-quem-recupera/)
+> *Quem recuperou da Covid-19 pode ficar com fibrose pulmonar que limita o dia-a-dia. São poucos os que sobrevivem quando o coração é mais atingido. Sequelas no cérebro podem ir da paralisia ao stress.*
 
 
 ## ITÁLIA
@@ -99,7 +108,12 @@ Há ainda que levar em conta que a região de Itália com mais mortes, **o norte
 	
 - [Smog levels way above safe limits in northern Italy - The Local](https://www.thelocal.it/20170131/our-lungs-are-breaking-smog-levels-way-above-safe-limits-in-northern-italy)
 - [Water supply alert after 150 pneumonia cases in Brescia, Italy | World News | Sky News](https://news.sky.com/story/water-supply-alert-after-150-pneumonia-cases-in-brescia-italy-11493977)
+- [COVID-19 PM2.5](https://projects.iq.harvard.edu/covid-pm)
+>  *Results: We found that an increase of only 1 μg/m3 in PM2.5 is associated with a 15% increase in the COVID-19 death rate, 95% confidence interval (CI) (5%, 25%). Results are statistically significant and robust to secondary and sensitivity analyses.*
 
+> *Conclusions: A small increase in long-term exposure to PM2.5 leads to a large increase in COVID-19 death rate, with the magnitude of increase 20 times that observed for PM2.5 and all-cause mortality. The study results underscore the importance of continuing to enforce existing air pollution regulations to protect human health both during and after the COVID-19 crisis. The data and code are publicly available.*
+
+- [New Research Links Air Pollution to Higher Coronavirus Death Rates - The New York Times](https://www.nytimes.com/2020/04/07/climate/air-pollution-coronavirus-covid.html)
 
 
 
@@ -155,6 +169,23 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 - [Pode a velhinha vacina da BCG ajudar a combater a Covid-19? - TSF](https://www.tsf.pt/futuro/a-velhinha-vacina-da-bcg-pode-ajudar-a-combater-a-covid-19-12019451.html)
 - [Substância usada contra piolhos pode matar Covid-19 segundo um estudo](https://zap.aeiou.pt/substancia-piolhos-covid-19-317509)
 
+## Outros
+
+Outros números que nos deveriam fazer pensar e que raramente ou nunca os MSM mencionam, presumo que não gerem receita, nem clickbait.
+
+* Segundo a PORDATA temos anualmente mais de 500 mortos nas estradas só do continente
+- [PORDATA - Acidentes de viação com vítimas, feridos e mortos - Continente](https://www.pordata.pt/Portugal/Acidentes+de+via%C3%A7%C3%A3o+com+v%C3%ADtimas++feridos+e+mortos+++Continente-326)
+
+* Por último só para tb extender o rídiculo da situação ao resto do mundo, por dia morrem cerca de 25MIL pessoas por fome.
+
+Alguém desta gentinha no poder se indignou muito com tal situação? pararam os países por causa disso? claro que NÃO.
+
+A verdadeira razão de todo este mediatismo é o mesmo de sempre, criar o pânico e o medo (só com medo se fazem mudanças que de outra forma as pessoas não as aceitariam) nas populações por forma a depois lhes oferecerem medidas para "resolver" pseudo-problemas que irão no fim restringir ainda mais os seus direitos.
+
+Tal como cá já se pensa em mudar a Constituição, um pouco por todo o mundo e seguindo as pegadas da China esse bastião de liberdade, já se preparam tb medidas extremamente rígidas contra as liberdades e garatias dos cidadãos.
+
+Bem vindos ao "Brave New World" do "1984"!
+
 
 ## Links e citações
 
@@ -184,6 +215,8 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 
 #### [2] Direitos Liberdades e garantias
 
+Em nenhuma outra pandemia as pessoas saudáveis foram colocadas em quarentena e visto os seus direitos restringidos.
+
 - [PSP com listas atualizadas de pessoas obrigadas a confinamento - TSF](https://www.tsf.pt/portugal/sociedade/psp-com-listas-atualizadas-de-pessoas-obrigadas-a-confinamento-11993268.html)
 - [Cidadãos denunciam cidadãos. Câmara de Setúbal reformula linha de alerta - TSF](https://www.tsf.pt/portugal/politica/cidadaos-denunciam-cidadaos-camara-de-setubal-reformula-linha-de-alerta-11986718.html)
 - [Polícias pedem comprovativos de deslocações, mas lei não permite - ZAP](https://zap.aeiou.pt/comprovativos-deslocacoes-lei-permite-316279)
@@ -191,51 +224,153 @@ Irão os interesses das farmacêuticas sobreporem-se à eficácia de soluções 
 
 Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Condicionamento_cl%C3%A1ssico)
 
-> Ao toque da sirene, a ordem é clara: recolher obrigatório de todos aqueles que não precisem mesmo de estar na rua. A sirene dos bombeiros de Portimão vai tocar cada vez que uma pessoa sair à rua desnecessariamente. 
-> O objetivo é evitar que os cidadãos desobedeçam à quarentena em vigor devido à pandemia da Covid-19.
+> *Ao toque da sirene, a ordem é clara: recolher obrigatório de todos aqueles que não precisem mesmo de estar na rua. **A sirene dos bombeiros de Portimão vai tocar cada vez que uma pessoa sair à rua desnecessariamente**.*
+
+> *O objetivo é evitar que os cidadãos desobedeçam à quarentena em vigor devido à pandemia da Covid-19.*
 
 - [France Developing Surveillance App Called "StopCovid" To Mitigate Virus Spread | Zero Hedge](https://www.zerohedge.com/technology/france-developing-surveillance-app-called-stopcovid-mitigate-virus-spread)
 - [World Is "Sleepwalking Into Surveillance State" As COVID-19 Crackdowns Escalate | Zero Hedge](https://www.zerohedge.com/technology/world-sleepwalking-surveillance-state-covid-19-crackdowns-escalate)
 > ***HRW notes that 24 countries have already installed widespread surveillance tools that track people for quarantine enforcement purposes.*** 
+
 > ***Edward Snowden, last week warned that the temporary mass surveillance, built to combat the virus, will not be so temporary, and the new measures are the new normal. He said the virus is the perfect cover to usher in the Orwellian mass surveillance state and will long outlast the virus.***
 
 - [Episode 375 – Corona World Order : The Corbett Report](https://www.corbettreport.com/coronaworldorder/)
 - [Is The COVID-19 Outbreak A Trojan Horse To Increase Smartphone Surveillance? | Zero Hedge](https://www.zerohedge.com/technology/covid-19-outbreak-trojan-horse-increase-smartphone-surveillance)
-> The coronavirus outbreak is proving to be the Trojan horse that justifies increased digital surveillance via our smartphones.
-> in China citizens now require a smartphone application’s permission to travel around the country and internationally.
-> Israel and Poland have also implemented their own spying to monitor those suspected or confirmed to be infected with the COVID-19 virus. Israel has gone the more extreme route, and has now given itself authority to surveil any citizen without a court warrant.
-> Poland on the other hand is requiring those diagnosed with COVID-19 ordered to self-isolate to send authorities a selfie using an app. Which, if Poles don’t respond back in 20 minutes with a smiling face, they risk a visit from police.
-> Singapore has asked citizens to download an app which uses Bluetooth to track whether they’ve been near anyone diagnosed with the virus; and Taiwan, although not using a smartphone, has introduced “electronic fences” which alert police if suspected patients leave their homes.
-> in the U.S. as reported by the Washington Post, smartphones are being used by a variety of companies to “anonymously” collect user data and track if social distancing orders are being adhered to. (...) the government wants to work with big social tech giants like Google, Facebook, and others, to track the spread of COVID-19.
-> A new live index shows the increase of the police state by Top10VPN, a Digital Rights group. Top10VPN lists a total of 15 countries which have already started measures to track the phones of coronavirus patients, ranging from anonymized aggregated data to monitor the movement of people more generally, to the tracking of individual suspected patients and their contacts, known as “contact tracing.”
-> Unacast that collects and analyzes phone GPS location data also launched one. Except this is a “Social Distancing Scoreboard” that grades, county by county, monitoring who is following social distancing rules.
-> (...) these measures being put into place now will likely remain long after the pandemic has stopped and the virus has run its course. That’s the everlasting effect that COVID-19 will have on our society. 
+> ***The coronavirus outbreak is proving to be the Trojan horse that justifies increased digital surveillance via our smartphones.***
+
+> ***in China citizens now require a smartphone application’s permission to travel around the country and internationally.***
+
+> ***Israel and Poland have also implemented their own spying** to monitor those suspected or confirmed to be infected with the COVID-19 virus.*** ***Israel has gone the more extreme route, and has now given itself authority to surveil any citizen without a court warrant.***
+
+> ***Poland on the other hand is requiring those diagnosed with COVID-19 ordered to self-isolate to send authorities a selfie*** using an app. Which, ***if Poles don’t respond back in 20 minutes with a smiling face, they risk a visit from police.***
+
+> *Singapore has asked citizens to download an app which uses Bluetooth to track whether they’ve been near anyone diagnosed with the virus; and Taiwan, although not using a smartphone, has introduced “electronic fences” which alert police if suspected patients leave their homes.*
+
+> *in the U.S. as reported by the Washington Post, smartphones are being used by a variety of companies to “anonymously” collect user data and track if social distancing orders are being adhered to. (...) the government wants to work with big social tech giants like Google, Facebook, and others, to track the spread of COVID-19.*
+
+> *A new live index shows the increase of the police state by Top10VPN, a Digital Rights group. Top10VPN lists a total of 15 countries which have already started measures to track the phones of coronavirus patients, ranging from anonymized aggregated data to monitor the movement of people more generally, to the tracking of individual suspected patients and their contacts, known as “contact tracing.”*
+
+> *Unacast that collects and analyzes phone GPS location data also launched one. Except this is a “Social Distancing Scoreboard” that grades, county by county, monitoring who is following social distancing rules.*
+
+> *(...) these measures being put into place now will likely remain long after the pandemic has stopped and the virus has run its course. That’s the everlasting effect that COVID-19 will have on our society.*
 
 - [COVID-19 Digital Rights Tracker](https://www.top10vpn.com/news/surveillance/covid-19-digital-rights-tracker/)
-> This live tracker documents new measures introduced in response to COVID-19 that pose a risk to digital rights around the world. 
+> *This live tracker documents new measures introduced in response to COVID-19 that pose a risk to digital rights around the world.*
 
 - [Ed Snowden Warns: Surveillance Measures Will Outlast The Pandemic | Zero Hedge](https://www.zerohedge.com/geopolitical/ed-snowden-warns-surveillance-measures-will-outlast-pandemic)
-> Edward Snowden has a warning for those who are giving up liberty for a false sense of security: the temporary mass surveillance measures put in place will be anything but temporary. Snowden says that these measures are not worth giving up even more liberty.
-> “When we see emergency measures passed, particularly today, they tend to be sticky,” Snowden said in an interview with the Copenhagen International Documentary Film Festival.
-The emergency tends to be expanded. Then the authorities become comfortable with some new power. They start to like it.
-> “They already know what you’re looking at on the internet,” he said. “They already know where your phone is moving. Now they know what your heart rate is, what your pulse is. What happens when they start to mix these and apply artificial intelligence to it?
+> *Edward Snowden has a warning for those who are giving up liberty for a false sense of security: the temporary mass surveillance measures put in place will be anything but temporary. Snowden says that these measures are not worth giving up even more liberty.*
+
+> *“When we see emergency measures passed, particularly today, they tend to be sticky,” Snowden said in an interview with the Copenhagen International Documentary Film Festival.*
+
+> ***The emergency tends to be expanded. Then the authorities become comfortable with some new power. They start to like it.***
+
+> ***“They already know what you’re looking at on the internet,” he said. “They already know where your phone is moving. Now they know what your heart rate is, what your pulse is. What happens when they start to mix these and apply artificial intelligence to it?***
 
 - [A New World Is Being Born:  What Will It Be? - PaulCraigRoberts.org](https://www.paulcraigroberts.org/2020/04/07/a-new-world-is-being-born-what-will-it-be/)
-> Big Pharma sees massive profits in the virus, Government sees more power to control
-> Powerful vested interests, such as Bill Gates and Big Pharma, are determined to vaccinate us all, and to control our movements with an internal passport called “vaccinated, health cleared” or other words to that effect.  New tracking procedures and technologies are to be put in operation reminiscent of the “mark of the beast” to police the access of varous categories of people to various areas and benefits. 
+
+> *Big Pharma sees massive profits in the virus, Government sees more power to control*
+
+> *Powerful vested interests, such as Bill Gates and Big Pharma, are determined to vaccinate us all, and to control our movements with an internal passport called “vaccinated, health cleared” or other words to that effect.  New tracking procedures and technologies are to be put in operation reminiscent of the “mark of the beast” to police the access of varous categories of people to various areas and benefits.*
 
 - [Bill Gates Crosses The Digital Rubicon, Says "Mass Gatherings" May Not Return Without Global Vaccine | Zero Hedge](https://www.zerohedge.com/geopolitical/bill-gates-crosses-digital-rubicon-says-mass-gatherings-may-not-return-without-global)
-> But that certainly has not stopped Microsoft founder Bill Gates, who has been warning about a global pandemic for years, from pushing such controversial technologies on all of us.
-> In September 2019, just three months before the coronavirus first appeared in China, ID2020, a San Francisco-based biometric company that counts Microsoft as one of its founding members, quietly announced it was undertaking a new project that involves the “exploration of multiple biometric identification technologies for infants” that is based on “infant immunization” and only uses the “most successful approaches”.
-> Researchers at the Massachusetts Institute of Technology (MIT) have developed what is essentially a hi-tech ‘tattoo’ that stores data in invisible dye under the skin. The ‘mark’ would be delivered together with a vaccine, most likely administered by Gavi, the global vaccine agency that also falls under the umbrella of the Bill & Melinda Gates Foundation.
-> Pepe Escobar provided a compelling argument that the coronavirus, which is driving the world towards a New Great Depression, is “being used as cover for the advent of a new, digital financial system, complete with a forced vaccine cum nanochip creating a full, individual, digital identity.
+
+> *But that certainly has not stopped Microsoft founder Bill Gates, who has been warning about a global pandemic for years, from pushing such controversial technologies on all of us.*
+
+> *In September 2019, just three months before the coronavirus first appeared in China, ID2020, a San Francisco-based biometric company that counts Microsoft as one of its founding members, **quietly announced it was undertaking a new project that involves the “exploration of multiple biometric identification technologies for infants” that is based on “infant immunization”** and only uses the “most successful approaches”*.
+
+> *Researchers at the Massachusetts Institute of Technology (MIT) have developed what is essentially **a hi-tech ‘tattoo’ that stores data in invisible dye under the skin. The ‘mark’ would be delivered together with a vaccine, most likely administered by Gavi**, the global vaccine agency that also falls under the umbrella of the Bill & Melinda Gates Foundation.*
+
+> *Pepe Escobar provided a compelling argument that **the coronavirus**, which is driving the world towards a New Great Depression, **is “being used as cover for the advent of a new, digital financial system, complete with a forced vaccine** cum nanochip creating a full, individual, digital identity.*
 
 - [Bill Gates will use microchip implants to fight coronavirus – Biohackinfo](https://biohackinfo.com/news-bill-gates-id2020-vaccine-implant-covid-19-digital-certificates/)
-> Microsoft co-founder Bill Gates will launch human-implantable capsules that have ‘digital certificates’ which can show who has been tested for the coronavirus and who has been vaccinated against it.
-> “Eventually we will have some digital certificates to show who has recovered or been tested recently or when we have a vaccine who has received it.”
-> The quantum-dot tattoos will likely be supplemented with Bill Gates’ other undertaking called ID2020, which is an ambitious project by Microsoft to solve the problem of over 1 billion people who live without an officially recognized identity.
-> for over 6 years, the Gates Foundation has been funding another project that incorporates human-implantable microchip implants. This project, also spearheaded by MIT, is a birth control microchip implant that will allow women to control contraceptive hormones in their bodies.
-> As for ID2020, to see it through, Microsoft has formed an alliance with four other companies, namely; Accenture, IDEO, Gavi, and the Rockefeller Foundation. The project is supported by the United Nations and has been incorporated into the UN’s Sustainable Development Goals initiative.
+> *Microsoft co-founder Bill Gates will launch human-implantable capsules that have ‘digital certificates’ which can show who has been tested for the coronavirus and who has been vaccinated against it.*
+
+> ***“Eventually we will have some digital certificates to show who has recovered or been tested recently or when we have a vaccine who has received it.”***
+
+> ***The quantum-dot tattoos will likely be supplemented with Bill Gates’ other undertaking called ID2020**, which is an ambitious project by Microsoft to solve the problem of over 1 billion people who live without an officially recognized identity.*
+
+> *for over 6 years, the **Gates Foundation has been funding another project that incorporates human-implantable microchip implants. This project, also spearheaded by MIT, is a birth control microchip implant** that will allow women to control contraceptive hormones in their bodies.*
+
+> *As for ID2020, to see it through, **Microsoft has formed an alliance with four other companies, namely; Accenture, IDEO, Gavi, and the Rockefeller Foundation**. The project is **supported by the United Nations and has been incorporated into the UN’s Sustainable Development Goals initiative.***
+
+- [Bill Gates, MIT Develop New 'Tattoo ID' to Check For Vaccinations - 21st Century Wire](https://21stcenturywire.com/2019/12/23/bill-gates-develops-new-id-tattoo-to-check-for-vaccinations/)
+
+- [Did Bill Gates Just Reveal the Reason Behind the Lock-Downs? – OffGuardian](https://off-guardian.org/2020/04/04/did-bill-gates-just-reveal-the-reason-behind-the-lock-downs/)
+> ***"We don’t want to have a lot of recovered people […] To be clear, we’re trying – through the shut-down in the United States – to not get to one percent of the population infected. We’re well below that today, but with exponentiation, you could get past that three million [people or approximately one percent of the U.S. population being infected with COVID-19 and the vast majority recovering]. I believe we will be able to avoid that with having this economic pain.**"*
+
+> ***It appears that rather than let the population be exposed to the virus and most develop antibodies that give them natural, long-lasting immunity to COVID-19, Gates and his colleagues far prefer to create a vast, hugely expensive, new system of manufacturing and selling billions of test kits, and in parallel very quickly developing and selling billions of antivirals and vaccines.***
+
+> *And then, when the virus comes back again a few months later and most of the population is unexposed and therefore vulnerable, selling billions more test kits and medical interventions.*
+
+> *"**Eventually what we’ll have to have is certificates of who’s a recovered person, who’s a vaccinated person […] Because you don’t want people moving around the world where you’ll have some countries that won’t have it under control, sadly. You don’t want to completely block off the ability for people to go there and come back and move around. So eventually there will be this digital immunity proof that will help facilitate the global reopening up.**”"*
+
+- [Biocompatible near-infrared quantum dots delivered to the skin by microneedle patches record vaccination | Science Translational Medicine](https://stm.sciencemag.org/content/11/523/eaay7162)
+- [CFOs Looking To Make Remote Work, Telecommuting More Permanent Following COVID-19, Says Gartner Study - Slashdot](https://it.slashdot.org/story/20/04/07/2329214/cfos-looking-to-make-remote-work-telecommuting-more-permanent-following-covid-19-says-gartner-study)
+
+- [When Will The Coronavirus Lockdowns Be Lifted? Here Are One Bank's Estimates | Zero Hedge](https://www.zerohedge.com/health/when-will-coronavirus-lockdowns-be-lifted-here-are-one-banks-estimates)
+
+- [Coronavirus Fact-Check #2: “The Emergency Powers Will Only Last 2 years!” – OffGuardian](https://off-guardian.org/2020/04/08/coronavirus-fact-check-2-the-emergency-powers-will-only-last-2-years/)
+> *Defenders of the Coronavirus Act claim the “extreme measures” are only temporary, but is that true?*
+
+> *S**ection 89 of the Coronavirus Act 2020 details just how many sections and sub-sections are not subject to the expiry clause.** As well as all the “conditions” which, if met, would enable Ministers to waive the expiry clause on certain other sections and regulations.*
+
+> ***Fully one quarter (and possibly more) of the entire bill will never expire.***
+
+> ***Sections 59-70 cover the government’s power to postpone elections and are not subject to the expiry clause.***
+
+> *Section 75 totally removes the cap on government assistance to industry when that assistance is “coronavirus related”*.
+
+> ***A Minister of the Crown may by regulations make transitional, transitory or saving provision in connection with the expiry of any provision of this Act.***
+
+> *…**which seems to grant the government power to over-ride the expiry of any section of the act**, should they deem it necessary.*
+
+- [Standing on the Precipice of Martial Law – OffGuardian](https://off-guardian.org/2020/04/09/standing-on-the-precipice-of-martial-law/)
+> *Why Assume There Will Be a 2020 Election?*
+
+> *Allan Dulles (director of the CIA) and General Lyman Lemnitzer (head of the Joint Chiefs of Staff), both of whom were proponents of pre-emptive nuclear war, architects of the Bay of Pigs regime change trap and advocates of Operation Northwoods (an ultimate “inside job” precursor to 9/11 which JFK subverted).*
+
+> ***a global coronavirus pandemic threatens to be the catalyzer used to justify military dictatorship in America and broader nuclear confrontation with Russia and China.***
+
+> *Instead of names like “Dulles”, or “Lemnitzer”, **today’s coup directors feature such names as “Pompeo” and “O’Shaughnessy”… both Deep State assets highly positioned in 3rd and 4th place to take over the Presidency at the drop of a hat.***
+
+> ***four weeks ago, the American Government passed a new emergency protocol into law which vastly expands powers and procedures of Martial Law under “Continuity of Government”***
+
+> ***These new protocols deal at length with the triggering of Martial Law should the nation become ungovernable through a variety of foreseeable scenarios that COVID-19 has unleashed, such as “unwanted violence” caused by “food shortage, financial chaos” or also if the President, Vice President and Secretary of State all become incapacitated for any reason.***
+
+> ***classified “Above Top Secret” a surprisingly in-depth March 18 Newsweek report by William Arkin documented how the “Combat Commander” of U.S. Northern Command (NORTHCOM) will immediately take power as a part of the “Continuity of Government”** procedures which took on monstrous dimensions under the control of Dick Cheney in the wake of 9/11.*
+
+> *the new regulation **drafted by the Joint Chiefs, states that the military may take control where “duly constituted local authorities are unable to control the situation” even when “authorization by the President is impossible”.***
+
+> *This continental organization **interfaces closely with both FEMA and the Department of Homeland Security, and was given a wide jurisdiction embracing not only the USA but also Mexico, Canada, Puerto Rico and the Bahamas**, acting as “primary defender of an invasion of America”.*
+
+> ***on March 28 that O’Shawnessy has ordered teams of “essential staff” deep into vast bunkers 650 meters below the surface in Cheyenne Mountain, Colorado to “wait out the COVID-19 crisis”**.*
+
+> ***Other military personnel have been banned from travelling and commanded to stay near their bases ready for action and as of March 30, over 14,600 National Guard forces have been deployed to all 50 states.** Although they cannot currently engage in policing due to the 1878 US Posse Comitatus Act, Martial Law would render that provision null and void.*
+
+> ***only one day after the Coronavirus** was labelled an “international public health emergency” by the World Health Organization on **January 30, Defense Secretary Mark Esper approved nationwide pandemic plans and warned NORTHCOM to “prepare to deploy”**.*
+
+- [Exclusive: Inside The Military's Top Secret Plans If Coronavirus Cripples the Government](https://www.newsweek.com/exclusive-inside-militarys-top-secret-plans-if-coronavirus-cripples-government-1492878)
+> ***Congress and the Supreme Court could also be disabled, forcing the implementation of "continuity of government" plans** that include evacuating Washington and "devolving" leadership to second-tier officials in remote and quarantined locations.*
+
+> ***Above-Top Secret contingency plans already exist for what the military is supposed to do if all the Constitutional successors are incapacitated**. Standby orders were issued more than three weeks ago to ready these plans, not just to protect Washington but also to prepare for the possibility of some form of martial law.*
+
+> *various plans – **codenamed Octagon, Freejack and Zodiac** – are the underground laws to ensure government continuity.* 
+
+> ***America had better learn who Gen. Terrence J. O'Shaughnessy is.** He is the "combatant commander" for the United States and would in theory be in charge if Washington were eviscerated.*
+
+> ***Pentagon has instituted unprecedented restrictions on off-base travel. Last Wednesday it restricted most overseas travel for 60 days**, and then on Friday issued supplemental domestic guidance that essentially **keeps all uniformed personnel on or near military bases.** There are exceptions, including travel that is "mission-essential," the Pentagon says.*
+
+> ***All of these plans are the responsibility of U.S. Northern Command (or NORTHCOM), the homeland defense military authority created after 9/11. Air Force General O'Shaughnessy is NORTHCOM's Colorado Springs-based commander.***
+
+> ***On February 1, Defense Secretary Mark T. Esper signed orders directing NORTHCOM to execute nationwide pandemic plans.** Secretly, he signed Warning Orders (the WARNORD as it's called) **alerting NORTHCOM and a host of east coast units to "prepare to deploy"** in support of potential extraordinary missions.*
+
+> *The seventh plan – codenamed **Granite Shadow** – l**ays out the playbook for extraordinary domestic missions that involve weapons of mass destruction.***
+
+> ***Continuity of government and protection of the presidency began in the Eisenhower administration...led to the building of bunkers and a maze of secret procedures and exceptions***
+
+> ***In July 2016, Barack Obama signed the classified Presidential Policy Directive 40** on "National Continuity Policy," **establishing "essential functions" that government agencies were tasked to protect and retain.** *At the highest level were the National Essential Functions, those that posit "the continued functioning" of government under the Constitution. In order to preserve Constitutional rule, agencies were ordered to have not just a line of succession but also one of "devolution," a duplicate chain of individuals secreted outside Washington available in a catastrophic emergency.** ***Federal Continuity Directive 1, issued just days before Donald Trump became president, says that devolution has to establish "procedures to transfer statutory authority and responsibilities" to this secondary designated staff to sustain essential functions.***
+
+> ***"Devolution may be temporary, or may endure for an extended period**," the directive states.*
 
 
 
@@ -244,6 +379,12 @@ The emergency tends to be expanded. Then the authorities become comfortable with
 
 
 #### [3] Credibilidade dos números apresentados
+
+- [Carta aberta de cientistas e médicos arrasa informação prestada pela DGS - coronavirus - Jornal de Negócios](https://www.jornaldenegocios.pt/economia/coronavirus/detalhe/carta-aberta-de-cientistas-e-medicos-arrasa-informacao-prestada-pela-dgs)
+- [″Lei da rolha.″ Delegados de Saúde não podem comunicar dados da Covid-19 a autarcas - TSF](https://www.tsf.pt/portugal/sociedade/lei-da-rolha-delegados-de-saude-nao-podem-comunicar-dados-da-covid-19-a-autarcas-12058289.html)
+> *Em causa está uma decisão tomada na tarde desta sexta-feira pelo ministério chefiado por Marta Temido, que impede os delegados de Saúde de disponibilizarem informação diária sobre a evolução da Covid-19 em cada um dos concelhos aos respetivos autarcas, como pode ler-se num comunicado publicado no site da autarquia de Espinho.*
+
+> *Alguns autarcas teriam acesso a "outro nível de informação que partilhavam publicamente", chegando mesmo a publicar os dados por freguesia de cada concelho, violando "a privacidade devida aos cidadãos". Terá mesmo havido casos em que foram publicados "nome e morada das pessoas que estavam infetadas", revela.*
 
 - [In the coronavirus pandemic, we're making decisions without reliable data](https://www.statnews.com/2020/03/17/a-fiasco-in-the-making-as-the-coronavirus-pandemic-takes-hold-we-are-making-decisions-without-reliable-data/)
 
@@ -313,7 +454,105 @@ The emergency tends to be expanded. Then the authorities become comfortable with
 - [Coronavirus exposes the problems and pitfalls of modelling | Science | The Guardian](https://archive.is/GdwZ9)
 	
 > *In other words, the number of people infected in Britain is either very large, very small, or middling. This may sound unhelpful, but that is precisely the point. **“We need much more data about who has been exposed to inform policy,”** Klenerman said.*
-	
+
+- [CDC: Coronavirus Deaths Will Be 'Much Much Much Lower' than Projected](https://www.breitbart.com/health/2020/04/07/cdc-director-coronavirus-death-toll-will-be-much-much-much-lower-than-projected/)
+- [Tempo de rigor científico: por favor, não deitem tudo a perder! | Opinião | PÚBLICO](https://www.publico.pt/2020/04/08/sociedade/opiniao/tempo-rigor-cientifico-favor-nao-deitem-perder-1911556)
+- [Covid19 Death Figures “A Substantial Over-Estimate” – OffGuardian](https://off-guardian.org/2020/04/05/covid19-death-figures-a-substantial-over-estimate/)
+> ***Bizarre guidelines from health authorities around the world are potentially including thousands of deceased patients who were never even tested***
+
+> *Italy, Germany, the United States, Northern Ireland and England.*
+
+> *according to the **Italian Institute of Health (ISS), only 12% of Italy’s reported Covid19 deaths actually listed Covid19 as the cause of death.***
+
+> *Essentially, **Italy’s death registration process does not differentiate between those who simply have the virus in their body, and those who are actually killed by it.***
+
+> *On March 20th the President of **Germany’s Robert Koch Institute confirmed that Germany counts any deceased person who was infected with coronavirus as a Covid19 death, whether or not it actually caused death.***
+
+> *In the United States, a briefing note from the **CDC’s** National Vital Statistics Service read as follows: **It is important to emphasise that Coronavirus Disease 19, or Covid-19, should be reported for all decedents where the disease caused or is presumed to have caused or contributed to death.***
+
+> *Government agencies all across the UK are doing the same thing.*
+
+> *in those reports they define a **“Covid19 death” as: individuals who have died within 28 days of first positive result, whether or not COVID-19 was the cause of death***
+
+> *if before death the patient had symptoms typical of COVID19 infection, but the **test result has not been received**, **it would be satisfactory to give ‘COVID-19’ as the cause of death...***
+
+> ***The government is telling doctors it is OK to list “Covid-19” as a cause of death when there is literally no evidence the deceased was infected.***
+
+> *By enacting this legislation the **UK government has not only made false reporting of Covid19 deaths more likely, they actively removed the safeguards designed to correct it.***
+
+> *UK indicate **death with the virus, not death due to the virus** – this matters.*
+> *This nuance is crucial ­– not just in understanding the disease, but for understanding the burden it might place on the health service in coming days.*
+
+> ***global governments are pursuing policies which make it near-impossible to collect that data, whilst stoking public fear**.*
+
+> ***Due to these policies, the simple fact is we have no reliable way of knowing how many people have died from this coronavirus. We have no hard data at all. And governments and international organisations are going out of their way to keep it that way**.*
+
+> *It’s time we started asking why.*
+
+- [Opinion | Is Our Fight Against Coronavirus Worse Than the Disease? - The New York Times](https://www.nytimes.com/2020/03/20/opinion/coronavirus-pandemic-social-distancing.html)
+> *As we battle the coronavirus pandemic, and heads of state declare that we are “at war” with this contagion, the same dichotomy applies. This can be open war, with all the fallout that portends, or it could be something more surgical. The United States and much of the world so far have gone in for the former.*
+
+> *Immunity occurs when our immune system has developed antibodies against a germ, either naturally or as a result of a vaccine, and is fully prepared should exposure recur.*
+
+> *What we know so far about the coronavirus makes it a unique case for the potential application of a “herd immunity” approach, a strategy viewed as a desirable side effect in the Netherlands, and briefly considered in the United Kingdom.*
+
+> ***The data from South Korea, where tracking the coronavirus has been by far the best to date, indicate that as much as 99 percent of active cases in the general population are “mild” and do not require specific medical treatment.***
+
+> *South Korea promptly, and uniquely, started testing the apparently healthy population at large, finding the mild and asymptomatic cases of Covid-19 other countries are overlooking. **The experience of the Diamond Princess cruise ship, which houses a contained, older population, proves the point. The death rate among that insular and uniformly exposed population is roughly 1 percent.***
+
+- [Coronavirus Fact-Check #3: “Covid19 is 20x DEADLIER than the flu!” – OffGuardian](https://off-guardian.org/2020/04/11/coronavirus-fact-check-3-covid19-is-20x-deadlier-than-the-flu/)
+> *“Covid19 is 20x DEADLIER than the flu!” One of the buzz-stats doing the rounds says this novel virus is far more dangerous than influenza, does the science hold up?*
+
+> *While the **generally accepted flu death rate of 0.1% is twenty times lower than the media reported Covid19 death rate of between 2% and 4%, research suggests the media-reported death rate is far too high.***
+
+> *The **World Health Organization has estimated Covid19’s “official” death rate at 3.4%, clinical studies done on Sars-Cov-2 put its actual case-fatality ratio at around 0.1%. Roughly equal that of regular season flu outbreaks.***
+
+> *only those **people with severe or critical symptoms will ever be counted in the statistics. The WHO figure, for example, of 3.4% is based only on those patients who were treated in hospital**.*
+
+> ***Germany, South Korea and Iceland. They return death rates of 0.37% 0.6% and 0.4% respectively**.*
+
+> ***Dr John Ioannidis from Stanford University estimates a death rate between 0.025% and 0.65%. Another study, from Japan, found the death rate to be between 0.04 and 0.12.***
+
+
+- [Whistleblower: How CDC Is Manipulating The COVID-19 Death-Toll | Zero Hedge](https://www.zerohedge.com/health/whistleblower-how-cdc-manipulating-covid-19-death-toll)
+> *A Montana based physician has blown the whistle on how the Centers for Disease Control and Prevention **(CDC) is exaggerating the COVID-19 death toll by manipulating Coronavirus death certificates**. **Dr. Annie Bukacek, MD, is a longtime Montana physician with over 30 years of experience practicing medicine. Signing death certificates is a routine part of her job**.*
+
+> *Few people know how much individual power and leeway is given to the physician, coroner, or medical examiner, signing the death certificate. How do I know this?  I’ve been filling out death certificates for over 30 years.*
+
+> ***there is no universal definition of COVID-19 death.***
+
+> *The Centers for Disease Control, updated from yesterday, **April 4th, still states that mortality, quote unquote, data includes both confirmed and presumptive positive cases of COVID-19**.*
+
+> *Translation? The **CDC counts both true COVID-19 cases and speculative guesses of COVID-19 the same. They call it death by COVID-19**.*
+
+> *“COVID-19 Alert No. 2.”* https://www.cdc.gov/nchs/data/nvss/coronavirus/Alert-2-New-ICD-code-introduced-for-COVID-19-deaths.pdf
+
+> *“The assumption of COVID-19 death,” she says, **“can be made even without testing. Based on assumption alone the death can be reported to the public as another COVID-19 casualty**.”*
+
+> *“Should ‘COVID-19’ be reported on the death certificate only with a confirmed test?” **“COVID-19 should be reported on the death certificate for all decedents where the disease caused or is assumed to have caused or contributed to death.”***
+
+> ***“Those false numbers are sanctioned by the CDC.”***
+
+> ***“How many people have actually died from COVID-19 is anyone’s guess…***
+
+> ***Based on inaccurate, incomplete data people are being terrorized by fear-mongers into relinquishing cherished freedoms.”***
+
+> *The CDC’s role in the way it is handling the Coronavirus crisis has come under a lot of suspicion. **Earlier the CDC was caught covering-up a contamination of its lab when Health officials who paid a flying visit were blocked entry into the lab**.*
+
+> *At the end of the day, **super-spreader COVID-19 is likely to infect a majority of the population, no matter how far apart we stay from one another in the coming weeks. The good news is that once immune, most people can go back to work.***
+
+> ***We need to flatten the curve for the elderly but accelerate herd immunity for the healthy so that we don’t kill the economy trying to outrun the pandemic in lockdown**. While home isolation for one month might stop an outbreak, it merely sets the clock back as the virus may return if it is not globally defeated.*
+
+- [Target Liberty: Look at How Ridiculously Wrong All the Covid-19 Models Were](https://www.targetliberty.com/2020/04/look-at-how-ridiculously-wrong-all.html)
+- [Target Liberty: Why is Dr. Anthony Fauci, Director of the National Institute of Allergy and Infectious Diseases, Lying to Congress and the American People?](https://www.targetliberty.com/2020/03/why-is-dr-anthony-fauci-director-of.html)
+> *We shouldn’t be surprised that the numbers are inflated. In past epidemics, initial CFRs were floridly exaggerated. For example, **in the 2009 H1N1 pandemic some early estimates were 10 times greater than the eventual CFR, of 1.28 percent.** In the early days of the crisis in Wuhan, China, the CFR was more than 4 percent. **As the virus spread to other parts of Hubei, the number fell to 2 percent. As it spread through China, the reported CFR dropped further, to 0.2 to 0.4 percent. As testing begins to include more asymptomatic and mild cases, more realistic numbers are starting to surface.***
+
+> *Indeed, in areas where testing appears to be more aggressive, the **CFR number is much lower. In Germany, the number is almost in line with the flu at 0.15 percent.***
+
+
+
+
+
 
 [top](#)
 
@@ -425,13 +664,39 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 - [Mortalidade em Portugal está a aumentar, sem contar com as vítimas da Covid-19 - TSF](https://www.tsf.pt/portugal/sociedade/mortalidade-no-pais-esta-a-aumentar-sem-contar-com-as-vitimas-da-covid-19-12008969.html)
 - [Coronavirus: Italy becoming impatient with lockdown - and social unrest is brewing | World News | Sky News](https://news.sky.com/story/coronavirus-italy-becoming-impatient-with-lockdown-and-social-unrest-is-brewing-11965122)
 - [Professor Malinen: The Euro Won’t Survive This Crisis | Zero Hedge | Zero Hedge](https://www.zerohedge.com/news/2020-03-26/professor-malinen-euro-wont-survive-crisis)
+- [The Global Economy Is CRASHING By Design And A One World Digital Currency IS The Endgame!!!](https://www.bitchute.com/video/DifA3odjCAU/?list=notifications&randomize=false)
+- [O que é preciso para salvar a economia? De Espanha aos Estados Unidos, esta é a resposta - Economia - SAPO 24](https://24.sapo.pt/economia/artigos/o-que-e-preciso-para-salvar-a-economia-de-espanha-aos-estados-unidos-esta-e-a-resposta)
+- [Guia para empresas e trabalhadores num país em estado de emergência - Atualidade - SAPO 24](https://24.sapo.pt/atualidade/artigos/guia-para-empresas-e-trabalhadores-num-pais-em-estado-de-emergencia)
+
+- [A outra curva? Doentes prioritários, sem covid-19, evitam hospitais com medo - TSF](https://www.tsf.pt/portugal/sociedade/a-outra-curva-doentes-prioritarios-nao-covid-evitam-hospitais-com-medo-12034937.html)
+- [Ventiladores “made in” Portugal em contra-relógio no combate à covid-19 | Coronavírus | PÚBLICO](https://www.publico.pt/2020/04/03/ciencia/noticia/ventiladores-made-in-portugal-contrarelogio-combate-covid19-1910873)
+- [O meu filho vai voltar à escola? Vai ter de ir de máscara? Como é que vai entrar na universidade? O que vai acontecer em 48 respostas – Observad...](https://observador.pt/especiais/o-meu-filho-vai-voltar-a-escola-vai-ter-de-ir-de-mascara-como-e-que-vai-entrar-na-universidade-o-que-vai-acontecer-em-48-respostas/)
+- [Os argumentos do parecer que recomendou à DGS o uso de máscaras para todos – Observador](https://observador.pt/especiais/os-argumentos-do-parecer-que-recomendou-a-dgs-o-uso-de-mascaras-para-todos/)
+- [Banco Mundial estima mais 11 milhões de pobres na Ásia devido à Covid-19 - TSF](https://www.tsf.pt/mundo/banco-mundial-estima-mais-11-milhoes-de-pobres-na-asia-devido-a-covid-19-12008702.html)
+
+
+
 
 
 
 [top](#)
 
 
+#### [6] Vídeos
 
+- [The Coronavirus CONSPIRACY Did COVID 19 Come from America by Nathan Rich (LEGENDA PORTUGUÊS) - YouTube](https://www.youtube.com/watch?v=Ozf4dyb3N54)
+- [❌The Coronavirus CONSPIRACY - Did COVID-19 Come from America? (by Nathan Rich) - YouTube](https://www.youtube.com/watch?v=3J6zm6zgah0&feature=emb_title)
+- [Coronavirus Coverup: The "Mysterious" US Vaping Illness With Exactly The Same Symptoms As COVID-19](https://www.bitchute.com/video/Hc392CaUPLw/?list=notifications&randomize=false)
+- [All Data Points To COVID-19 Starting In The US & Numerous Agendas Kick Off; UBI, Forced Vaccination - YouTube](https://www.youtube.com/watch?v=hs7emYKvi4Y)
+- [Tim Pool Claims USA Trying to KILL Him - YouTube](https://www.youtube.com/watch?v=q826XpL_lS8)
+- [Look Who's Coming to the Rescue! - YouTube](https://www.youtube.com/watch?v=H6rMKAIj9f8)
+- ['Vaccines won't work': US virologist breaks down COVID-19, how to curb spread - YouTube](https://www.youtube.com/watch?v=LVBc7-Te_yA)
+- [Questioning Conventional Wisdom in the COVID-19 Crisis, with Dr. Jay Bhattacharya - YouTube](https://www.youtube.com/watch?v=-UO3Wd5urg0)
+- [❌New York Times Coronavirus Propaganda - YouTube](https://www.youtube.com/watch?v=I-19Q1tyhhw)
+- [❌Coronavirus TIMELINE - YouTube](https://www.youtube.com/watch?v=kO5EXjFKE7U)
+- [We Need To Talk About EVENT 201 And The COVID-19 Predictive Programming Campaign!!!](https://www.bitchute.com/video/PHWb2IRjccQ/)
+- [Is James Corbett The Coronavirus Voice Of Reason?](https://www.bitchute.com/video/ond5_s3M0uw/)
+- [Episode 375 – Corona World Order : The Corbett Report](https://www.corbettreport.com/coronaworldorder/)
 
 
 
@@ -439,24 +704,26 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 UNDERGROUND INFO
 ----------------
 
+#### [7] As Coincidências
+
+- [Groupon CEO, Bill Gates, other execs and CEOs departing in 2020 - Business Insider](https://www.businessinsider.com/bob-iger-keith-block-ceos-that-stepped-down-in-2020)
+- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ---
-Outros números que nos deveriam fazer pensar e que raramente ou nunca os MSM mencionam, presumo que não gerem receita, nem clickbait.
 
-* segundo a PORDATA temos anualmente mais de 500 mortos nas estradas só do continente
-- [PORDATA - Acidentes de viação com vítimas, feridos e mortos - Continente](https://www.pordata.pt/Portugal/Acidentes+de+via%C3%A7%C3%A3o+com+v%C3%ADtimas++feridos+e+mortos+++Continente-326)
-
-* e por último só para tb extender o rídiculo da situação ao resto do mundo, por dia morrem cerca de 25MIL pessoas por fome.
-alguém desta gentinha no poder se indignou muito com tal situação? pararam os países por causa disso? claro que NÃO.
-
-a verdadeira razão de todo este mediatismo é o mesmo de sempre, criar o pânico e o medo (só com medo se fazem mudanças que de outra forma as pessoas não as aceitariam) nas populações por forma a depois lhes oferecerem medidas para "resolver" pseudo-problemas que irão no fim restringir ainda mais os seus direitos.
-
-tal como cá já se pensa em mudar a Constituição, um pouco por todo o mundo e seguindo as pegadas da China esse bastião de liberdade, já se preparam tb medidas extremamente rígidas contra as liberdades e garatias dos cidadãos.
-
-bem vindos ao "Brave New World" do "1984"!
-
-
----
-em nenhuma outra pandemia as pessoas saudáveis foram colocadas em quarentena e visto os seus direitos restringidos.
 
 - [Event 201, a pandemic exercise to illustrate preparedness efforts](http://www.centerforhealthsecurity.org/event201/)
 - [Bill Gates, MIT Develop New 'Tattoo ID' to Check For Vaccinations - 21st Century Wire](https://21stcenturywire.com/2019/12/23/bill-gates-develops-new-id-tattoo-to-check-for-vaccinations/)
@@ -476,20 +743,106 @@ em nenhuma outra pandemia as pessoas saudáveis foram colocadas em quarentena e 
 
 
 
-### O COVID-19 ocorreu de forma natural ou é uma experiência ou uma arma biológica?
+#### [8] O COVID-19 ocorreu de forma natural ou é uma experiência ou uma arma biológica?
 - [Chinese Biological Experiments To Infect Humans With Coronavirus Exposed In 2015 By Italian State Media | Zero Hedge](https://www.zerohedge.com/geopolitical/chinese-biological-experiments-infect-humans-coronavirus-exposed-2015-italian-state)
 - [Inside the Chinese lab poised to study world's most dangerous pathogens : Nature News & Comment](https://www.nature.com/news/inside-the-chinese-lab-poised-to-study-world-s-most-dangerous-pathogens-1.21487)
 - [Italian scientists investigate possible earlier emergence of coronavirus - Reuters](https://www.reuters.com/article/us-health-coronavirus-italy-timing/italian-scientists-investigate-possible-earlier-emergence-of-coronavirus-idUSKBN21D2IG)
 - [Por que é que a covid-19 afecta as pessoas de forma diferente? | Coronavírus | PÚBLICO](https://www.publico.pt/2020/04/01/ciencia/noticia/covid19-afecta-pessoas-forma-diferente-1910251)
 - [The Coronavirus CONSPIRACY Did COVID 19 Come from America by Nathan Rich (LEGENDA PORTUGUÊS) - YouTube](https://www.youtube.com/watch?v=Ozf4dyb3N54)
 - [I Found The Source of the Coronavirus - YouTube](https://www.youtube.com/watch?v=bpQFCcSI0pU); ["I Found The Source Of COVID-19..." | Zero Hedge](https://www.zerohedge.com/geopolitical/i-found-source-covid-19)
-	However, after ZeroHedge was permanently suspended from Twitter for daring to suggest anything but the official narrative handed down, laowhy86 notes that another job opening appeared on December 24th (remember this is before any news broke of the virus publicly), which basically says 'we've discovered a new and terrible virus and would like to recruit people to come deal with it'...
+> *However, after ZeroHedge was permanently suspended from Twitter for daring to suggest anything but the official narrative handed down, laowhy86 notes that another job opening appeared on December 24th (remember this is before any news broke of the virus publicly), which basically says 'we've discovered a new and terrible virus and would like to recruit people to come deal with it'...*
 	
-	But Ebright cautioned that it “also could have occurred as a laboratory accident, with, for example, an accidental infection of a laboratory worker.” He noted that bat coronaviruses were studied in Wuhan at Biosafety Level 2, “which provides only minimal protection,” compared with the top BSL-4.
+> B*ut Ebright cautioned that it “also could have occurred as a laboratory accident, with, for example, an accidental infection of a laboratory worker.” He noted that bat coronaviruses were studied in Wuhan at Biosafety Level 2, “which provides only minimal protection,” compared with the top BSL-4.*
 	
-	Ignatius unapologetically admits that what's increasingly clear is that the initial “origin story” - that the virus was spread by people who ate contaminated animals at the Huanan Seafood Market in Wuhan - is shaky.
-- ["One Of The Worst Coverups In Human History": MSM Attention Turns To Chinese Biolab Near COVID-19 Ground Zero | Zero Hedge](https://www.zerohedge.com/health/one-worst-coverups-human-history-msm-turns-gaze-chinese-biolab-near-covid-19-ground-zero?utm_campaign=&utm_content=ZeroHedge%3A+The+Durden+Dispatch&utm_medium=email&utm_source=zh_newsletter)
+> *Ignatius unapologetically admits that what's increasingly clear is that the initial “origin story” - that the virus was spread by people who ate contaminated animals at the Huanan Seafood Market in Wuhan - is shaky.*
+
+- ["One Of The Worst Coverups In Human History": MSM Attention Turns To Chinese Biolab Near COVID-19 Ground Zero | Zero Hedge](https://www.zerohedge.com/health/one-worst-coverups-human-history-msm-turns-gaze-chinese-biolab-near-covid-19-ground-zero)
 - [China researchers isolated bat coronaviruses near Wuhan wild animal market - Washington Times](https://www.washingtontimes.com/news/2020/mar/30/china-researchers-isolated-bat-coronaviruses-near-/)
+- [The Project For A New American Century & The Age Of Bioweapons: 20 Years Of Psychological Terror | Zero Hedge](https://www.zerohedge.com/geopolitical/project-new-american-century-age-bioweapons-20-years-psychological-terror)
+> *Dangerous protocols for Cheney’s “Continuity of Government” were set into motion and with these procedures, new mandates for Martial Law were created amplifying the powers, financing and deployment of U.S. Military capabilities both within the USA “under crisis conditions” and around the world.*
+
+> *Project for a New American Century manifesto published in October 2000 entitled Rebuilding America’s Defenses’ (RAD).*
+
+> *Under the Chairmanship of William Kristol (a neocon agent today leading the charge to impeach President Trump) and co-authored by John Bolton, Richard Perle, Dick Cheney, Paul Wolfowitz, Elliot Abrams, and Donald Rumsfeld, RAD stated that to “further the process of transformation, even if it brings revolutionary change, is likely to be a long one-absent some catastrophic and catalyzing event- like a new Pearl Harbor”.* 
+
+> ***a lesser appreciated terrorist act occurred over several weeks beginning on September 18, 2001 killing five and infective 17 in the form of envelopes laced with bio-weaponized anthrax.***
+
+> *This anthrax attack led quickly into the **2004 Bioshield Act with a $5 billion budget and mandate to “pre-empt and defend further bioweapon attacks”**.*
+
+> ***Medical Research Institute of Infectious Diseases at Fort Detrick. Since 2002, over $50 billion has been spent on Bioweapons research and defense to date.***
+
+> *“Combat will likely take place in new dimensions: In space, cyber-space and perhaps the world of microbes… **advanced forms of biological warfare that can “target” specific genotypes may transform biological warfare from the realm of terror to a politically useful tool”**.*
+
+> *Lawyer and bioweapons expert **Francis Boyle stated in 2007 that Fort Detrick’s mandate includes “acquiring, growing, modifying, storing, packing, and dispersing classical, emerging and genetically engineered pathogens for offensive weapon programs.” These new post-9/11 practices fully trashed the 1975 UN Convention Against Biological Weapons ratified by the USA***
+
+> *In the months **before Obama left office in July 2016, the classified Directive 40: National Continuity Policy was enacted creating a line of “Devolution authority” for all branches of the government to a “duplicate chain of individuals secreted outside Washington available in a catastrophic emergency”**.*
+
+> ***Federal Continuity Directive 1 was issued to transfer authority to military forces who could be used to suppress “insurrection, domestic violence, unlawful combination or conspiracy.”***
+
+> *British Intelligence nexus have generated BOTH the “do-nothing-and-wait-until-natural-resistance-evolves” herd immunity theory while simultaneously creating the **“shut everything down one-size-fits-all” doomsday models being used by the WHO, UN, and leading Deep State assets like Michael Bloomberg, Steve Bannon, Bill Gates and George Soros.***
+
+> *Investigative Journalist Whitney Webb’s February 2020 research demonstrated conclusively that **DARPA had received funding in tandem with Fort Detrick since 2017 on genetic modification of novel coronaviruses (with a focus on bats) as well as the development of never before used DNA and mRNA vaccines which change the structure of DNA both for an individual and potentially for a whole race.***
+
+> ***Event 201 was sponsored by the Michael Bloomberg School of Public Health at Johns Hopkins, the Bill and Melinda Gates Foundation, U.S. Central Intelligence Agency, and World Economic Forum which ran simulations under the “hypothetical” scenario of a novel coronavirus pandemic killing 60 million people.***
+
+> *measures enacted involved a classified bill in February which **formally mandates the head of NORTHCOM (who is also the head of NORAD) to become acting President of the United States under conditions of Martial Law**, un-governability of the executive branch or general chaos in America.*
+
+- [Bats, Gene Editing and Bioweapons: Recent Darpa Experiments Raise Concerns Amid Coronavirus Outbreak – The Greanville Post](https://www.greanvillepost.com/2020/03/02/bats-gene-editing-and-bioweapons-recent-darpa-experiments-raise-concerns-amid-coronavirus-outbreak/)
+> ***DARPA recently spent millions on research involving bats and coronaviruses, as well as gene editing “bioweapons” prior to the recent coronavirus outbreak.** Now, “strategic allies” of the agency have been chosen to develop a genetic material-based vaccine to halt the potential epidemic.*
+
+> *especially considering **that the very companies recently chosen to develop a vaccine to combat the coronavirus outbreak are themselves strategic allies of DARPA. Not only that, but these DARPA-backed companies are developing controversial DNA and mRNA vaccines for this particular coronavirus strain, a category of vaccine that has never previously been approved for human use in the United States.***
+
+> *For instance, not only was the **U.S. military, including its controversial research arm — the Defense Advanced Research Projects Agency (DARPA), recently funding studies in and near China that discovered new, mutant coronaviruses originating from bats,** but the Pentagon also became recently concerned about the potential use of bats as bioweapons.*
+
+> *For instance, one study conducted in **Southern China in 2018 resulted in the discovery of 89 new “novel bat coronavirus” strains that use the same receptor as the coronavirus known as Middle East Respiratory Syndrome (MERS). That study was jointly funded by the Chinese government’s Ministry of Science and Technology, USAID** — an organization long alleged to be a front for U.S. intelligence, and the **U.S. National Institute of Health** — **which has collaborated with both the CIA and the Pentagon on infectious disease and bioweapons research**.*
+
+> *It is **the Kazakhstan government’s official depository of “highly dangerous animal and bird infections, with a collection of 278 pathogenic strains of 46 infectious diseases.” It is part of a network of Pentagon-funded “bioweapons labs”** throughout the Central Asian country, which borders both of the U.S.’ top rival states — China and* 
+
+> *“**The JASON group, composed of academic scientists, served as technical advisers to the U. S. government. Their study generated six broad classes of genetically engineered pathogens that could pose serious threats to society. These include but are not limited to binary biological weapons, designer genes, gene therapy as a weapon, stealth viruses, host-swapping diseases, and designer diseases (emphasis added).**”*
+
+> ***CEPI** was founded in 2017 by the governments of Norway and India along with the World Economic Forum and the Bill and Melinda Gates Foundation.*
+
+> *CEPI’s recent announcement revealed that it would fund two pharmaceutical companies — **Inovio** Pharmaceuticals and **Moderna** Inc. — as well as **Australia’s University of Queensland***
+
+> ***Inovio** specializes in the creation of **DNA immunotherapies and DNA vaccines**, which contain genetically engineered DNA that causes the cells of the recipient to produce an antigen and can permanently alter a person’s DNA.*
+
+> ***Moderna Inc**., which **will develop a vaccine for the novel coronavirus of concern in collaboration with the U.S. NIH and which will be funded entirely by CEPI**. The vaccine in question, as opposed to Inovio’s DNA vaccine, **will be a messenger RNA (mRNA) vaccine**. Though different than a DNA vaccine, mRNA vaccines still use genetic material “to direct the body’s cells to produce intracellular, membrane or secreted proteins.”*
+
+> ***Both DNA and mRNA vaccines involve the introduction of foreign and engineered genetic material into a person’s cells and past studies have found that such vaccines “possess significant unpredictability and a number of inherent harmful potential hazards” and that “there is inadequate knowledge to define either the probability of unintended events or the consequences of genetic modifications.**”*
+
+> *the vaccine would be developed as follows:*
+
+> *“Scientists would harvest viral antibodies from someone who has recovered from a disease such as flu or Ebola. After testing the antibodies’ ability to neutralize viruses in a petri dish, they would isolate the most effective one, determine the genes needed to make that antibody, and then encode many copies of those genes into a circular snippet of genetic material — either DNA or RNA, that the person’s body would then use as a cookbook to assemble the antibody.”*
+
+
+
+
+
+
+#### [9] Empresas e simulações
+
+- [Event 201, a pandemic exercise to illustrate preparedness efforts](https://www.centerforhealthsecurity.org/event201/)
+- [Bill Gates shows how a flu pandemic could kill 30 million people - Business Insider](https://www.businessinsider.com/bill-gates-shows-simulation-of-flu-pandemic-killing-millions-2018-5)
+- [NIH lifts ban on "gain of function" research on deadly viruses - Business Insider](https://www.businessinsider.com/nih-lifts-ban-on-flu-mers-sars-virus-gain-of-function-research-2017-12)
+- [Crimson Contagion - Wikipedia](https://en.wikipedia.org/wiki/Crimson_Contagion)
+- [GAVI - Wikipedia](https://en.wikipedia.org/wiki/GAVI)
+- [Bill & Melinda Gates Foundation - Wikipedia](https://en.wikipedia.org/wiki/Bill_%26_Melinda_Gates_Foundation)
+- [Dark cloud over good works of Gates Foundation - Los Angeles Times](https://www.latimes.com/news/la-na-gatesx07jan07-story.html)
+- [Agenda 21 - Wikipedia](https://en.wikipedia.org/wiki/Agenda_21)
+- ['Crimson Contagion': Trump administration ran pandemic simulation months before coronavirus hit](https://www.washingtonexaminer.com/news/crimson-contagion-trump-administration-ran-pandemic-simulation-months-before-coronavirus-hit)
+- [Crimson Contagion - Wikipedia](https://en.wikipedia.org/wiki/Crimson_Contagion)
+- [Bill Gates shows how a flu pandemic could kill 30 million people - Business Insider](https://www.businessinsider.com/bill-gates-shows-simulation-of-flu-pandemic-killing-millions-2018-5)
+> Experts think that if a new deadly flu like that 1918 pandemic virus were to emerge now, it would spread rapidly enough to kill almost 33 million people within six months. Bill Gates frequently warns people about this possibility, and he reiterated his concerns last month at a discussion about epidemics hosted by the Massachusetts Medical Society and the New England Journal of Medicine. (SEMPRE O NÚMERO 33)
+> The simulation was created by the Institute for Disease Modeling. [Institute for Disease Modeling](https://www.idmod.org/)
+> Even in a normal year, the flu kills between 291,000 and 646,000 people around the world, according to the CDC. [Seasonal flu death estimate increases worldwide | CDC Online Newsroom | CDC](https://www.cdc.gov/media/releases/2017/p1213-flu-death-estimate.html)
+
+- [NIH lifts ban on "gain of function" research on deadly viruses - Business Insider](https://www.businessinsider.com/nih-lifts-ban-on-flu-mers-sars-virus-gain-of-function-research-2017-12)
+> The NIH is ending a three-year pause on funding research into ways to genetically engineer viruses so they become more contagious or deadly.
+> On Tuesday, the National Institutes of Health (NIH) announced it was lifting a moratorium on funding research into creating a deadly virus with those capabilities.
+> The NIH's policy shift will allow researchers to take already dangerous viruses and genetically engineer them to be more contagious or deadly. That could mean taking a flu strain or a virus like MERS or SARS and modifying them so they spread more easily or become more fatal.
+> The NIH decided to stop funding these sorts of studies in 2014, after a couple of terrifying slip-ups with deadly diseases. In one case, the NIH discovered that vials of smallpox had just been sitting in a cold storage room of a Food and Drug Administration lab (there are only two labs in the world authorized to possess smallpox, one at the CDC in Atlanta and another in Russia). In another case, the CDC accidentally exposed more than 75 workers to anthrax.
+
+
 
 
 
