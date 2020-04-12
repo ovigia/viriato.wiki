@@ -33,6 +33,8 @@ COVID19-plandemic 2020-04-05T14.45.00
 
 `"Fear God and the stupidity of the populace".`~ Ezra Pound (Canto74)
 
+`"Entre duas teorias com iguais resultados, que explicam ou prevêem os mesmos fenómenos, devemos sempre escolher a teoria mais simples."` ~ Navalha de Occam
+
 `"Nunca atribua à malícia/maldade o que pode ser adequadamente explicado pela estupidez."`~ Navalha de Hanlon
 
 `"The only means to fight the plague is honesty."`~ Albert Camus, The Plague (1947)
