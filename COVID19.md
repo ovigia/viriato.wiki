@@ -14,10 +14,15 @@ COVID19-plandemic 2020-04-05T14.45.00
     - [7 As Coincidências](#7-As-Coincidências)
     - [8 COVID19 natural experiência ou arma](#8-COVID19-natural-experiência-ou-arma)
     - [9 Empresas e simulações](#9-Empresas-e-simulações)
-
+    - [10 O que se sabe sobre o SARSCOV2](#10 O-que-se-sabe-sobre-o-SARSCOV2)    
+    
+    
+    
 ![media-o22064](media/570658453.png)
 
 - [EstamosON - Informação Oficial COVID19](https://covid19estamoson.gov.pt/)
+- [Ponto de Situação Atual em Portugal - COVID-19](https://covid19.min-saude.pt/ponto-de-situacao-atual-em-portugal/)
+- [Relatório de Situação - COVID-19](https://covid19.min-saude.pt/relatorio-de-situacao/)
 - [COVID-19 Graphs – Team Hotpot](https://hotpot.team/covid-19-graphs/)
 - [GitHub - dssg-pt/covid19pt-data: 😷️ :portugal: Dados relativos à pandemia COVID-19 em Portugal](https://github.com/dssg-pt/covid19pt-data)
 - [SICO - eVM](https://evm.min-saude.pt/)
@@ -28,7 +33,10 @@ COVID19-plandemic 2020-04-05T14.45.00
 
 ---
 
-# Plandemic, as minhas dúvidas
+# Plandemic/Scamdemic, as minhas dúvidas
+
+- [Psalm 22 ARC - O Messias sofre, mas triunfa - Salmo de - Bible Gateway](https://www.biblegateway.com/passage/?search=Psalm+22&version=ARC)
+>  *Salmos 22 Almeida Revista e Corrigida 2009 (ARC) - **O Messias sofre, mas triunfa***
 
 
 `"Fear God and the stupidity of the populace".`~ Ezra Pound (Canto74)
@@ -197,6 +205,19 @@ A verdadeira razão de todo este mediatismo é o mesmo de sempre, criar o pânic
 Tal como cá já se pensa em mudar a Constituição, um pouco por todo o mundo e seguindo as pegadas da China esse bastião de liberdade, já se preparam tb medidas extremamente rígidas contra as liberdades e garatias dos cidadãos.
 
 Bem vindos ao "Brave New World" do "1984"!
+
+- [A Letter to the Future : The Corbett Report](https://www.corbettreport.com/a-letter-to-the-future/)
+> *I do not write these words for my contemporaries. We are the damned. It is our lot now to watch as the lamp of liberty is extinguished, our burden to bear witness to the final flickering of the flame of freedom.*
+
+> *I know that it’s almost hopeless. That the chance of these words surviving the coming internet purge are slim at best.*
+
+> ***Not because you don’t understand English, but because you no longer use these words I’m writing: Freedom. Humanity. Individual.***
+
+> ***But I am not here to say that. I am here to say this: Resist! Struggle! Fight!***
+
+> *You are not cogs in a machine, despite what the shepherds of your day may be telling you. You are free and beautiful human beings. **You are not born under the authority of another. You choose how you live your life, not some bureaucrat, not some police robot, not some “immunity checkpoint” algorithm or QR code.***
+
+> ***But remember this: As long as the blood of your forebears flow through your veins, the lamp of human freedom shall not be extinguished forever.***
 
 
 ## Links e citações
@@ -384,6 +405,33 @@ Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopéd
 
 > ***"Devolution may be temporary, or may endure for an extended period**," the directive states.*
 
+- ['Immunity passports' could speed up return to work after Covid-19 | World news | The Guardian](https://www.theguardian.com/world/2020/mar/30/immunity-passports-could-speed-up-return-to-work-after-covid-19)
+> *German researchers studying how lockdown restrictions could be lifted for some people*
+
+> ***“Immunity passports”** for key workers could be a way of getting people who have had coronavirus back into the workforce more quickly, **scientists and politicians in the UK have suggested**.*
+
+> *“Those who are immune could be issued with a kind of **vaccination pass** that would for example allow them to exempted from restrictions on their activity,” said Gerard Krause, head of epidemiology at the Helmholtz Centre for Infection Research in Braunschweig*
+
+> ***Immunity passports are a “reasonable provisional measure”**, Openshaw said, but he stressed that people granted the passports would have to be kept under close observation to ensure they were not becoming reinfected.*
+
+- [This IS The Global Reset. Prepare Accordingly. — Steemit](https://steemit.com/coronavirus/@corbettreport/this-is-the-global-reset-prepare-accordingly)
+> ***This is also the worst of times for human freedom. Half of humanity is now on lockdown orders or being requested to "self-isolate." Borders are snapping shut and internal checkpoints are popping up in country after country as travel is further and further restricted. Police drones are increasingly being used to enforce "social distancing" and snitch hotlines are allowing citizens to police each other. Governments are now openly tracking smartphones in order to monitor all citizens' movements at all times. Medical martial law is here, and it's only getting worse.***
+
+> *And a **completely novel mRna vaccine is being developed to "cure" the Covid-19 disease. Once that vaccine is ready, you will require proof of vaccination to engage in most daily activities** as The National Plan to Vaccinate Every American unfolds before our eyes.* [The National Plan to Vaccinate Every American - NVIC Newsletter](https://www.nvic.org/NVIC-Vaccine-News/March-2020/the-national-plan-to-vaccinate-every-american.aspx)
+>> ***The FDA has not yet licensed messenger RNA vaccines** that use part of the RNA of a virus to manipulate the body’s immune system into stimulating a potent immune response.*
+
+>> ***It looks like the coronavirus vaccine will be the first genetically engineered messenger RNA vaccine to be fast tracked to licensure, just like Gardasil was the first genetically engineered virus-like particle vaccine to be fast tracked to licensure.***
+
+>> *There likely will be lots of questions about whether the fast tracked coronavirus **vaccine was studied long enough to adequately demonstrate safety, especially for people who have trouble resolving strong inflammatory responses** in their bodies and may be at greater risk for vaccine reactions*
+
+> ***The global enslavement grid that the globalists have been crafting for decades—from the cashless society to the total surveillance state—is coming into view.***
+
+
+
+
+
+
+
 
 
 
@@ -434,8 +482,8 @@ Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopéd
 	
 > *(...) the epidemiologist predicts, hospitals will be just fine taking on COVID-19 patients and estimates 20,000 or far fewer people will die from the virus itself or from its agitation of other ailments, as reported by New Scientist Wednesday.*
 	
-> *Oxford epidemiologist Sunetra Gupta criticized the professor’s model.
-**“I am surprised that there has been such unqualified acceptance of the Imperial model,”** Gupta said, according to the Financial Times.*
+> *Oxford epidemiologist Sunetra Gupta criticized the professor’s model.**
+>> **“I am surprised that there has been such unqualified acceptance of the Imperial model,”** *Gupta said, according to the Financial Times.**
 	
 > ***Professor Gupta led a team of researchers at Oxford in a modeling study which suggests that the virus has been invisibly spreading for at least a month earlier** than suspected, concluding that as many as half of the people in the United Kingdom have already been infected by COVID-19.*
 	
@@ -560,6 +608,8 @@ Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopéd
 > *We shouldn’t be surprised that the numbers are inflated. In past epidemics, initial CFRs were floridly exaggerated. For example, **in the 2009 H1N1 pandemic some early estimates were 10 times greater than the eventual CFR, of 1.28 percent.** In the early days of the crisis in Wuhan, China, the CFR was more than 4 percent. **As the virus spread to other parts of Hubei, the number fell to 2 percent. As it spread through China, the reported CFR dropped further, to 0.2 to 0.4 percent. As testing begins to include more asymptomatic and mild cases, more realistic numbers are starting to surface.***
 
 > *Indeed, in areas where testing appears to be more aggressive, the **CFR number is much lower. In Germany, the number is almost in line with the flu at 0.15 percent.***
+
+- [Snowden Warns Governments Are Using Coronavirus To Build 'The Architecture of Oppression' - Slashdot](https://yro.slashdot.org/story/20/04/10/1934250/snowden-warns-governments-are-using-coronavirus-to-build-the-architecture-of-oppression)
 
 
 
@@ -714,6 +764,42 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 - [We Need To Talk About EVENT 201 And The COVID-19 Predictive Programming Campaign!!!](https://www.bitchute.com/video/PHWb2IRjccQ/)
 - [Is James Corbett The Coronavirus Voice Of Reason?](https://www.bitchute.com/video/ond5_s3M0uw/)
 - [Episode 375 – Corona World Order : The Corbett Report](https://www.corbettreport.com/coronaworldorder/)
+- [Bill & Melinda Gates: An Open Source Investigation : The Corbett Report](https://www.corbettreport.com/bill-melinda-gates-an-open-source-investigation/)
+- [THE MOST IMPORTANT VIDEO YOU WILL EVER WATCH ABOUT NWO PLANS BEING IMPLEMNETED - YouTube](https://www.youtube.com/watch?v=OI6QVDeOa1k) 
+- - [COVID Action Platform > Platforms | World Economic Forum](https://www.weforum.org/platforms/covid-action-platform)
+
+
+
+
+
+#### 10 O que se sabe sobre o SARSCOV2
+
+- [Virologista Akiko Iwasaki: “Ainda não sabemos se a pessoa recuperada é completamente imune ao vírus” | Entrevista | PÚBLICO](https://www.publico.pt/2020/04/06/ciencia/entrevista/virologista-akiko-iwasaki-nao-sabemos-pessoa-recuperada-completamente-imune-virus-1911166?utm_term=Cenas+para+ninguem+desanimar+XXVI&utm_campaign=Toca+a+Viajar&utm_source=e-goi&utm_medium=email)
+> *Iwasaki mostra que há um “ponto de equilíbrio” na humidade relativa do ar, entre 40% e 60%, que dificulta a transmissão do vírus através de partículas suspensas no ar nos ratinhos em laboratório.*
+
+> *Uma humidade muito baixa, **diria 20%, é a condição para que o vírus se possa estabilizar no ar. Já com uma humidade acima dos 50% o vírus fica instável.***
+
+> *Quanto aos “passaportes de imunidade”, como Akiko Iwasaki lhes chamou na conferência — que o Governo português quer implementar para permitir pensar o regresso à normalidade —, **a virologista alerta para os riscos: “Podemos medir os anticorpos, mas isso não significa que a pessoa esteja protegida**.”*
+
+> *Sabemos se as pessoas têm imunidade três meses depois?
+> Não sabemos. Podemos medir os anticorpos, mas isso não significa que a pessoa esteja protegida.*
+
+> ***Penso que o que conta nesta doença é sobretudo a resposta imunitária do hospedeiro ao vírus**.*
+
+> ***Mas vai levar pelo menos um ano ou dois para ter a certeza de que a vacina funciona e se é segura**.*
+
+- [Blood tests show 14% of people are now immune to covid-19 in one town in Germany | MIT Technology Review](https://www.technologyreview.com/2020/04/09/999015/blood-tests-show-15-of-people-are-now-immune-to-covid-19-in-one-town-in-germany/)
+
+- [This Is What COVID-19 Does To Your Body That Makes It So Deadly | Zero Hedge](https://www.zerohedge.com/health/what-covid-19-does-your-body-makes-it-so-deadly)
+> *As with SARS, **most of the damage in COVID-19, the illness caused by the new coronavirus, is caused by the immune system** carrying out a scorched earth defense to stop the virus from spreading.*
+
+
+
+
+
+
+
+
 
 
 
@@ -730,7 +816,21 @@ UNDERGROUND INFO
 
 > *Department: Department of Health And Human Services*
 
+- [Bill & Melinda Gates: An Open Source Investigation : The Corbett Report](https://www.corbettreport.com/bill-melinda-gates-an-open-source-investigation/)
+- [Eugenics in America: The Legacy of Sanger and Gates - Catholic Stand](https://www.catholicstand.com/eugenics-in-america/)
+> *The Eugenics Movement was a potent political force in early 20th century America. However, its membership was of a much different ilk compared to Hitler and the jack-booted soldiers of the Third Reich.* 
 
+> *As Ross Douthat wrote in the New York Times: [These] American eugenicists …were often political and social liberals — advocates of social reform, partisans of science, critics of stasis and reaction. **[Quoting author Richard Conniff] “They weren’t sinister characters …but environmentalists, peace activists, fitness buffs, healthy-living enthusiasts, inventors and family men…who saw the quest for a better gene pool as of a piece with their broader dream of human advancement.**”*
+
+> *One of the original members of this crusade was **Margaret Sanger, founder of Planned Parenthood**.**
+
+> *The Eugenics Movement faded to the background after World War II amid the horrors of the Nazi holocaust. However, **it continues to exert an influence on the modern activities of Planned Parenthood, particularly regarding its relationship with African-Americans and other minorities**.  **It also can be seen in the philanthropic activities of the Bill and Melinda Gates Foundation**. Their tactics for combating climate change and addressing global health issues would make Margaret Sanger proud.*
+
+> *Then he [Bill GAtes] revealed that, for a time, **his father, William H. Gates, Sr. was the head of Planned Parenthood**.*
+
+> *As did Sanger, **Gates believes in the eugenist Thomas Malthus’s idea that the sustainability of the world’s resources is completely dependent upon maintaining population control**.*
+
+> *In a talk titled, Innovating to Zero,  presented at the 2010 Technology, Entertainment and Design (TED), **Bill Gates: The world today has 6.8 billion people. That’s headed up to about nine billion. Now, if we do a really great job on new vaccines, health care, reproductive health services, we could lower that by, perhaps, 10 or 15 percent**.*
 
 
 
@@ -831,15 +931,107 @@ O COVID-19 ocorreu de forma natural ou é uma experiência ou uma arma biológic
 - ['Crimson Contagion': Trump administration ran pandemic simulation months before coronavirus hit](https://www.washingtonexaminer.com/news/crimson-contagion-trump-administration-ran-pandemic-simulation-months-before-coronavirus-hit)
 - [Crimson Contagion - Wikipedia](https://en.wikipedia.org/wiki/Crimson_Contagion)
 - [Bill Gates shows how a flu pandemic could kill 30 million people - Business Insider](https://www.businessinsider.com/bill-gates-shows-simulation-of-flu-pandemic-killing-millions-2018-5)
-> Experts think that if a new deadly flu like that 1918 pandemic virus were to emerge now, it would spread rapidly enough to kill almost 33 million people within six months. Bill Gates frequently warns people about this possibility, and he reiterated his concerns last month at a discussion about epidemics hosted by the Massachusetts Medical Society and the New England Journal of Medicine. (SEMPRE O NÚMERO 33)
+> *Experts think that if a new deadly flu like that 1918 pandemic virus were to emerge now, it would spread rapidly enough to kill almost 33 million people within six months. Bill Gates frequently warns people about this possibility, and he reiterated his concerns last month at a discussion about epidemics hosted by the Massachusetts Medical Society and the New England Journal of Medicine.* (SEMPRE O NÚMERO 33, a propósito de mais esta "coincidência", [Here's How I KNOW That The 'C-Virus' Is A Set Up (2020) - YouTube](https://www.youtube.com/watch?v=wS1Vv1nduMw))
+
 > The simulation was created by the Institute for Disease Modeling. [Institute for Disease Modeling](https://www.idmod.org/)
+
 > Even in a normal year, the flu kills between 291,000 and 646,000 people around the world, according to the CDC. [Seasonal flu death estimate increases worldwide | CDC Online Newsroom | CDC](https://www.cdc.gov/media/releases/2017/p1213-flu-death-estimate.html)
 
 - [NIH lifts ban on "gain of function" research on deadly viruses - Business Insider](https://www.businessinsider.com/nih-lifts-ban-on-flu-mers-sars-virus-gain-of-function-research-2017-12)
-> The NIH is ending a three-year pause on funding research into ways to genetically engineer viruses so they become more contagious or deadly.
-> On Tuesday, the National Institutes of Health (NIH) announced it was lifting a moratorium on funding research into creating a deadly virus with those capabilities.
-> The NIH's policy shift will allow researchers to take already dangerous viruses and genetically engineer them to be more contagious or deadly. That could mean taking a flu strain or a virus like MERS or SARS and modifying them so they spread more easily or become more fatal.
-> The NIH decided to stop funding these sorts of studies in 2014, after a couple of terrifying slip-ups with deadly diseases. In one case, the NIH discovered that vials of smallpox had just been sitting in a cold storage room of a Food and Drug Administration lab (there are only two labs in the world authorized to possess smallpox, one at the CDC in Atlanta and another in Russia). In another case, the CDC accidentally exposed more than 75 workers to anthrax.
+> ***The NIH is ending a three-year pause on funding research into ways to genetically engineer viruses so they become more contagious or deadly**.*
+
+> ***On Tuesday, the National Institutes of Health (NIH) announced it was lifting a moratorium on funding research into creating a deadly virus with those capabilities***.
+
+> *The NIH's policy shift will allow researchers to take already dangerous viruses and genetically engineer them to be more contagious or deadly. That could mean taking a flu strain or a virus like MERS or SARS and modifying them so they spread more easily or become more fatal.*
+
+> *The NIH decided to stop funding these sorts of studies in 2014, after a couple of terrifying slip-ups with deadly diseases. **In one case, the NIH discovered that vials of smallpox had just been sitting in a cold storage room of a Food and Drug Administration lab (there are only two labs in the world authorized to possess smallpox, one at the CDC in Atlanta and another in Russia). In another case, the CDC accidentally exposed more than 75 workers to anthrax**.*
+
+- [Freedom from Fear: John Pilger Discusses Coronavirus Propaganda, Imperialism, and Human Rights - Global ResearchGlobal Research - Centre for Research on Globalization](https://www.globalresearch.ca/freedom-from-fear-john-pilger-discusses-coronavirus-propaganda-imperialism-human-rights/5709390)
+> ***In 2016, the Department of Health in London conducted a full-scale pandemic drill, known as Exercise Cygnus.** The National Health Service was overwhelmed. There weren’t enough ventilators, emergency beds, ICU beds, protective kits and much else. In other words, it predicated accurately the crisis we face today. The Chief Medical Officer at the time appealed to the Conservative government to heed the warning and begin to restore and prepare the NHS. This was ignored; **the documents describing the conclusions of the drill were suppressed**.*
+
+> *The current US propaganda war on China began in Australia when Barack Obama addressed the Australian Parliament in 2011 and announced America’s “pivot to Asia”. This launched the biggest peacetime build-up of US naval forces in the Pacific since World War Two, all of it aimed at China. Today, more than 400 US bases surround China, from northern Australia, to the Marshall Islands, throughout south-east Asia, Japan and Korea.*
+
+> ***As for locking down the population and the “forced isolation” of those over 70**, to quote one of the British government’s favourite journalists, Robert Peston, there is a salutary lesson to be learned. **In 2012, a landmark study on the “disease of isolation” was published in Britain and the US. Researchers from University College, London, revealed that isolation was killing the elderly — not loneliness, but isolation** forced on people by circumstances beyond their control. More than “pre-existing” health conditions, isolation was the silent killer.*
+
+- [Coronavirus, Vaccines and the Gates Foundation - Global ResearchGlobal Research - Centre for Research on Globalization](https://www.globalresearch.ca/coronavirus-gates-foundation/5706842)
+> *March 18, 2015 Gates gave a TED talk on epidemics*
+
+> *2015, Bill Gates wrote an article for the New England Journal of Medicine titled, “The Next Epidemic: Lessons from Ebola.” There he spoke of a special class of drugs that **“involves giving patients a set of particular RNA-based constructs that enables them to produce specific proteins(including antibodies)**.*
+
+> ***Moderna and CureVac both today receive funds from the Gates Foundation and are leading the race to develop an approved COVID-19 vaccine based on mRNA**.*
+
+> ***In 2017 during the Davos World Economic Forum, Gates initiated something called CEPI**, the Coalition for Epidemic Preparedness Innovations, together with the governments of Norway, India, Japan, and Germany, along with the Wellcome Trust of the UK.*
+
+> *By 2019 Bill Gates and the foundation were going full-tilt boogie with their pandemic scenarios. He made a Netflix video which made an eerie imaginary scenario. The video, part of the “Explained” series, **imagined a wet market in China**...*
+
+> *In **October, 2019 the Gates Foundation teamed up with the World Economic Forum and the Johns Hopkins Center for Health Security to enact what they called a “fictional” scenario simulation involving some of the world’s leading figures in public health. It was titled Event 201**.*
+
+> ***Event 201 simulated an “outbreak of a novel zoonotic coronavirus** transmitted from bats to pigs to people that eventually becomes efficiently transmissible from person to person, leading to a severe pandemic. The pathogen and the disease it causes are modeled largely on SARS, but it is more transmissible in the community setting by people with mild symptoms.”*
+
+> ***The disease is carried by air travel to Portugal, the USA and China and beyond to the point no country can control it**. The scenario posits no possible vaccine being available in the first year.*
+
+> ***The scenario then ends after 18 months**...“The pandemic is beginning to slow due to the decreasing number of susceptible people. **The pandemic will continue at some rate until there is an effective vaccine or until 80-90 % of the global population has been exposed**.”*
+
+> *Gates-Johns Hopkins Event 201 fictional scenario of October, 2019 may be, the list of panelists who were invited to participate in the imaginary global response is equally interesting.*
+
+> *Notably, Prof. Gao is director of the Chinese Center for Disease Control and Prevention since 2017.*
+
+> *Deputy Director of the CIA during the Obama term, Avril Haines. She also served as Obama’s Assistant to the President and Principal Deputy National Security Advisor. Another of the players at the Gates event was Rear Admiral Stephen C. Redd, Director of the Office of Public Health Preparedness and Response at the Centers for Disease Control and Prevention (CDC).*
+
+> *Adrian Thomas, the Vice President of scandal-ridden Johnson & Johnson, the giant medical and pharmaceutical company. Thomas is responsible for pandemic preparedness at J&J including developing vaccines for Ebola, Dengue Fever, HIV. And there was Martin Knuchel, Head of Crisis, Emergency & Business Continuity Management, for Lufthansa Group Airlines. Lufthansa has been one of the major airlines dramatically cutting flights during the COVID-19 pandemic crisis.*
+
+> *What the **Bill & Melinda Gates Foundation also has been involved in is funding development of new vaccines using bleeding-edge CRISPR gene-editing** and other technologies.*
+
+> *Gates Foundation money is backing vaccine development on every front. **Inovio** Pharmaceuticals of Pennsylvania received $9 million from the Gates-backed CEPI, Coalition for Epidemic Preparedness Innovations, to **develop a vaccine, INO-4800**, which is about to test on humans in April, a suspiciously rapid time frame.* 
+
+> *In addition Gates Foundation monies via **CEPI are financing development of a radical new vaccine method known as messengerRNA or mRNA**.*
+
+> *They are co-funding the **Cambridge, Massachusetts biotech company, Moderna Inc.**, to develop a vaccine against the Wuhan novel coronavirus, now called SARS-CoV-2. Moderna’s **other partner is the US National Institute of Allergy and Infectious Diseases (NIAID), a part of the National Institutes of Health (NIH). Head of NIAID is Dr Anthony Fauci**, the person at the center of the Trump Administration virus emergency response. Notable about the **Fauci-Gates Moderna coronavirus vaccine, mRNA-1273, is that it has been rolled out in a matter of weeks, not years, and on February 24 went directly to Fauci’s NIH for tests on human guinea pigs**, not on mice as normal. Moderna’s chief medical adviser, Tal Zaks, argued, **“I don’t think proving this in an animal model is on the critical path to getting this to a clinical trial**.”*
+
+> ***Moderna** on its website is the **legal disclaimer**, **“Special Note Regarding Forward-Looking Statements: …These risks, uncertainties, and other factors include, among others: … the fact that there has never been a commercial product utilizing mRNA technology approved for use.”** In other words, completely unproven for human health and safety.*
+
+> *Another biotech company **working with unproven mRNA technology to develop a vaccine for the COVID-19 is a German company, CureVac**. S**ince 2015 CureVac has received money from the Gates Foundation to develop its own mRNA technology**. In J**anuary the Gates-backed CEPI granted more than $8 million to develop a mRNA vaccine for the novel coronavirus**.*
+
+> *Add to this the fact that the **Gates Foundation and related entities such as CEPI constitute the largest funders of the public-private entity known as WHO**...**Tedros Adhanom**, the first WHO director in history who is not a medical doctor, **worked for years on HIV with the Gates Foundation when Tedros was a government minister in Ethiopia**.*
+
+> *...**there is practically no area of the current coronavirus pandemic where the footprints of the omnipresent Gates are not to be found**.*
+
+- [Thread by 1/ In 2017, Bill Gates at Davos World Economic Forum suggested that a pandemic naturally or intentionally caused is the most likely thing to…](https://threadreaderapp.com/thread/1238943817069408258.html)
+- [AVAAZ: THE WORLD’S MOST POWERFUL NGO | The Wall Will Fall](https://thewallwillfall.org/2015/02/17/avaaz-the-worlds-most-powerful-ngo/)
+- - [From the NonProfit Industrial Complex with Love](http://www.theartofannihilation.com/)
+- [Gates’ Globalist Vaccine Agenda: A Win-Win for Pharma and Mandatory Vaccination • Children's Health Defense](https://childrenshealthdefense.org/news/government-corruption/gates-globalist-vaccine-agenda-a-win-win-for-pharma-and-mandatory-vaccination/)
+> *Vaccines, for Bill Gates, are a strategic philanthropy that feed his many vaccine-related businesses **(including Microsoft’s ambition to control a global vaccination ID enterprise) and give him dictatorial control of global health policy**.*
+
+> ***In 2017, the World Health Organization (WHO) reluctantly admitted that the global explosion in polio is predominantly vaccine strain.** The most frightening epidemics in Congo, Afghanistan, and the Philippines, are all linked to vaccines. In fact, by 2018, 70% of global polio cases were vaccine strain.*
+
+- - [Rare But Real: Mutant Strains Of Polio Vaccine Cause More Paraylsis Than Wild Polio : Goats and Soda : NPR](https://www.npr.org/sections/goatsandsoda/2017/06/28/534403083/mutant-strains-of-polio-vaccine-now-cause-more-paralysis-than-wild-polio)
+>> *"It's actually an interesting conundrum. The very tool you are using for [polio] eradication is causing the problem," says Raul Andino, a professor of microbiology at the University of California at San Francisco.*
+
+> ***Indian doctors blame the Gates campaign for a devastating non-polio acute flaccid paralysis (NPAFP) epidemic that paralyzed 490,000 children beyond expected rates between 2000 and 2017**. In 2017, the Indian government dialed back Gates’ vaccine regimen and asked Gates and his vaccine policies to leave India. NPAFP rates dropped precipitously.*
+
+> *In **2014, the Gates Foundation funded tests of experimental HPV vaccines, developed by Glaxo Smith Kline (GSK) and Merck, on 23,000 young girls in remote Indian provinces. Approximately 1,200 suffered severe side effects**, including **autoimmune and fertility disorders. Seven died. Indian government investigations charged that Gates-funded researchers committed pervasive ethical violations**: pressuring vulnerable village girls into the trial, bullying parents, forging consent forms, and refusing medical care to the injured girls. The case is now in the country’s Supreme Court.*
+
+> *In **2010, the Gates Foundation funded a phase 3 trial of GSK’s experimental malaria vaccine, killing 151 African infants** and causing serious adverse effects including paralysis, seizure, and febrile convulsions to 1,048 of the 5,949 children.*
+
+> *During Gates’ **2002 MenAfriVac campaign in Sub-Saharan Africa, Gates’ operatives forcibly vaccinated thousands of African children against meningitis. Approximately 50 of the 500 children vaccinated developed paralysis**. South African newspapers complained, “We are guinea pigs for the drug makers.”*
+
+> *In **2010, Gates committed $10 billion to the WHO saying, “We must make this the decade of vaccines**.” A month later, **Gates said in a Ted Talk that new vaccines “could reduce population”.** In **2014, Kenya’s Catholic Doctors Association accused the WHO of chemically sterilizing millions of unwilling Kenyan women with a  “tetanus” vaccine campaign. Independent labs found a sterility formula in every vaccine tested. After denying the charges, WHO finally admitted it had been developing the sterility vaccines for over a decade.**  Similar accusations came from Tanzania, Nicaragua, Mexico, and the Philippines.*
+
+- [Here’s why Bill Gates wants indemnity… Are you willing to take the risk? • Children's Health Defense](https://childrenshealthdefense.org/news/heres-why-bill-gates-wants-indemnity-are-you-willing-to-take-the-risk/)
+> *Why are the world’s top vaccine promoters, like Paul Offit and Peter Hotez, **frantically warning us about the unique and frightening dangers inherent in developing a coronavirus vaccine?***
+
+> *Scientists first attempted to develop coronavirus vaccines after China’s 2002 SARS-CoV outbreak.*
+
+> ***Vaccinated animals suffered hyper-immune responses including inflammation throughout their bodies terminating with fatal lung infections.** Researchers had seen this same “enhanced immune response” during human testing of the failed RSV vaccine tests in the 1960s. Two children died.*
+
+> ***Offit, Hotez and even Anthony Fauci (in an unguarded moment), have warned that any new coronavirus vaccine could trigger lethal immune reactions when vaccinated people come in contact with the wild virus.***
+
+> *Fauci has made the reckless choice to fast track vaccines, partially funded by Gates, without animal studies.*
+
+> ***Gates is so worried about the danger that he says he won’t distribute his vaccines until governments agree to indemnify him against lawsuits. On Feb 4th 2020, when there were only 11 active CV cases in the USA, the U.S. quietly pushed through Federal regulations giving coronavirus vaccine makers full immunity from liability.***
+
+
+
 
 
 
