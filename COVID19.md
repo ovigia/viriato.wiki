@@ -14,7 +14,7 @@ COVID19-plandemic 2020-04-05T14.45.00
     - [7 As Coincidências](#7-As-Coincidências)
     - [8 COVID19 natural experiência ou arma](#8-COVID19-natural-experiência-ou-arma)
     - [9 Empresas e simulações](#9-Empresas-e-simulações)
-    - [10 O que se sabe sobre o SARSCOV2](#10 O-que-se-sabe-sobre-o-SARSCOV2)
+    - [10 O que se sabe sobre o SARSCOV2](#10-O-que-se-sabe-sobre-o-SARSCOV2)
     
 ![media-o22064](media/570658453.png)
 
