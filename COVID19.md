@@ -658,6 +658,20 @@ Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopéd
 
 > *If one assumes that the number of asymptomatic or minimally symptomatic cases is several times as high as the number of reported cases, **the case fatality rate may be considerably less than 1%. This suggests that the overall clinical consequences of Covid-19 may ultimately be more akin to those of a severe seasonal influenza** (**which has a case fatality rate of approximately 0.1%**) or a pandemic influenza (similar to those in 1957 and 1968) rather than a disease similar to SARS or MERS, which have had case fatality rates of 9 to 10% and 36%, respectively.*
 
+- [Coronavirus Death Predictions Bring New Meaning to Hysteria | Watts Up With That?](https://wattsupwiththat.com/2020/04/08/coronavirus-death-predictions-bring-new-meaning-to-hysteria/)
+> ***Fact is, the epidemic worldwide, far from “growing exponentially,” is slowing. And that was to be expected per what’s called “Farr’s Law,” which dictates that all epidemics tend to rise and fall in a roughly symmetrical pattern or bell-shaped curve.** AIDS, SARS, Ebola, Zika – all followed that pattern. So does seasonal flu each year. COVID-19 peaks have already been reported in China, South Korea, and Singapore.*
+
+> ***Importantly, Farr’s Law has nothing to do with human interventions such as “social distancing” to “flatten the curve,” and indeed predates public health organizations. It occurs because communicable diseases nab the “low-hanging fruit” first** (in this case the elderly with comorbid conditions), but then find subsequent fruit harder and harder to reach.*
+
+> *But without the authoritarian and economically-devastating measures the U.S. and other countries are taking that are wrecking the world economy, **there will be no Apocalypse Now or in the future. The streets are empty not because of direct effects of the disease, but from fear and from government dictates; as in a cognate of “dictatorship**.”*
+
+> ***Mind, right now we’re seeing a spike in cases because only now is testing becoming readily available** in the U.S. due to a delay in the CDC developing its own assay.*
+
+> *On the positive side (no pun intended), **the more you test, the lower the death rate becomes because the denominator grows faster than the numerator. Rather than the 3.4% rate the WHO put out, the current crude U.S. death rate is ABOUT 1.6% and will probably drop to less than half that as we’ve seen so far in South Korea at 0.6%.***
+
+
+
+
 
 
 
@@ -803,6 +817,21 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 > *"**O desemprego em quatro semanas aumentou mais do que a recuperação de toda a criação de emprego nos últimos 10 anos.** Em quatro semanas destruíram-se mais empregos do que se criaram em dez anos. E a economia tem estado numa expansão contínua nos últimos dez anos", explica o antigo ministro.*
 
 > *O responsável por um dos departamentos da OCDE exemplifica ainda com outros dados: **se a recessão em Portugal atingir os 8%, como prevê o FMI, será uma queda maior à registada "durante todo o período da 'troika**'".*
+
+- [ONU alerta que a pobreza extrema pode atingir 62 milhões de crianças - TSF](https://www.tsf.pt/mundo/onu-alerta-que-a-pobreza-extrema-pode-atingir-62-milhoes-de-criancas-12082924.html)
+> *A**s Nações Unidas alertam que as crianças podem ser as grandes vítimas da pandemia de Covid-19, sobretudo pela pobreza que pode afetar 62 milhões de crianças**, apesar de o grupo etário não estar a ser atingido diretamente pela doença.*
+
+> ***De acordo com o relatório, entre 42 a 62 milhões de crianças correm o risco de pobreza extrema por causa da presente crise sanitária sendo que 386 milhões de crianças já se encontravam em situação de pobreza extrema em 2019**.*
+
+> *"A malnutrição pode atingir milhões de crianças em 143 países que normalmente fornecem refeições escolares. Os riscos de doenças mentais e para a saúde em geral são consideráveis", refere o texto.*
+
+
+
+
+
+
+
+
 
 
 
@@ -998,6 +1027,28 @@ O COVID-19 ocorreu de forma natural ou é uma experiência ou uma arma biológic
 > *the vaccine would be developed as follows:*
 
 > *“Scientists would harvest viral antibodies from someone who has recovered from a disease such as flu or Ebola. After testing the antibodies’ ability to neutralize viruses in a petri dish, they would isolate the most effective one, determine the genes needed to make that antibody, and then encode many copies of those genes into a circular snippet of genetic material — either DNA or RNA, that the person’s body would then use as a cookbook to assemble the antibody.”*
+
+- [COVID-19 Is A Man-Made Virus: HIV-Discoverer Says "Could Only Have Been Created In A Lab" | Zero Hedge](https://www.zerohedge.com/health/covid-19-man-made-virus-hiv-discoverer-says-could-only-have-been-created-lab)
+> *GilmoreHealth.com's Robert Miller writes that **contrary to the narrative that is being pushed by the mainstream that the COVID 19 virus was the result of a natural mutation and that it was transmitted to humans from bats via pangolins, Dr Luc Montagnier the man who discovered the HIV virus back in 1983 disagrees and is saying that the virus was man made**.*
+
+> *...**claims that SARS-CoV-2 is a manipulated virus that was accidentally released from a laboratory in Wuhan, China. Chinese researchers are said to have used coronaviruses in their work to develop an AIDS vaccine. HIV DNA fragments are believed to have been found in the SARS-CoV-2 genome**.*
+
+> *...**the SARS-CoV-2 is a virus that was manipulated and accidentally released from a laboratory in Wuhan, China, in the last quarter of 2019**.* 
+
+> *According to Professor Montagnier, **this laboratory, known for its work on coronaviruses, tried to use one of these viruses as a vector for HIV in the search for an AIDS vaccine**!*
+
+> *I**ndian researchers have already tried to publish the results of the analyses that showed that this coronavirus genome contained sequences of another virus, … the HIV virus (AIDS virus)**, but they were forced to withdraw their findings as the pressure from the mainstream was too great.*
+
+> *In a challenging question Dr Jean-François Lemoine inferred that the coronavirus under investigation may have come from a patient who is otherwise infected with HIV. **"No," says Luc Montagnier, "in order to insert an HIV sequence into this genome, molecular tools are needed, and that can only be done in a laboratory.**"*
+
+> *According to him, the altered elements of this virus are eliminated as it spreads: **“Nature does not accept any molecular tinkering, it will eliminate these unnatural changes and even if nothing is done, things will get better, but unfortunately after many deaths.”***
+
+- [Facebook 'Fact Checker' Worked At Wuhan Biolab; Ruled Out Virus-Leak While 'Debunking' Articles | Zero Hedge](https://www.zerohedge.com/health/conflict-interest-facebook-fact-checker-worked-wuhan-biolab-ruled-out-virus-leak-while)
+> *Danielle Anderson, who works at Duke University's NUS Medical School lab in Singapore, also contributes to Science Feedback - which Facebook has been using to slap "False Information" labels on articles claiming that COVID-19 may have originated at the Wuhan institute - where Anderson worked with bat coronavirus.*
+
+> *"I have worked in this exact laboratory at various times for the past 2 years. I can personally attest to the strict control and containment measures implemented while working there," Anderson writes in one such 'debunking' of a New York Post article that claims "China [is having] a problem keeping dangerous pathogens in test tubes where they belong" while Science Feedback cast doubt on the Post's claim that "evidence points to SARS-CoV-2 research being carried out at the Wuhan Institute of Virology." Except, they were carrying out SARS-CoV-2 research at that exact lab, according to new reports in the Wall Street Journal, the Daily Mail and Fox News. An April 9 report in the Journal reveals that COVID-19 is genetically identical to a coronavirus found in a horseshoe bat "collected by hazmat-clad scientists from the Institute of Virology in Wuhan."*
+
+
 
 
 
