@@ -15,9 +15,14 @@ COVID19-plandemic 2020-04-05T14.45.00
     - [8 COVID19 natural experiência ou arma](#8-COVID19-natural-experiência-ou-arma)
     - [9 Empresas e simulações](#9-Empresas-e-simulações)
     - [10 O que se sabe sobre o SARSCOV2](#10-O-que-se-sabe-sobre-o-SARSCOV2)
-    
+
+
+
+
 ![media-o22064](media/570658453.png)
 
+- [Facts about Covid-19 – Swiss Propaganda Research](https://swprs.org/a-swiss-doctor-on-covid-19/)
+- [Covid-19 (Coronavirus) Update: Chronology of a Pandemic | Worldmapper](https://worldmapper.org/covid-19-coronavirus/)
 - [EstamosON - Informação Oficial COVID19](https://covid19estamoson.gov.pt/)
 - [Ponto de Situação Atual em Portugal - COVID-19](https://covid19.min-saude.pt/ponto-de-situacao-atual-em-portugal/)
 - [Relatório de Situação - COVID-19](https://covid19.min-saude.pt/relatorio-de-situacao/)
@@ -144,7 +149,7 @@ Há ainda que levar em conta que a região de Itália com mais mortes, **o norte
 
 ## EUA
 
-
+![qownnotes-media-C10910](media/1691887325.png)
 
 
 
@@ -235,7 +240,7 @@ Bem vindos ao "Brave New World" do "1984"!
 - [Governo declara Estado de Alerta em todo o país (e anuncia 30 medidas) - ZAP](https://zap.aeiou.pt/governo-declara-estado-alerta-todo-pais-313537)
 - [Estado de emergência: o que diz o decreto, que implicações tem e quanto tempo dura – Executive Digest](https://executivedigest.sapo.pt/estado-de-emergencia-o-que-diz-o-decreto-que-implicacoes-tem-e-quanto-tempo-dura/)
 - [Estado de emergência: O que tem de estar aberto ou fechado - ZAP](https://zap.aeiou.pt/estado-emergencia-aberto-fechado-314991)
-
+- [Presidente decide e Parlamento vota prolongamento do estado de emergência - TSF](https://www.tsf.pt/portugal/politica/presidente-decide-e-parlamento-vota-prolongamento-do-estado-de-emergencia-12076910.html)
 
 
 
@@ -424,7 +429,46 @@ Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopéd
 
 > ***The global enslavement grid that the globalists have been crafting for decades—from the cashless society to the total surveillance state—is coming into view.***
 
+- [Snowden Warns Governments Are Using Coronavirus To Build 'The Architecture of Oppression' - Slashdot](https://yro.slashdot.org/story/20/04/10/1934250/snowden-warns-governments-are-using-coronavirus-to-build-the-architecture-of-oppression)
+- ['Immunity passports' could speed up return to work after Covid-19 | World news | The Guardian](https://www.theguardian.com/world/2020/mar/30/immunity-passports-could-speed-up-return-to-work-after-covid-19)
+- [German Lawyer Who Criticized Lockdown Arrested, Taken To Psych Ward | Zero Hedge](https://www.zerohedge.com/political/german-lawyer-who-criticized-lockdown-arrested-taken-psych-ward); [Coronavirus lockdown: German lawyer detained for opposition | UK Column](https://www.ukcolumn.org/article/coronavirus-lockdown-german-lawyer-detained-opposition)
+> ***A German medical lawyer who criticized the coronavirus lockdown law was arrested and taken to a psychiatric ward, where she says she was violently abused by authorities**.*
 
+> *“These measures are not justified by the **Infection Prevention Act**, hurriedly amended just a few days ago,” she asserted.*
+
+> *“Long-term restrictions on leaving home and meeting others, based on high-death-rate modelled scenarios, which fail to take account of actual critical expert opinions, and the complete shutdown of businesses and shops with no proof that they pose any risk of infection, are thoroughly unlawful.”*
+
+> *"But instead, I was thrown to the floor again, having my head hurled onto the stone floor from a meter height, which nobody reacted to.Then I was forced to spend the night lying on the floor in some high-security Guantanamo psychiatric clinic…there was no toilet, no sink, though they did allow me water, and there was a bell I could ring, though they ignored it after the third time I pressed it.”*
+
+> ***Bahner has won three cases in the Federal Constitutional Court and written five books on German medical law**.*
+
+> *“The mere fact she claimed to have been so badly abused was what prompted me to write to you. Bahner is in the company of over 50 well-known experts in criticising the nationwide lockdown; I would be glad to furnish you with a list of their names. If it really is the case lawyers critical of government measures can now be intimidated using the state legal apparatus or psychiatry, and can be professionally and socially destroyed, then it is five minutes to midnight in this country.”*
+
+- [50 Headlines: Welcome to the “new normal” – OffGuardian](https://off-guardian.org/2020/04/14/50-headlines-welcome-to-the-new-normal/)
+> ***As well as enforcing quarantine measures, the law also allows the authorities to force people to be vaccinated**, even though there is currently no vaccination for the virus.”*; [Denmark rushes through emergency coronavirus law](https://www.thelocal.dk/20200313/denmark-passes-far-reaching-emergency-coronavirus-law), (The Local, 13/3/20)
+
+> *Police are patrolling the streets to ensure we only leave our homes for work and health-related reasons … **we must fill and carry certificates stating our reasons. If caught out without a certificate, we will be fined and face up to three months in jail**.”*
+[LIFE UNDER ITALY’S CORONAVIRUS LOCKDOWN](https://www.newsweek.com/italy-life-quarantine-red-zone-coronavirus-house-three-weeks-1492273), (Newsweek, 13/3/20)
+
+> “We are going to take the powers to make sure that we can quarantine people if they are a risk to public health, yes, and that’s important.”
+[Police to arrest Brits with coronavirus who ignore quarantine](https://metro.co.uk/2020/03/15/police-arrest-coronavirus-patients-ignoring-quarantine-12400302/) (Metro, 15/3/20)
+
+> ***"If you want to leave the house, you now have to print off a document to explain to police your timing, destination and motive**.”*
+[Orderly, dour, cowed: how my beloved Italy is changed by coronavirus](https://www.theguardian.com/world/2020/mar/15/life-lockdown-parma-italy-coronavirus) (The Guardian, 15/3/20)
+
+> *"There are also plans for soldiers to protect quarantine zones with the police, if that ever came into force.”*
+[Coronavirus: Thousands of armed forces staff could be put on standby over COVID\-19 spread](https://news.sky.com/story/coronavirus-more-than-10-000-armed-forces-staff-put-on-standby-11958144), (Sky News, 16/3/20)
+
+> *“**World Health Organization executive director Dr. Michael Ryan said surveillance is part of what’s required for life to return to normal in a world without a vaccine**.”*
+[After coronavirus, AI could be central to our new normal](https://venturebeat.com/2020/04/08/after-coronavirus-ai-could-be-central-to-our-new-normal/), (Venture Beat, 8/4/20)
+
+> *"**East Asian countries have demonstrated that a robust regime of surveillance is essential to fighting a pandemic. Western democracies must rise to meet the need for ‘democratic surveillance’ to protect their own populations**.”*
+[Coronavirus and the Future of Surveillance](https://www.foreignaffairs.com/articles/2020-04-06/coronavirus-and-future-surveillance), (Foreign Affairs, 6/4/20)
+
+- [Uso generalizado de máscaras: tudo o que precisa de saber - TSF](https://www.tsf.pt/portugal/sociedade/uso-generalizado-de-mascara-tudo-o-que-precisa-de-saber-12063112.html)
+- [You might go to prison for singing in a livestream church service in this California county - WND](https://www.wnd.com/2020/04/might-go-prison-singing-livestream-church-service-california-county/)
+- [This IS The Global Reset. Prepare Accordingly. — Steemit](https://steemit.com/coronavirus/@corbettreport/this-is-the-global-reset-prepare-accordingly)
+- [Snowden Warns Governments Are Using Coronavirus To Build 'The Architecture of Oppression' - Slashdot](https://yro.slashdot.org/story/20/04/10/1934250/snowden-warns-governments-are-using-coronavirus-to-build-the-architecture-of-oppression)
 
 
 
@@ -607,7 +651,12 @@ Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopéd
 
 > *Indeed, in areas where testing appears to be more aggressive, the **CFR number is much lower. In Germany, the number is almost in line with the flu at 0.15 percent.***
 
-- [Snowden Warns Governments Are Using Coronavirus To Build 'The Architecture of Oppression' - Slashdot](https://yro.slashdot.org/story/20/04/10/1934250/snowden-warns-governments-are-using-coronavirus-to-build-the-architecture-of-oppression)
+- [Covid-19 — Navigating the Uncharted | NEJM](https://www.nejm.org/doi/full/10.1056/NEJMe2002387)
+> *The median age of the patients was 59 years, with higher morbidity and mortality among the elderly and among those with coexisting conditions (**similar to the situation with influenza**); 56% of the patients were male. Of note, there were no cases in children younger than 15 years of age.*
+
+> ***On the basis of a case definition requiring a diagnosis of pneumonia, the currently reported case fatality rate is approximately 2%....mortality of 1.4% among 1099 patients with laboratory-confirmed Covid-19***
+
+> *If one assumes that the number of asymptomatic or minimally symptomatic cases is several times as high as the number of reported cases, **the case fatality rate may be considerably less than 1%. This suggests that the overall clinical consequences of Covid-19 may ultimately be more akin to those of a severe seasonal influenza** (**which has a case fatality rate of approximately 0.1%**) or a pandemic influenza (similar to those in 1957 and 1968) rather than a disease similar to SARS or MERS, which have had case fatality rates of 9 to 10% and 36%, respectively.*
 
 
 
@@ -739,6 +788,21 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 - [Os argumentos do parecer que recomendou à DGS o uso de máscaras para todos – Observador](https://observador.pt/especiais/os-argumentos-do-parecer-que-recomendou-a-dgs-o-uso-de-mascaras-para-todos/)
 - [Banco Mundial estima mais 11 milhões de pobres na Ásia devido à Covid-19 - TSF](https://www.tsf.pt/mundo/banco-mundial-estima-mais-11-milhoes-de-pobres-na-asia-devido-a-covid-19-12008702.html)
 - [Coronavírus. Glovo transportou amostras de sangue do hospital Beatriz Ângelo para o Instituto Ricardo Jorge? - Polígrafo](https://poligrafo.sapo.pt/fact-check/coronavirus-hospital-beatriz-angelo-contratou-glovo-para-recolher-amostras-de-sangue)
+- [Covid-19 levou ao fim de 2% das empresas portuguesas - TSF](https://www.tsf.pt/portugal/economia/covid-19-levou-ao-fim-de-2-das-empresas-12068263.html)
+- [Como vamos sair disto? O plano de Bruxelas para lidar com a Covid-19 - TSF](https://www.tsf.pt/mundo/como-vamos-sair-disto-o-plano-de-bruxelas-contra-a-covid-19-12071915.html)
+- [Pós-covid pode gerar três grandes ondas na saúde e cancro está na linha da frente - TSF](https://www.tsf.pt/portugal/sociedade/pos-covid-pode-gerar-tres-grandes-ondas-na-saude-e-cancro-esta-na-linha-da-frente-12082644.html)
+> *Vários médicos da área da oncologia lançam o alerta de que o Serviço Nacional de Saúde (SNS) não pode pensar apenas na Covid-19, temendo que a eventual vitória sobre a pandemia seja "uma vitória de Pirro".*
+
+> *No artigo, assinado por dois médicos da área oncológica do Hospital de São João, no Porto (Renato Bessa de Melo e Nuno Teixeira Tavares) e por Raquel Duarte, presidente da Sociedade Portuguesa de Pneumologia e Secretária de Estado da Saúde no anterior governo de António Costa, o texto acaba com um aviso: é preciso "cerrar fileiras no combate à pandemia", mas "mantendo-nos alertas aos efeitos colaterais e estando preparados para os resolver".*
+
+> *Caso contrário, dizem os autores, a vitória sobre a pandemia pode tornar-se numa "Vitória de Pirro", uma expressão histórica sinónimo de um triunfo com um preço demasiado elevado e prejuízos irreparáveis.*
+
+- [Impreparação para segunda vaga de Covid-19 ″pode levar a recessão ainda maior″ - TSF](https://www.tsf.pt/portugal/economia/impreparacao-para-segunda-vaga-de-covid-19-pode-levar-a-recessao-ainda-maior-12082673.html)
+> *"O que os números do FMI mostram claramente é que **no melhor dos cenários vamos ter a maior recessão mundial, pelo menos desde a Segunda Guerra Mundial, talvez mesmo desde a Grande Depressão**", sublinha o economista.*
+
+> *"**O desemprego em quatro semanas aumentou mais do que a recuperação de toda a criação de emprego nos últimos 10 anos.** Em quatro semanas destruíram-se mais empregos do que se criaram em dez anos. E a economia tem estado numa expansão contínua nos últimos dez anos", explica o antigo ministro.*
+
+> *O responsável por um dos departamentos da OCDE exemplifica ainda com outros dados: **se a recessão em Portugal atingir os 8%, como prevê o FMI, será uma queda maior à registada "durante todo o período da 'troika**'".*
 
 
 
@@ -765,6 +829,14 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 - [Bill & Melinda Gates: An Open Source Investigation : The Corbett Report](https://www.corbettreport.com/bill-melinda-gates-an-open-source-investigation/)
 - [THE MOST IMPORTANT VIDEO YOU WILL EVER WATCH ABOUT NWO PLANS BEING IMPLEMNETED - YouTube](https://www.youtube.com/watch?v=OI6QVDeOa1k) 
 - - [COVID Action Platform > Platforms | World Economic Forum](https://www.weforum.org/platforms/covid-action-platform)
+- [Bill Gates: Lies About 201, The Rockefeller Connection, & Lock Step Simulation](https://www.bitchute.com/video/omPksuFvsaM/)
+- [#Halfwoke: Out of the Shadows, QAnon & IPETGOATII - Invidious](https://invidious.snopyta.org/watch?v=UzpVpVn-nhA)
+- [THE MOST IMPORTANT VIDEO YOU WILL EVER WATCH ABOUT NWO PLANS BEING IMPLEMNETED - YouTube](https://www.youtube.com/watch?v=OI6QVDeOa1k); [COVID Action Platform > Platforms | World Economic Forum](https://www.weforum.org/platforms/covid-action-platform)
+- [What NO ONE is Saying About The Corona Crisis - YouTube](https://www.youtube.com/watch?v=lmHRYzF0dyQ); [What NO ONE is Saying About The Corona Crisis : The Corbett Report](https://www.corbettreport.com/what-no-one-is-saying-about-the-corona-crisis/)
+- [What in the world is actually going on? Document reveals plans, step by step. - YouTube](https://www.youtube.com/watch?v=ZphK_CMUbKg)
+- [UK Column News - 15th April 2020: The Imperial College Bill Gates Connection - YouTube](https://www.youtube.com/watch?v=C3ldtVWKlQI&feature=youtu.be); [Vanessa Beeley - Wikiquote](https://en.wikiquote.org/wiki/Vanessa_Beeley)
+- [Lies, Damned Lies and Coronavirus Statistics - YouTube](https://www.youtube.com/watch?v=k1trzdmwR2M); [Episode 376 – Lies, Damned Lies and Coronavirus Statistics : The Corbett Report](https://www.corbettreport.com/coronastats/)
+
 
 
 
@@ -791,8 +863,11 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 - [This Is What COVID-19 Does To Your Body That Makes It So Deadly | Zero Hedge](https://www.zerohedge.com/health/what-covid-19-does-your-body-makes-it-so-deadly)
 > *As with SARS, **most of the damage in COVID-19, the illness caused by the new coronavirus, is caused by the immune system** carrying out a scorched earth defense to stop the virus from spreading.*
 
+- [Scientists Discover Alarming Coronavirus Mutation That Could Render Vaccine Useless | Zero Hedge](https://www.zerohedge.com/geopolitical/scientists-discover-alarming-coronavirus-mutation-could-render-vaccine-useless)
 
+> *Monitoring the mutation dynamics of SARS-CoV-2 is critical for the development of effective approaches to contain the 21 pathogen. By analyzing 106 SARS-CoV-2 and 39 SARS genome sequences, we provided direct genetic evidence that 22 SARS-CoV-2 has a much lower mutation rate than SARS. Minimum Evolution phylogeny analysis revealed the putative original status of SARS-CoV-2 and the early-stage spread history. The discrepant phylogenies for the spike protein and it receptor binding domain proved a previously reported structural rearrangement prior to the emergence of SARS-CoV-2. Despite that, we found the spike glycoprotein of SARS-CoV-2 is particularly more conserved, we identified a mutation that leads to weaker receptor binding capability, which concerns a SARS-CoV-2 sample collected on 27th January 2020 from India. **This represents the first report of a significant SARS-CoV-2 mutant, and raises the alarm that the ongoing vaccine Development may become futile in future epidemic if more mutations were identified**.*
 
+- [Blood tests show 14% of people are now immune to covid-19 in one town in Germany | MIT Technology Review](https://www.technologyreview.com/2020/04/09/999015/blood-tests-show-15-of-people-are-now-immune-to-covid-19-in-one-town-in-germany/)
 
 
 
@@ -829,6 +904,19 @@ UNDERGROUND INFO
 > *As did Sanger, **Gates believes in the eugenist Thomas Malthus’s idea that the sustainability of the world’s resources is completely dependent upon maintaining population control**.*
 
 > *In a talk titled, Innovating to Zero,  presented at the 2010 Technology, Entertainment and Design (TED), **Bill Gates: The world today has 6.8 billion people. That’s headed up to about nine billion. Now, if we do a really great job on new vaccines, health care, reproductive health services, we could lower that by, perhaps, 10 or 15 percent**.*
+
+- [Scenarios For The Future Of Technology And International Development : Rockefeller Foundation; Global Business Network : Free Download, Borrow, and Streaming : Internet Archive](https://archive.org/details/RockefellerPlandemic2010/page/n12/mode/2up)
+> ***Lock STEP***
+
+- [Here's the Commercial Featuring a 'Satanist' that Microsoft Took Down - Breaking Israel News | Latest News. Biblical Perspective.](https://www.breakingisraelnews.com/148579/heres-the-commercial-featuring-a-satanist-that-microsoft-took-down/)
+- [Tech Giants Begin the Crackdown on Unapproved Sermons as Churches Are Forced Online · Caldron Pool](https://caldronpool.com/tech-giants-begin-the-crackdown-on-unapproved-sermons-as-churches-are-forced-online/)
+- [Bizarre: Coronavirus and the Number 33 : conspiracy](https://www.reddit.com/r/conspiracy/comments/fd1xcn/bizarre_coronavirus_and_the_number_33/)
+
+
+
+
+
+
 
 
 
@@ -1028,11 +1116,37 @@ O COVID-19 ocorreu de forma natural ou é uma experiência ou uma arma biológic
 
 > ***Gates is so worried about the danger that he says he won’t distribute his vaccines until governments agree to indemnify him against lawsuits. On Feb 4th 2020, when there were only 11 active CV cases in the USA, the U.S. quietly pushed through Federal regulations giving coronavirus vaccine makers full immunity from liability.***
 
+- [Bill & Melinda Gates: An Open Source Investigation : The Corbett Report](https://www.corbettreport.com/bill-melinda-gates-an-open-source-investigation/)
+- [Eugenics in America: The Legacy of Sanger and Gates - Catholic Stand](https://www.catholicstand.com/eugenics-in-america/)
+- [Gates’ Globalist Vaccine Agenda: A Win-Win for Pharma and Mandatory Vaccination • Children's Health Defense](https://childrenshealthdefense.org/news/government-corruption/gates-globalist-vaccine-agenda-a-win-win-for-pharma-and-mandatory-vaccination/)
+- [Thread by 1/ In 2017, Bill Gates at Davos World Economic Forum suggested that a pandemic naturally or intentionally caused is the most likely thing to…](https://threadreaderapp.com/thread/1238943817069408258.html)
+- [AVAAZ: THE WORLD’S MOST POWERFUL NGO | The Wall Will Fall](https://thewallwillfall.org/2015/02/17/avaaz-the-worlds-most-powerful-ngo/)
+- [Freedom from Fear: John Pilger Discusses Coronavirus Propaganda, Imperialism, and Human Rights - Global ResearchGlobal Research - Centre for Research on Globalization](https://www.globalresearch.ca/freedom-from-fear-john-pilger-discusses-coronavirus-propaganda-imperialism-human-rights/5709390)
+> ***In 2016, the Department of Health in London conducted a full-scale pandemic drill, known as Exercise Cygnus. The National Health Service was overwhelmed.** There weren’t enough ventilators, emergency beds, ICU beds, protective kits and much else. In other words, it predicated accurately the crisis we face today. The Chief Medical Officer at the time appealed to the Conservative government to heed the warning and begin to restore and prepare the NHS. This was ignored; the documents describing the conclusions of the drill were suppressed.*
 
+- [Coronavirus, Vaccines and the Gates Foundation - Global ResearchGlobal Research - Centre for Research on Globalization](https://www.globalresearch.ca/coronavirus-gates-foundation/5706842)
+- [The Naval War College Ran a Pandemic War Game in 2019. The Conclusions Were Eerie | Military.com](https://www.military.com/daily-news/2020/04/01/naval-war-college-ran-pandemic-war-game-2019-conclusions-were-eerie.html); [released in summary format Wednesday](https://digital-commons.usnwc.edu/cgi/viewcontent.cgi?article=1001&context=civmilresponse-program-sims-uo-2019)
+> *Urban Outbreak 2019; Johns Hopkins*
 
+> ***conclusions, such as the way forced mass quarantine can backfire and trigger additional disease spread***
 
+> *"The original pathogen proposed for the game had an **R0 [rate of transmission] closer to the COVID-19 virus, exhibited itself with cold and flu like symptoms,** and required long-term intensive medical care for a small portion of the population," the document states."*
 
+- [Bill Gates had a closer relationship with Jeffrey Epstein than he admitted - The Verge](https://www.theverge.com/2019/10/12/20911488/bill-gates-foundation-jeffrey-epstein-meetings)
+> *Bill Gates, the co-founder of Microsoft and chairman of its board until 2014, was among the powerful men who spent a meaningful amount of time with the sex offender Jeffrey Epstein, according to reporting from The New York Times. Employees of Gates’ namesake foundation reportedly also met with Epstein, in multiple visits to the disgraced financier’s mansion.*
 
+> *Previously, Gates had told The Wall Street Journal that he didn’t have a “business relationship or friendship” with Epstein. “I met him,” Gates told the Journal on September 10th. “I didn’t have any business relationship or friendship with him.*
+
+> *The paper’s reporting shows that Gates met with Epstein “numerous times,” including at least three times at Epstein’s townhouse.*
+
+> *“Bill Gates regrets ever meeting with Epstein and recognizes it was an error in judgment to do so,”* 
+
+> *In 2011, Gates instructed a team to meet Epstein at his townhouse to discuss philanthropic fundraising, The New York Times reports.*
+
+> *The two remained in contact, and at one point in 2013, Gates flew on Epstein’s jet from New Jersey to Palm Beach, Florida, according to a flight manifest. Gates’ spokeswoman claims Gates, who owns his own private jet, didn’t know it was Epstein’s plane. Though the relationship between Gates and Epstein apparently cooled off after 2014, the Gates Foundation remained in contact with Epstein through 2017.*
+
+- [The Double Life of Robert X. Cringely | WIRED](https://www.wired.com/1998/12/cringely/)
+> *He has also called **Bill Gates a megalomaniac** and **Steve Jobs a sociopath**, comparing them - vis-à-vis each other's managerial auras - to Stalin versus Hitler.*
 
 
 
