@@ -469,7 +469,7 @@ Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopéd
 - [You might go to prison for singing in a livestream church service in this California county - WND](https://www.wnd.com/2020/04/might-go-prison-singing-livestream-church-service-california-county/)
 - [This IS The Global Reset. Prepare Accordingly. — Steemit](https://steemit.com/coronavirus/@corbettreport/this-is-the-global-reset-prepare-accordingly)
 - [Snowden Warns Governments Are Using Coronavirus To Build 'The Architecture of Oppression' - Slashdot](https://yro.slashdot.org/story/20/04/10/1934250/snowden-warns-governments-are-using-coronavirus-to-build-the-architecture-of-oppression)
-
+- [Geolocalização obrigatória de infetados? Marcelo e Costa dizem não - ZAP](https://zap.aeiou.pt/geolocalizacao-obrigatoria-infetados-nao-319489)
 
 
 
@@ -779,6 +779,33 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 
 - [Coronavirus disease 2019 (covid-19): a guide for UK GPs | The BMJ](https://www.bmj.com/content/368/bmj.m800)
 
+- [Sweden vs COVID-19: Why 'Herd Immunity' Matters and Why Lockdown Doesn't Really Work - 21st Century Wire](https://21stcenturywire.com/2020/04/18/sweden-vs-covid-19-why-natural-herd-immunity-matters-and-why-lockdown-doesnt-really-work/); [Why lockdowns are the wrong policy - Swedish expert Prof. Johan Giesecke - YouTube](https://www.youtube.com/watch?v=bfN2JWifLCY&feature=emb_title)
+> *Professor Johan Giesecke, one of the world’s most senior epidemiologists, advisor to the Swedish Government (he hired Anders Tegnell who is currently directing Swedish strategy), the first Chief Scientist of the European Centre for Disease Prevention and Control, and an advisor to the director general of the WHO, lays out with typically Swedish bluntness why he thinks:*
+
+>> *UK policy on lockdown and other European countries are not evidence-based*
+
+>> *The correct policy is to protect the old and the frail only*
+
+>> *This will eventually lead to herd immunity as a “by-product”*
+
+>> *The initial UK response, before the “180 degree U-turn”, was better*
+
+>> *The Imperial College paper was “not very good” and he has never seen an unpublished paper have so much policy impact*
+
+>> *The paper was very much too pessimistic*
+
+>> *Any such models are a dubious basis for public policy anyway*
+
+>> *The flattening of the curve is due to the most vulnerable dying first as much as the lockdown*
+
+>> *The results will eventually be similar for all countries*
+
+>> *Covid-19 is a “mild disease” and similar to the flu, and it was the novelty of the disease that scared people.*
+
+>> *The actual fatality rate of Covid-19 is the region of 0.1%*
+
+>> *At least 50% of the population of both the UK and Sweden will be shown to have already had the disease when mass antibody testing becomes available*
+
 
 
 
@@ -898,8 +925,13 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 
 - [Blood tests show 14% of people are now immune to covid-19 in one town in Germany | MIT Technology Review](https://www.technologyreview.com/2020/04/09/999015/blood-tests-show-15-of-people-are-now-immune-to-covid-19-in-one-town-in-germany/)
 
+- [Fumadores são menos atingidos pelo novo coronavírus? Há estudos que defendem que sim - Atualidade - SAPO Lifestyle](https://lifestyle.sapo.pt/saude/noticias-saude/artigos/fumadores-sao-menos-atingidos-pelo-novo-coronavirus-ha-estudos-que-defendem-que-sim)
+> *Ainda são poucos os dados disponíveis e a maioria dos especialistas pede prudência na análise dos números avançados mas são vários os estudos científicos internacionais tornados públicos nas últimas semanas que defendem que os fumadores são menos atingidos pelo novo coronavírus. "**Constatámos que a esmagadora maioria dos casos graves não são de fumadores, como se o tabaco, através da nicotina, os protegesse do vírus", revela Jean-François Delfraissy**.*
 
+> *Várias ingestigações chinesas e norte-americanas compararam números e suscitaram a dúvida. **Depois de analisar mais de 7.000 doentes infetados com SARS-CoV-2, um grupo de cientistas americano apurou que apenas 1,3% eram tabagistas. Num estudo chinês, essa percentagem não ultrapassava os 12,3%. Os investigadores contavam que fosse o quíntuplo**.*
 
+- [SARS-CoV-2 infects T lymphocytes through its spike protein-mediated membrane fusion | Cellular & Molecular Immunology](https://www.nature.com/articles/s41423-020-0424-9)
+- [(PDF) Uncanny similarity of unique inserts in the 2019-nCoV spike protein to HIV-1 gp120 and Gag](https://www.researchgate.net/publication/338957445_Uncanny_similarity_of_unique_inserts_in_the_2019-nCoV_spike_protein_to_HIV-1_gp120_and_Gag)
 
 
 
@@ -940,7 +972,23 @@ UNDERGROUND INFO
 - [Here's the Commercial Featuring a 'Satanist' that Microsoft Took Down - Breaking Israel News | Latest News. Biblical Perspective.](https://www.breakingisraelnews.com/148579/heres-the-commercial-featuring-a-satanist-that-microsoft-took-down/)
 - [Tech Giants Begin the Crackdown on Unapproved Sermons as Churches Are Forced Online · Caldron Pool](https://caldronpool.com/tech-giants-begin-the-crackdown-on-unapproved-sermons-as-churches-are-forced-online/)
 - [Bizarre: Coronavirus and the Number 33 : conspiracy](https://www.reddit.com/r/conspiracy/comments/fd1xcn/bizarre_coronavirus_and_the_number_33/)
+- [Fauci's NIAID Funded Wuhan Lab Scientists To Research Bat Coronavirus - National File](https://nationalfile.com/faucis-niaid-funded-wuhan-lab-scientists-to-research-bat-coronavirus/)
+> *Dr. Anthony Fauci’s National Institute of Allergy and Infectious Diseases (NIAID) actually funded a study on Bat Coronavirus, which was a project that included scientists at the Wuhan Institute of Virology, the Chinese lab at the center of controversy over their bat research. That study confirmed in 2018 that humans have died from coronavirus.*
 
+- [Partnerships----Wuhan Institute of Virology](http://english.whiov.cas.cn/International_Cooperation2016/Partnerships/)
+> *USA : University of Alabama, University of North Texas, EcoHealth Alliance, Harvard University, The National Institutes of Health, the United States, National Wildlife Federation*
+
+> *Canada: International Development Research Center*
+
+> *Europe: Umé University, Novo Nordisk Research Centre, Université d’Aix-Marseille, University of Duisburg-Essen, Institut Pasteur, France, University of Southampton, Department of Molecular and Cell Biology, Campus Univ, Spain, St George's University of London, Wagenigen Agriculture University, Lyon P4 Laboratory, France, AFSSAPS, AFNOR, INSERM Jean Merieux*
+
+> *Asia: Duke-NUS Graduate Medical School Singapore, Biological Research Center, Defense Science and Technology Organization, Pakistan, National Institute of Infectious Diseases, Japan, Institution Novartis, Singapore, National Engineering and Scientific Commission, Islambad*
+
+> *Africa: Jomo Kenyatta University of Agriculture and Technology, Kenya National Museum,*
+
+> *Australia: Commonwealth Scientific and Industrial Research Organization*
+
+> *International Organizations: European Union, Food and Agriculture Organization, UN, World Health Organization*
 
 
 
@@ -1048,7 +1096,16 @@ O COVID-19 ocorreu de forma natural ou é uma experiência ou uma arma biológic
 
 > *"I have worked in this exact laboratory at various times for the past 2 years. I can personally attest to the strict control and containment measures implemented while working there," Anderson writes in one such 'debunking' of a New York Post article that claims "China [is having] a problem keeping dangerous pathogens in test tubes where they belong" while Science Feedback cast doubt on the Post's claim that "evidence points to SARS-CoV-2 research being carried out at the Wuhan Institute of Virology." Except, they were carrying out SARS-CoV-2 research at that exact lab, according to new reports in the Wall Street Journal, the Daily Mail and Fox News. An April 9 report in the Journal reveals that COVID-19 is genetically identical to a coronavirus found in a horseshoe bat "collected by hazmat-clad scientists from the Institute of Virology in Wuhan."*
 
+- [Coronavirus Outbreak May Have Started as Early as September, Scientists Say](https://www.newsweek.com/coronavirus-outbreak-september-not-wuhan-1498566); [Phylogenetic network analysis of SARS-CoV-2 genomes | PNAS](https://www.pnas.org/content/early/2020/04/07/2004999117)
+> ***The coronavirus outbreak could have started as early as mid-September, and the Chinese city of Wuhan may not be where it began**, a scientist looking at the origins of the disease has said. Geneticist Peter Forster, from the U.K.'s University of Cambridge, is leading a research project to understand the historical processes that led to the COVID-19 pandemic.*
 
+> ***There are three types—A, B and C. A is closest to the coronavirus found in bats and is thought to be the original human virus genome. This type was found in Chinese and American individuals, with mutated versions in patients from Australia and the U.S.***
+
+> ***However, A was not the virus type found in most cases in Wuhan, the city in China where COVID-19 was first identified. Instead, most people there had type B.** Researchers suggest there was a "founder event" for type B in Wuhan. Type C, the "daughter" of type B, is what was identified in early cases in Europe, as well as South Korea, Singapore and Hong Kong—but appears absent from mainland China.*
+
+> *Based on the data Forster and his colleagues have collected, the coronavirus outbreak appears to have started between September 13 and December 7.*
+
+> *He said it is possible the outbreak did not originate in Wuhan, as until January 17, almost all the isolates were type B. In Guangdong, a province about 500 miles from Wuhan, seven of the 11 isolates were type A.*
 
 
 
