@@ -470,6 +470,14 @@ Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopéd
 - [This IS The Global Reset. Prepare Accordingly. — Steemit](https://steemit.com/coronavirus/@corbettreport/this-is-the-global-reset-prepare-accordingly)
 - [Snowden Warns Governments Are Using Coronavirus To Build 'The Architecture of Oppression' - Slashdot](https://yro.slashdot.org/story/20/04/10/1934250/snowden-warns-governments-are-using-coronavirus-to-build-the-architecture-of-oppression)
 - [Geolocalização obrigatória de infetados? Marcelo e Costa dizem não - ZAP](https://zap.aeiou.pt/geolocalizacao-obrigatoria-infetados-nao-319489)
+- [Growth in surveillance may be hard to scale back after pandemic, experts say | World news | The Guardian](https://www.theguardian.com/world/2020/apr/14/growth-in-surveillance-may-be-hard-to-scale-back-after-coronavirus-pandemic-experts-say)
+- [Primeiro-ministro admite que a DGS poderá ter acesso à localização dos telemóveis – Executive Digest](https://executivedigest.sapo.pt/primeiro-ministro-admite-que-a-dgs-podera-ter-acesso-a-localizacao-dos-telemoveis/)
+> *«A possibilidade de, por exemplo, a DGS poder ter acesso a partir do meu telemóvel à identificação de números de telemóvel com que o meu telemóvel esteve em proximidade durante mais de ‘x’ tempo e a menos de ‘x’ distância durante os últimos 14 dias e enviar uma mensagem a essas pessoas, sem saber quem são, informando que esteve em proximidade, durante mais de 10 minutos, ou 15 minutos, com o telemóvel de uma pessoa que é dada como infectada», adianta. Desta fora, estaria protegida a identidade dos cidadãos.*
+
+- [A Opinião de Adolfo Mesquita Nunes - A vigilância do Estado de Emergência - TSF](https://www.tsf.pt/programa/a-opiniao-de-adolfo-mesquita-nunes/emissao/a-vigilancia-do-estado-de-emergencia-12106450.html)
+- [Praias vão ter lotação máxima com fuzileiros a vigiar e torniquetes](https://zap.aeiou.pt/praias-lotacao-maxima-fuzileiros-torniquetes-321073)
+> *Está a ser preparado um manual para o regresso das pessoas às praias, a partir do momento em que se comecem a aliviar as medidas de confinamento, e é certo que a entrada dos banhistas vai ser controlada. A Polícia Marítima deverá contar com o apoio dos fuzileiros da Marinha na supervisão das regras e poderá haver torniquetes à entrada para impedir o excesso de pessoas.*
+
 
 
 
@@ -669,6 +677,27 @@ Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopéd
 
 > *On the positive side (no pun intended), **the more you test, the lower the death rate becomes because the denominator grows faster than the numerator. Rather than the 3.4% rate the WHO put out, the current crude U.S. death rate is ABOUT 1.6% and will probably drop to less than half that as we’ve seen so far in South Korea at 0.6%.***
 
+- [The Data Is In... Stop The Panic & End The Total Isolation | Zero Hedge](https://www.zerohedge.com/health/data-stop-panic-end-total-isolation)
+> **A hundred deaths out of 48,000-81,000 infections corresponds to an infection fatality rate of 0.12-0.2%.** https://www.medrxiv.org/content/10.1101/2020.04.14.20062463v1.full.pdf
+
+> *The recent Stanford University antibody study now estimates that the fatality rate if infected is likely 0.1 to 0.2 percent, a risk far lower than previous World Health Organization estimates that were 20 to 30 times higher and that motivated isolation policies.*
+
+> **In New York City, an epicenter of the pandemic with more than one-third of all U.S. deaths, the rate of death for people 18 to 45 years old is 0.01 percent, or 11 per 100,000 in the population. On the other hand, people aged 75 and over have a death rate 80 times that. For people under 18 years old, the rate of death is zero per 100,000.**
+
+> *Of all fatal cases in New York state, two-thirds were in patients over 70 years of age; **more than 95 percent were over 50 years of age; and about 90 percent of all fatal cases had an underlying illness**.*
+
+> **If you do not already have an underlying chronic condition, your chances of dying are small, regardless of age. And young adults and children in normal health have almost no risk of any serious illness from COVID-19.**
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -806,7 +835,22 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 
 >> *At least 50% of the population of both the UK and Sweden will be shown to have already had the disease when mass antibody testing becomes available*
 
+- [8 MORE Experts Questioning the Coronavirus Panic – OffGuardian](https://off-guardian.org/2020/04/17/8-more-experts-questioning-the-coronavirus-panic/)
+> *Dr John Lee: So the vast majority of respiratory deaths in the UK are recorded as bronchopneumonia, pneumonia, old age or a similar designation. We don’t really test for flu, or other seasonal infections. If the patient has, say, cancer, motor neurone disease or another serious disease, this will be recorded as the cause of death, even if the final illness was a respiratory infection. This means UK certifications normally under-record deaths due to respiratory infections. He suggested that the real figure for the number of cases could be 10 to 20 times higher than the official figure. If he’s right, the headline death rate due to this virus will be 10 to 20 times lower than it appears to be from the published figures.*
 
+> *Dr. John Oxford: Personally, I view this Covid outbreak as akin to a bad winter influenza epidemic. In this case we have had 8000 deaths this last year in the ‘at risk’ groups viz over 65% people with heart disease etc. I do not feel this current Covid will exceed this number. We are suffering from a media epidemic!*
+
+> *Prof Knut Wittkowski: With all respiratory diseases, the only thing that stops the disease is herd immunity. About 80% of the people need to have had contact with the virus, and the majority of them won’t even have recognized that they were infected, or they had very, very mild symptoms, especially if they are children. So, it’s very important to keep the schools open and kids mingling to spread the virus to get herd immunity as fast as possible.*
+
+> *Dr Klaus Püschel: This virus influences our lives in a completely excessive way. This is disproportionate to the danger posed by the virus. And the astronomical economic damage now being caused is not commensurate with the danger posed by the virus. I am convinced that the Corona mortality rate will not even show up as a peak in annual mortality. Covid-19 is a fatal disease only in exceptional cases, but in most cases it is a predominantly harmless viral infection. [Covid19 is] not particularly dangerous viral disease […] All speculations about individual deaths that have not been expertly examined only fuel anxiety.*
+
+> *Dr Alexander Kekulé: People under 50 are very, very unlikely to die or get seriously ill from the coronavirus. We have to let them get infected so they can develop immunity.*
+
+> *Dr Claus Köhnlein: I am a clinician and I don’t see a new disease on the horizon. If you took away the test, life would go on as before, there wouldn’t be anything to see.*
+
+> *Dr Gérard Krause: We have to keep these serious social measures as short and as low as possible, because they could potentially cause more illnesses and deaths than the coronavirus itself. We know that unemployment, for example, causes illness and even increased mortality. It can also drive people into suicide. Restricting freedom of movement is likely to have a further negative impact on public health.*
+
+> *Dr Gerd Gigerenzer: The 2009 swine flu epidemic killed hundreds of thousands, mostly in Africa and Southeast Asia. But in Europe, where the threat was comparatively small, the media updated the death toll and the number of suspected cases on a daily basis. In the United Kingdom, the government predicted that as many as 65,000 citizens might die from the disease. In the end, fewer than 500 died. [W]hen swine flu spread, many governments followed the World Health Organization’s advice and stockpiled Tamiflu, a medication that was marketed to protect against the severe consequences of flu. Yet, many expert advisers to the WHO had financial ties to drug manufacturers, and there is still no evidence that Tamiflu is effective. The US wasted over $1 billion, and the UK over £400,000 ($522,000), on this medication – money that instead could have been invested in improving health care.*
 
 
 
@@ -852,7 +896,8 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 
 > *"A malnutrição pode atingir milhões de crianças em 143 países que normalmente fornecem refeições escolares. Os riscos de doenças mentais e para a saúde em geral são consideráveis", refere o texto.*
 
-
+- [Portugal registou um "excesso de mortalidade" entre março e abril - ZAP](https://zap.aeiou.pt/portugal-registou-um-excesso-mortalidade-marco-abril-320565)
+> *Portugal registou, entre 16 de março e 14 de abril, um “excesso de mortalidade” que atingiu de “forma desproporcionada” pessoas com mais de 75 anos, tendo-se registado 1.255 óbitos acima do expectável, segundo o Barómetro covid-19.*
 
 
 
@@ -892,7 +937,7 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 - [What in the world is actually going on? Document reveals plans, step by step. - YouTube](https://www.youtube.com/watch?v=ZphK_CMUbKg)
 - [UK Column News - 15th April 2020: The Imperial College Bill Gates Connection - YouTube](https://www.youtube.com/watch?v=C3ldtVWKlQI&feature=youtu.be); [Vanessa Beeley - Wikiquote](https://en.wikiquote.org/wiki/Vanessa_Beeley)
 - [Lies, Damned Lies and Coronavirus Statistics - YouTube](https://www.youtube.com/watch?v=k1trzdmwR2M); [Episode 376 – Lies, Damned Lies and Coronavirus Statistics : The Corbett Report](https://www.corbettreport.com/coronastats/)
-
+-  [#CORONAVIRUS UPDATE: Dr. Shiva Ayyadurai and Stefan Molyneux - YouTube](https://www.youtube.com/watch?v=5I46oFxp5L0) (muito bom; relação entre isolamento e falhas no sistema imunitário)
 
 
 
@@ -932,6 +977,63 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 
 - [SARS-CoV-2 infects T lymphocytes through its spike protein-mediated membrane fusion | Cellular & Molecular Immunology](https://www.nature.com/articles/s41423-020-0424-9)
 - [(PDF) Uncanny similarity of unique inserts in the 2019-nCoV spike protein to HIV-1 gp120 and Gag](https://www.researchgate.net/publication/338957445_Uncanny_similarity_of_unique_inserts_in_the_2019-nCoV_spike_protein_to_HIV-1_gp120_and_Gag)
+
+- [Visão | Covid-19: Estes são os maiores quebra-cabeças científicos sobre a pandemia](https://visao.sapo.pt/visaosaude/2020-04-18-covid-19-estes-sao-os-maiores-quebra-cabecas-cientificos-sobre-a-pandemia-mas-tambem-sao-as-questoes-mais-basicas/)
+> ***A mortalidade ainda não é conhecida com precisão**: Há vários cálculos a serem feitos, mas ainda não se chegou a um valor conclusivo. Recentemente, um estudo publicado na **The Lancet estimava que a mortalidade na China estava nos 0,66 por cento. Mas será muito menor se se considerar que há muitos, mas muitos, casos assintomáticos.** Também há quem esteja a comparar com a mortalidade em períodos homólogos. Foi assim que se determinou que, em Itália, o valor atual é o dobro da média de todos os dias. Mas já é certo que a taxa de mortalidade da Covid-19 não será conhecida até que a epidemia termine.*
+
+- [Study Finds Doing This Regularly Is Likely To Prevent COVID-19 Hospitalization | Zero Hedge](https://www.zerohedge.com/health/study-finds-doing-regularly-likely-prevent-covid-19-hospitalization)
+> *Foremost among these is the pervasive American problem of obesity, and the often corresponding disease of diabetes. "Young adults with obesity are more likely to be hospitalized, even if they have no other health problems, studies show," a New York Times report detailed days ago.*
+
+> *Specifically regular exercise is likely to prevent COVID-19 patients from developing severe complications like acute respiratory distress syndrome (ARDS)*
+
+> *"Generally speaking, 30 min moderate intensity exercise per day would be enough to have many of the health benefits," Dr. Yan added. Aerobics, Weight lifting, Running.*
+
+- [Young COVID-Positive Redditors Describe Agony Of Ongoing Symptoms Nearly Two Months After Getting Sick | Zero Hedge](https://www.zerohedge.com/health/young-covid-positive-redditors-describe-agony-symptoms-lasting-nearly-two-months-after)
+> *Based on what we know about this brand new disease, up to half of those who contract it may show no symptoms. Of those who become sick, effects range from no worse than the common cold, to 'worst flu I've ever had,' to requiring hospitalization and oxygen support, to death.*
+
+> *In South Korea, nearly 100 COVID-19 patients deemed 'recovered' had tested positive again, according to Jeong Eun-Kyeong, director of the Korean CDC, adding that the virus may have been reactivated rather than the patients being re-infected."*
+
+- [Coronavírus. 15 dúvidas que (muit)os portugueses ainda têm esclarecidas por profissionais de saúde - Saúde e Medicina - SAPO Lifestyle](https://lifestyle.sapo.pt/saude/saude-e-medicina/artigos/coronavirus-15-duvidas-que-muitos-portugueses-ainda-tem-esclarecidas-por-profissionais-de-saude)
+> *"São fatores de risco a idade avançada e as doenças cardiovasculares no geral", sublinha a médica, que inclui também na lista a diabetes mellitus e as doenças respiratórias.*
+
+> *"Não se incluem aqui as infeções resolvidas sem sequelas no passado nem alergias, rinite ou sinusite", ressalva, todavia. Os pacientes que sofrem de doenças oncológicas também as viram incluídas na listagem dos fatores de risco. "Embora as doenças que estejam em remissão constituam um risco muito mais baixo, tanto menor quanto maior for o tempo de remissão, os doentes sob tratamento atual são os que mais preocupam, exceto no caso do tratamento hormonal no cancro da mama", esclarece ainda Renata Aguiar.*
+
+> *As pessoas que sofram de doenças do foro autoimune e do sistema imunitário e as que façam atualmente medicação imunossupressora e que estejam a tomar medicamentos que debilitam o sistema de defesa do organismo também fazem parte dos grupos de risco. "Reforçamos que, no caso de alguns fatores de risco, como a diabetes e a hipertensão arterial, o bom controlo da doença é essencial, diminuindo a magnitude do aumento de risco", alerta ainda a médica reumatologista.*
+
+> *"Lavar as mãos com água e sabão, vigorosamente, durante pelo menos 20 segundos, é suficiente e muito menos agressivo do que usar outros agentes como álcool e lixívia e o mesmo se passa em relação às superfícies", garante Renata Aguiar.*
+
+> *"Lavar com água e detergente é a melhor opção. Deixem o desinfetante para trazer no bolso quando tiverem impreterivelmente de ir à rua. E deixem o vinagre para temperar a salada", ironiza ainda a reumatologista do Centro Hospitalar do Baixo Vouga.*
+
+> *"Deve vestir roupa com manga comprida e evitar anéis, colares ou brincos", aconselha a especialista.*
+
+> *"Os sapatos que saem à rua devem ser sempre os mesmos e devem ficar do lado de fora da habitação. Não precisam de usar máscara, a menos que estejam infetados ou sejam suspeitos de infeção", informa a reumatologista. "A máscara só faz com que levem mais vezes a mão ao rosto, o que é, entre todos, o comportamento mais arriscado que se pode ter", condena a especialista. "Recordamos que máscaras de pano, cartão ou plástico não oferecem proteção, de todo. As luvas também não são muito úteis, especialmente se mexermos em tudo e mais alguma coisa com elas e lhes tocarmos ao tirá-las", adverte ainda Renata Aguiar.*
+
+- [Investigador português considera pouco provável relação entre BCG e COVID-19 - Atualidade - SAPO Lifestyle](https://lifestyle.sapo.pt/saude/noticias-saude/artigos/investigador-portugues-considera-pouco-provavel-relacao-entre-bcg-e-covid-19)
+> *Miguel Castanho, investigador principal do Instituto de Medicina Molecular João Lobo Antunes (iMM) e Professor da Faculdade de Medicina da Universidade de Lisboa, revela-se cético em relação ao desenvolvimento de uma vacina.*
+
+> ***“não é sequer plausível uma relação direta entre a vacina e a COVID-19, já que a BCG foi desenvolvida contra uma bactéria e a COVID-19 é causada por um vírus**, o SARS-CoV-2". "Qualquer relação, se é que existe, será sempre muito indireta", comenta.*
+
+> *“Durante a fase de entusiasmo em relação à hidroxicloroquina, manifestei reservas e, de facto, agora está a chegar-se à conclusão que não tem o efeito pensado”, recorda, reforçando que há que ter cuidado com as afirmações feitas sobre medicamentos ou vacinas, sem confirmação dos dados.*
+
+> *O futuro permanece incerto, nomeadamente no que diz respeito a uma eventual vacina, mas o investigador considera que as probabilidade a esta associada são “extremamente baixas a curto prazo. Poucas vacinas estão a ser testadas em humanos e o desfecho é imprevisível. Sobretudo, é imprevisível até que ponto a população mais idosa, de maior risco, responderá à vacina. Ainda que alguma delas vingue, a produção em larga escala será um problema em si. Depois da produção, existe ainda o desafio da distribuição a uma escala global”.*
+
+> *Numa altura em que se fala cada vez mais em testar as pessoas curadas, o investigador esclarece que estes testes servem para “saber se persiste a imunidade à doença, pelo menos durante um período razoável”. uma vez que “as pessoas imunes, sejam doentes entretanto curados ou pessoas assintomáticas mas expostas ao vírus, podem regressar à vida ativa e permitir que determinadas empresas e serviços se tornem operacionais”.*
+
+> *“Já temos mais de meio de milhão de pessoas que recuperaram da COVID-19 e os casos reportados de possíveis reinfeções são muito diminutos. Mesmo esses casos estão envoltos em alguma polémica, porque a reinfeção pode ser ilusória, resultado de testes com resultados incorretos. Portanto, não há razão para acreditar que não persista imunidade nas pessoas curadas”.*
+
+> *É provável, considera Miguel Castanho, que o seu comportamento seja sazonal, “mas não se sabe o que poderá trazer este verão. Sendo um vírus que ataca o sistema respiratório, é provável que, tal como no caso da gripe, se verifiquem mais casos no inverno mas o que acontecerá já este verão será muito marcado pela forma como sairmos desta quarentena. Estando a população pouco imunizada, porque se fechou em casa, arriscamos voltar a um ponto perto do ponto inicial quando acabarmos a quarentena”.*
+
+- [Covid-19: Portugal vai começar a utilizar plasma de doentes recuperados. Ensaios clínicos previstos para final de Maio – Executive Digest](https://executivedigest.sapo.pt/covid-19-portugal-vai-comecar-a-utilizar-plasma-de-doentes-recuperados-ensaios-clinicos-previstos-para-final-de-maio/)
+> *Em relação à utilização de plasma de doentes recuperados, o secretário de estado da saúde revela que «sim é verdade, existe uma enorme vontade por partes de grandes instituições, nomeadamente: DGS, Infarmed, Instituto Ricardo Jorge e Instituto Português do sangue e da Transplantação»*
+
+> *O responsável indica que que estão a avaliar diversos factores, nomeadamente a tecnologia e que será criada uma task force, para que sejam validados os ensaios clínicos, que devem iniciar-se em doentes moderados graves. «Queríamos ver se até ao final do mês começávamos os ensaios clínicos», refere.*
+
+> *António Sales indica também que os testes de biologia molecular, anunciados na sexta-feira, são validados pelo Infarmed, «fiáveis, mas não têm nada a ver com os testes rápidos», ainda que utilizem a mesma tecnologia e o mesmo tipo de colheita. Segundo o responsável, devem ser usados em situações de emergência, «até porque são um contingente relativamente limitado para já».*
+
+- [Os sintomas menos conhecidos da COVID-19 que não deve ignorar - Atualidade - SAPO Lifestyle](https://lifestyle.sapo.pt/saude/noticias-saude/artigos/os-sintomas-menos-conhecidos-da-covid-19-que-nao-deve-ignorar)
+> *Os sintomas mais comuns da COVID-19 em Portugal são a tosse (presente em 52% das pessoas com a infeção), febre (37%), dores musculares ou mialgias (27%), cefaleia (25%), fraqueza generalizada (20%) e dispneia ou dificuldade respiratória (15%), segundo dados do último boletim epidemiológico publicado pela Direção-geral da Saúde à data de fecho da edição deste artigo.*
+
+> *A Ordem dos Médicos salienta "que a doença pode ser assintomática, leve, moderada, grave ou muito grave e que, quando se expressa, fá-lo através de quadros clínicos com uma grande diversidade de sintomas", indicando exemplos: febre, tosse, dispneia, odinofagia, cansaço generalizado, mialgias, congestão nasal, mal-estar, cefaleias, náuseas, diarreia, anosmia, disgeusia, entre outros.*
 
 
 
@@ -990,7 +1092,7 @@ UNDERGROUND INFO
 
 > *International Organizations: European Union, Food and Agriculture Organization, UN, World Health Organization*
 
-
+- [EXCLUSIVE: Slog ‘Patsy’ accusations vindicated as France goes on army-enforced, open-ended curfew – The Slog](https://hat4uk.wordpress.com/2020/03/17/exclusive-slog-patsy-accusations-vindicated-as-france-goes-on-army-enforced-open-ended-curfew/)
 
 
 
@@ -1106,6 +1208,28 @@ O COVID-19 ocorreu de forma natural ou é uma experiência ou uma arma biológic
 > *Based on the data Forster and his colleagues have collected, the coronavirus outbreak appears to have started between September 13 and December 7.*
 
 > *He said it is possible the outbreak did not originate in Wuhan, as until January 17, almost all the isolates were type B. In Guangdong, a province about 500 miles from Wuhan, seven of the 11 isolates were type A.*
+
+- [Renowned Microbiologist Claims Wuhan Lab 'Did Absolutely Crazy Things' With Coronavirus | Zero Hedge](https://www.zerohedge.com/health/renowned-microbiologist-claims-wuhan-lab-did-absolutely-crazy-things-coronavirus)
+> *Dr. Peter Chumakov of the Engelhardt Institute of Molecular Biology and Russian Academy of Sciences claims that while the Wuhan scientists' goal in creating the coronavirus was not malicious - instead, they were trying to study the pathogenicity of the virus, according to the Daily Mail.*
+
+> *"In China, scientists at the Wuhan Laboratory have been actively involved in the development of various coronavirus variants for over ten years," he said. "Moreover, they did this, supposedly not with the aim of creating pathogenic variants, but to study their pathogenicity."*
+
+> *'It is interesting that the Chinese and Americans who worked with them published all their works in the open (scientific) press.*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
