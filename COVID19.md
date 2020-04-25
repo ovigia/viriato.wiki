@@ -241,6 +241,10 @@ Bem vindos ao "Brave New World" do "1984"!
 - [Estado de emergência: o que diz o decreto, que implicações tem e quanto tempo dura – Executive Digest](https://executivedigest.sapo.pt/estado-de-emergencia-o-que-diz-o-decreto-que-implicacoes-tem-e-quanto-tempo-dura/)
 - [Estado de emergência: O que tem de estar aberto ou fechado - ZAP](https://zap.aeiou.pt/estado-emergencia-aberto-fechado-314991)
 - [Presidente decide e Parlamento vota prolongamento do estado de emergência - TSF](https://www.tsf.pt/portugal/politica/presidente-decide-e-parlamento-vota-prolongamento-do-estado-de-emergencia-12076910.html)
+- [Here Are The Key Dates As The World Reopens From The Coronavirus Coma | Zero Hedge](https://www.zerohedge.com/health/here-are-key-dates-world-reopens-coronavirus-coma)
+
+
+
 
 
 
@@ -477,6 +481,16 @@ Como o cão de Pavlov...[Condicionamento clássico – Wikipédia, a enciclopéd
 - [A Opinião de Adolfo Mesquita Nunes - A vigilância do Estado de Emergência - TSF](https://www.tsf.pt/programa/a-opiniao-de-adolfo-mesquita-nunes/emissao/a-vigilancia-do-estado-de-emergencia-12106450.html)
 - [Praias vão ter lotação máxima com fuzileiros a vigiar e torniquetes](https://zap.aeiou.pt/praias-lotacao-maxima-fuzileiros-torniquetes-321073)
 > *Está a ser preparado um manual para o regresso das pessoas às praias, a partir do momento em que se comecem a aliviar as medidas de confinamento, e é certo que a entrada dos banhistas vai ser controlada. A Polícia Marítima deverá contar com o apoio dos fuzileiros da Marinha na supervisão das regras e poderá haver torniquetes à entrada para impedir o excesso de pessoas.*
+
+- [DEPARTMENT OF HEALTH AND HUMAN SERVICES Office of the Secretary](https://www.phe.gov/Preparedness/legal/prepact/Pages/COVID19.aspx)
+>  *SUMMARY:  The Secretary is issuing this Declaration pursuant to section 319F-3 of the Public Health Service Act (42 U.S.C. 247d-6d) **to provide liability immunity for activities related to medical countermeasures against COVID-19**. DATES:  The Declaration is effective as of February 4, 2020.*
+
+
+
+
+
+
+
 
 
 
@@ -899,7 +913,12 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 - [Portugal registou um "excesso de mortalidade" entre março e abril - ZAP](https://zap.aeiou.pt/portugal-registou-um-excesso-mortalidade-marco-abril-320565)
 > *Portugal registou, entre 16 de março e 14 de abril, um “excesso de mortalidade” que atingiu de “forma desproporcionada” pessoas com mais de 75 anos, tendo-se registado 1.255 óbitos acima do expectável, segundo o Barómetro covid-19.*
 
+- [Pandemia de covid-19 deixa mais de 4 mil cancros por diagnosticar - ZAP](https://zap.aeiou.pt/covid-4-mil-cancros-diagnosticar-321206)
+> *A pandemia de covid-19 está a levar a que os cuidados oncológicos sejam descurados. Previsões apontam que haja mais de 4 mil pessoas com cancro sem saber.*
 
+> *“No último mês, desde que o Governo decidiu suspender tudo o que não fosse urgente, estão congelados mais de dez milhões de atos só para utentes do SNS e mais de 20 milhões se incluirmos os beneficiários de subsistemas de saúde, como a ADSE”, disse Abel Bruno Henriques, secretário-geral da Federação Nacional dos Prestadores de Cuidados de Saúde.*
+
+> *“Produzimos mais de 90% dos atos em ambulatório, portanto o SNS está congelado. Temos contabilizada uma redução de 80% nas análises clínicas, 95% na imagiologia e 100% em exames de cardiologia ou de gastrenterologia, como endoscopias ou colonoscopias, por exemplo”, acrescentou, em declarações ao Expresso. As únicas áreas que se mantêm são a diálise e a radioterapia.*
 
 
 
@@ -938,6 +957,14 @@ In other words, a new infection – as measured by the COVID-19 test – does no
 - [UK Column News - 15th April 2020: The Imperial College Bill Gates Connection - YouTube](https://www.youtube.com/watch?v=C3ldtVWKlQI&feature=youtu.be); [Vanessa Beeley - Wikiquote](https://en.wikiquote.org/wiki/Vanessa_Beeley)
 - [Lies, Damned Lies and Coronavirus Statistics - YouTube](https://www.youtube.com/watch?v=k1trzdmwR2M); [Episode 376 – Lies, Damned Lies and Coronavirus Statistics : The Corbett Report](https://www.corbettreport.com/coronastats/)
 -  [#CORONAVIRUS UPDATE: Dr. Shiva Ayyadurai and Stefan Molyneux - YouTube](https://www.youtube.com/watch?v=5I46oFxp5L0) (muito bom; relação entre isolamento e falhas no sistema imunitário)
+- [Gates Foundation Behind Completely WRONG Coronavirus "Death Toll" Numbers - YouTube](https://www.youtube.com/watch?v=jYZjW11EiHI)
+
+
+
+
+
+
+
 
 
 
@@ -1093,6 +1120,46 @@ UNDERGROUND INFO
 > *International Organizations: European Union, Food and Agriculture Organization, UN, World Health Organization*
 
 - [EXCLUSIVE: Slog ‘Patsy’ accusations vindicated as France goes on army-enforced, open-ended curfew – The Slog](https://hat4uk.wordpress.com/2020/03/17/exclusive-slog-patsy-accusations-vindicated-as-france-goes-on-army-enforced-open-ended-curfew/)
+
+- [Is W.H.O. Director Tedros a Terrorist? Global Ties to Bill Gates, Clinton Foundation, Dr. Fauci, China and Genocide](https://healthimpactnews.com/2020/is-w-h-o-director-tedros-a-terrorist-global-ties-to-bill-gates-clinton-foundation-dr-fauci-china-and-genocide/)
+> *So who is this man who supposedly has our destiny in his hands?*
+
+> *Born on March 3rd, 1965 in Asmara (Ethiopia), Tedros Adhanom Ghebreyesus was elected Director-General of the WHO in 2017.*
+
+> *He holds a B.Sc. in Biology from the University of Asmara in Eritrea and a PhD in Community Health from the University of Nottingham in the United Kingdom in 2000 and served as Ethiopia’s Health Minister from 2005 to 2012.*
+
+> *From **2009 to 2011, Tedros Ghebreyesus was also the Director of the Global Fund, a program to fight AIDS, tuberculosis and malaria, initiated by the Bill & Melinda Gates Foundation, as well as the head of the UNAIDS Program Coordinating Board**.*
+
+> *A **member of the Board of the GAVI Alliance for Immunization, Tedros Ghebreyesus was further closely associated with the Clinton Foundation and the Clinton AIDS Initiative (CHAI)**.*
+
+> ***Ghebreyesus’ political career began at the politburo of the Tigray People’s Liberation Front (TPFL), a terrorist organization of the Tigray minority ethnic group (6% of the Ethiopian population)**, listed in the U.S. Homeland Security Global Terrorism Database for a series of kidnappings, bombings and armed robberies. Amnesty International denounced its political violence for decades.*
+
+> *But Tedros Ghebreyesus is also known for covering up of several cholera outbreaks in Ethiopia (2006, 2009, 2011), by relabeling them “Acute Watery Diarrhea” (AWD). The same scenario was repeated in 2009 and 2011, even under his WHO leadership, when he ignored a massive outbreak in Sudan, Ethiopia’s conflicting neighbor, according to an open letter signed by a team of U.S. doctors and Genocide Watch.*
+
+> ***The Global Fund is a partnership led by the Bill and Melinda Gates Foundation to fight AIDS, Tuberculosis and Malaria. In July 2009, Tedros was elected Board Chair of the Fund for a two-year term**.*
+
+> *In fact, this “northern agenda” was very much aligned with the priorities of the **Global Health Security Agenda, promoted by WHO’s four main funders and influencers: the Bill and Melinda Gates Foundation (14%), the United States (24%), the U.K. (11%) and GAVI, the Global Alliance for Vaccines and Immunization which was again mainly funded by Gates (17%), the U.S. (11%) and the U.K. (31%)**.*
+
+- [Bill Gates Gives to the Rich (Including Himself) | The Nation](https://www.thenation.com/article/society/bill-gates-foundation-philanthropy/)
+> *Bill Gates met multiple times with convicted sex offender Jeffrey Epstein to discuss collaborating on charitable activities, from which Epstein stood to generate millions of dollars in management fees.*
+
+> *Describing his approach by turns as “creative capitalism” and “catalytic philanthropy,”  (...) new model of charity in which the most direct beneficiaries are sometimes not the world’s poor but the world’s wealthiest.*
+
+> *Through an investigation of more than 19,000 charitable grants the Gates Foundation has made over the last two decades, **The Nation has uncovered close to $2 billion in tax-deductible charitable donations to private companies—including some of the largest businesses in the world, such as GlaxoSmithKline, Unilever, IBM, and NBC Universal Media** (...) **developing financial products for Muslim consumers**.*
+
+> *This charitable donation is a small part of the $250 million the foundation has given to media companies and other groups to influence the news.*
+
+> *The Nation found close to $250 million in charitable grants from the Gates Foundation to companies in which the **foundation holds corporate stocks and bonds: Merck, Novartis, GlaxoSmithKline, Vodafone, Sanofi, Ericsson, LG, Medtronic, Teva, and numerous start-ups***
+
+> *By Bill and Melinda Gates’s estimations, they have seen an 11 percent tax savings on their $36 billion in charitable donations through 2018, resulting in around $4 billion in avoided taxes.*
+
+- [Family relationship of Bill Gates and Nelson Rockefeller via Stephen Gifford](https://famouskin.com/famous-kin-chart.php?name=34818+bill+gates&kin=14634+nelson+rockefeller&via=68483+stephen+gifford)
+
+
+
+
+
+
 
 
 
@@ -1379,6 +1446,44 @@ O COVID-19 ocorreu de forma natural ou é uma experiência ou uma arma biológic
 
 - [The Double Life of Robert X. Cringely | WIRED](https://www.wired.com/1998/12/cringely/)
 > *He has also called **Bill Gates a megalomaniac** and **Steve Jobs a sociopath**, comparing them - vis-à-vis each other's managerial auras - to Stalin versus Hitler.*
+
+- [Re: Polio eradication: a complex end game | The BMJ](https://www.bmj.com/content/344/bmj.e2398/rr/578260)
+> *The history continued repeating itself all over the world wherever the poliomyelitis vaccines were used. Paralysis developed after both injectable and oral polio vaccines.*
+
+> *It comes as no surprise that the most recent mass polio vaccination programs fuelled by Bill and Melinda Gates Foundation resulted in increased cases of VAPP. In India, two paediatricians, Dr Neetu Vashisht and Dr Jacob Pulliel of the Department of Paediatrics of St Stephens Hospital in Delhi noted that another major ethical issue raised by the campaign is the failure to thoroughly investigate the increase in incidence “of non-polio acute flaccid paralysis (NPAFP)” in areas where many doses of vaccine were used, while noting that these cases are clinically indistinguishable from polio paralysis and twice as deadly.*
+
+> *They also noted that while India was declared polio-free in 2011, at the same time there were 47500 cases of NPAFP, which increased in direct proportion to the number of polio vaccine doses received. Independent studies showed that children identified with NPAFP “were at more than twice the risk of dying than those with wild polio infection”.*
+
+> *According to their report, nationally, the NPAFP rate is now twelve times higher than expected. In the states of Uttar Pradesh and Bihar – which have pulse polio vaccination every month – the NPAFP rate is 25 and 35 fold higher than the international norms (Ramesh Shankar, Mumbai 2012).*
+
+- [Toxic Agriculture and the Gates Foundation - CounterPunch.org](https://www.counterpunch.org/2020/03/02/toxic-agriculture-and-the-gates-foundation/)
+    - [Gated Development - is the Gates Foundation always a force for good? | Global Justice Now](https://www.globaljustice.org.uk/resources/gated-development-gates-foundation-always-force-good)
+    - https://www.globaljustice.org.uk/sites/default/files/files/resources/gjn_gates_report_june_2016_web_final_version_2.pdf
+> *The **Bill and Melinda Gates Foundation was launched in 2000 and has $46.8 billion in assets** (December 2018). It is the largest charitable foundation in the world and distributes more aid for global health than any government.*
+
+> ***The Gates Foundation is a major funder of the CGIAR system** (formerly the Consultative Group for International Agricultural Research) – a global partnership whose stated aim is to strive for a food-secured future.*
+
+> *“The Gates Foundation has rapidly become the most influential actor in the world of global health and agricultural policies, but there’s no oversight or accountability in how that influence is managed.”*
+
+> *Curtis describes **how the foundation is working with US agri-commodity trader Cargill in an $8 million project to “develop the soya value chain” in southern Africa. Cargill is the biggest global player in the production of and trade in soya with heavy investments in South America where GM soya monocrops** (and associated agrochemicals) have displaced rural populations and caused health problems and environmental damage.*
+
+> ***The Gates foundation is also supporting projects involving other chemical and seed corporations, including DuPont, Syngenta and Bayer.** It is effectively promoting a model of industrial agriculture, the increasing use of agrochemicals and patented seeds, the privatisation of extension services and a very large focus on genetically modified crops. **What the Gates Foundation is doing is part of the Alliance for a Green Revolution in Africa (AGRA) initiative***
+
+> *Mason notes that the **Gates Foundation is a heavy pusher of agrochemicals and patented seeds. She adds that the Gates Foundation is also reported to be collaborating in Bayer’s promotion of “new chemical approaches” and “biological crop protection”** (i.e. encouraging agrochemical sales and GM crops) in the Global South.*
+
+> *In her open 19-page letter, ‘Why Don’t Pesticides Feature in the WHO-UNICEF-Lancet Commission?’ (...) **42 authors names are attached to the report and Mason says that in one way or another via the organisations they belong to, many (if not most) have received funding from the Bill and Melinda Gates Foundation. The Gates Foundation is a prominent funder of the World Health Organization and UNICEF. Gates has been the largest or second largest contributor to the WHO’s budget in recent years. His foundation provided 11% of the WHO’s entire budget in 2015, which is 14 times greater than the UK government’s contribution**.*
+
+> *While **Bill Gates promotes a chemical-intensive model of agriculture that dovetails with the needs and value chains of agri-food conglomerates (...) health-related impacts of glyphosate in numerous previous reports and in her open letter to Costello again refers to peer-reviewed studies and official statistics which indicate that glyphosate affects the gut microbiome and is responsible for a global metabolic health crisis provoked by an obesity epidemic. Moreover, she presents evidence that glyphosate causes epigenetic changes in humans and animals – diseases skip a generation then appear.***
+
+
+
+
+
+
+
+
+
+
 
 
 
