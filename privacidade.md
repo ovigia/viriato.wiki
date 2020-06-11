@@ -316,6 +316,310 @@ Torrents e open directories
 * [StevenBlack/hosts: Extending and consolidating hosts files from several well-curated sources like adaway.org, mvps.org, malwaredomainlist.com, someonewhocares.org, and potentially others. You can optionally invoke extensions to block additional sites by category.](https://github.com/StevenBlack/hosts)
 * 
 
+## Últimas addons Firefox
+
+```
+Informações básicas da aplicação
+--------------------------------
+
+Nome: Firefox
+Versão: 77.0.1
+ID da compilação: 20200602222727
+ID de distribuição:
+Canal de atualização: release
+Agente do utilizador: Mozilla/5.0 (X11; Linux x86_64; rv:77.0) Gecko/20100101 Firefox/77.0
+SO: Linux 3.10.0-1062.9.1.el7.x86_64
+Multi-processamento de janelas: 1/1 Ativado por predefinição
+Processos remotos: 9
+Políticas empresariais: Inativas
+Chave do serviço de localização da Google: Encontrada
+Chave do Google Safebrowsing: Encontrada
+Chave do serviço de localização da Mozilla: Encontrada
+Modo de segurança: false
+
+Extensões
+---------
+
+Nome: Absolute Enable Right Click & Copy
+Versão: 1.3.8
+Ativa: true
+ID: {9350bc42-47fb-4598-ae0f-825e3dd9ceba}
+
+Nome: Alternate Tube Redirector
+Versão: 1.3
+Ativa: true
+ID: alternate-tube-redirector-addon@2vek.com
+
+Nome: Amazon.co.uk
+Versão: 1.1
+Ativa: true
+ID: amazon@search.mozilla.org
+
+Nome: Amazon.com
+Versão: 1.1
+Ativa: true
+ID: amazondotcom@search.mozilla.org
+
+Nome: Auto Tab Discard
+Versão: 0.3.5.2
+Ativa: true
+ID: {c2c003ee-bd69-42a2-b0e9-6f34222cb046}
+
+Nome: Behind The Overlay
+Versão: 0.1.6
+Ativa: true
+ID: jid1-Y3WfE7td45aWDw@jetpack
+
+Nome: Bing
+Versão: 1.1
+Ativa: true
+ID: bing@search.mozilla.org
+
+Nome: ClearURLs
+Versão: 1.18.1
+Ativa: true
+ID: {74145f27-f039-47ce-a470-a662b129930a}
+
+Nome: Container Tabs Sidebar
+Versão: 0.3.4
+Ativa: true
+ID: containertabssidebar@maciekmm.net
+
+Nome: Containerise
+Versão: 3.7.0
+Ativa: true
+ID: containerise@kinte.sh
+
+Nome: Cookie AutoDelete
+Versão: 3.3.1
+Ativa: true
+ID: CookieAutoDelete@kennydo.com
+
+Nome: Copy Selection as Markdown
+Versão: 0.19.0
+Ativa: true
+ID: {db9a72da-7bc5-4805-bcea-da3cb1a15316}
+
+Nome: Copy URL To Clipboard
+Versão: 5.0.2
+Ativa: true
+ID: url2clipboard@asamuzak.jp
+
+Nome: Copycat
+Versão: 2.4.4
+Ativa: true
+ID: {b38ae201-dd94-40f3-aa1d-04e68c8b9df3}
+
+Nome: Dark Background and Light Text
+Versão: 0.7.2
+Ativa: true
+ID: jid1-QoFqdK4qzUfGWQ@jetpack
+
+Nome: De-Mainstream YouTube™
+Versão: 1.0.5
+Ativa: true
+ID: {589aa6cc-1b91-4078-819f-44b88b845452}
+
+Nome: Decentraleyes
+Versão: 2.0.14
+Ativa: true
+ID: jid1-BoFifL9Vbdl2zQ@jetpack
+
+Nome: DuckDuckGo
+Versão: 1.0
+Ativa: true
+ID: ddg@search.mozilla.org
+
+Nome: eBay
+Versão: 1.0
+Ativa: true
+ID: ebay@search.mozilla.org
+
+Nome: enhanced-h264ify
+Versão: 2.1.0
+Ativa: true
+ID: {9a41dee2-b924-4161-a971-7fb35c053a4a}
+
+Nome: Enhancer for YouTube™
+Versão: 2.0.101
+Ativa: true
+ID: enhancerforyoutube@maximerf.addons.mozilla.org
+
+Nome: EPUBReader
+Versão: 2.0.9
+Ativa: true
+ID: {5384767E-00D9-40E9-B72F-9CC39D655D6F}
+
+Nome: Facebook Container NewAlexandria
+Versão: 2.2
+Ativa: true
+ID: @contain-facebook-newalexandria
+
+Nome: Feedbro
+Versão: 4.3.2
+Ativa: true
+ID: {a9c2ad37-e940-4892-8dce-cd73c6cbbc0c}
+
+Nome: Firefox Multi-Account Containers
+Versão: 6.2.5
+Ativa: true
+ID: @testpilot-containers
+
+Nome: Gibiru for Firefox
+Versão: 1.0.4
+Ativa: true
+ID: {4803117b-3ce7-45b3-92dd-4f5cdece86fe}
+
+Nome: Google
+Versão: 1.0
+Ativa: true
+ID: google@search.mozilla.org
+
+Nome: Nord Theme
+Versão: 1.3
+Ativa: true
+ID: {26e789e7-acf2-4346-9381-ad473c245e43}
+
+Nome: NoScript
+Versão: 11.0.31
+Ativa: true
+ID: {73a6fe31-595d-460b-a920-fcc0f8843232}
+
+Nome: Priberam
+Versão: 1.2
+Ativa: true
+ID: priberam@search.mozilla.org
+
+Nome: Privacy Possum
+Versão: 2019.7.18
+Ativa: true
+ID: woop-NoopscooPsnSXQ@jetpack
+
+Nome: Reader View
+Versão: 0.3.9
+Ativa: true
+ID: {2495d258-41e7-4cd5-bc7d-ac15981f064e}
+
+Nome: Save PDF
+Versão: 0.1
+Ativa: true
+ID: {077f4ca9-a296-4624-9524-4e9b3835f512}
+
+Nome: server-spy
+Versão: 1.2
+Ativa: true
+ID: {304aab2b-aa32-4cda-a7d6-42287db16a34}
+
+Nome: Simple Translate
+Versão: 2.3.0
+Ativa: true
+ID: simple-translate@sienori
+
+Nome: SingleFile
+Versão: 1.17.47
+Ativa: true
+ID: {531906d3-e22f-4a6c-a102-8057b88a1a63}
+
+Nome: Smart HTTPS
+Versão: 0.3.0
+Ativa: true
+ID: {b3e677f4-1150-4387-8629-da738260a48e}
+
+Nome: Startpage.com: pesquisa privada
+Versão: 1.3.0
+Ativa: true
+ID: {20fc2e06-e3e4-4b2b-812b-ab431220cada}
+
+Nome: Stylus
+Versão: 1.5.11
+Ativa: true
+ID: {7a7a4a92-a2a0-41d1-9fd7-1e92480d612d}
+
+Nome: Switch to audible tab
+Versão: 0.0.7
+Ativa: true
+ID: {0cd726db-f954-44f2-bf4f-7ed0de734de2}
+
+Nome: Temporary Containers
+Versão: 1.8
+Ativa: true
+ID: {c607c8df-14a7-4f28-894f-29e8722976af}
+
+Nome: Tree Tabs
+Versão: 1.9.3
+Ativa: true
+ID: TreeTabs@jagiello.it
+
+Nome: Twitter
+Versão: 1.0
+Ativa: true
+ID: twitter@search.mozilla.org
+
+Nome: uBlock Origin
+Versão: 1.27.10
+Ativa: true
+ID: uBlock0@raymondhill.net
+
+Nome: Web Archives
+Versão: 2.0.1
+Ativa: true
+ID: {d07ccf11-c0cd-4938-a265-2a4d6ad01189}
+
+Nome: Wikipedia (pt)
+Versão: 1.0
+Ativa: true
+ID: wikipedia@search.mozilla.org
+
+Nome: Worldwide Radio
+Versão: 4.1
+Ativa: true
+ID: worldwide@radio
+
+Nome: zim-clip
+Versão: 1.3
+Ativa: true
+ID: zim-clip@omacronides.com
+
+Nome: Dark Reader
+Versão: 4.9.9
+Ativa: false
+ID: addon@darkreader.org
+
+Nome: Invidition
+Versão: 0.16.0
+Ativa: false
+ID: {e824f0e4-72f7-4295-8879-d8ff4bf348d2}
+
+Nome: Joplin Web Clipper
+Versão: 1.0.25
+Ativa: false
+ID: {8419486a-54e9-11e8-9401-ac9e17909436}
+
+Nome: OD-Search
+Versão: 1.2
+Ativa: false
+ID: {bda7d743-06f5-4628-bcf7-7a847293a0b3}
+
+Nome: QOwnNotes Web Companion
+Versão: 20.5.0
+Ativa: false
+ID: WebCompanion@qownnotes.org
+
+Nome: Save Page WE
+Versão: 18.0
+Ativa: false
+ID: savepage-we@DW-dev
+
+Nome: Tab Session Manager
+Versão: 6.0.0
+Ativa: false
+ID: Tab-Session-Manager@sienori
+
+Nome: Vim Vixen
+Versão: 0.29
+Ativa: false
+ID: vim-vixen@i-beam.org
+```
 
 
 
