@@ -14,8 +14,8 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 
 ## IPFS
 
-- 
-- [Awesome IPFS](ipns://awesome.ipfs.io/)
+- [IPFS](https://ipfs.io/) ; ipns://ipfs.io/
+- Awesome IPFS ipns://awesome.ipfs.io/
 - [The Complete Beginner's Guide to Deploying Your First Static Website to IPFS - DEV Community](https://dev.to/agentofuser/the-complete-beginner-s-guide-to-deploying-your-first-static-website-to-ipfs-33po)
 
 
