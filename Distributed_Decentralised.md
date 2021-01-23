@@ -7,4 +7,6 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 - [DTube](https://d.tube/)
 - [DLive · Live Stream on Blockchain](https://dlive.tv/)
 
+
 - [Scuttlebutt](https://scuttlebutt.nz/get-started/)
+- [Searx instances](https://searx.space/)
