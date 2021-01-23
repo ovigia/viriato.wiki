@@ -27,8 +27,12 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 ## Privacidade
 
 - [Privacidade.Digital – Criptografia Contra a Vigilância Global em Massa](https://www.privacidade.digital/)
-- [PrivacyTools - Encryption Against Global Mass Surveillance](https://www.privacytools.io/)
+- [Diga não ao PRISM, o programa mundial de vigilância de dados da NSA. - PRISM Break](https://prism-break.org/pt/)
 - [Opt out of global data surveillance programs like PRISM, XKeyscore, and Tempora - PRISM Break - PRISM Break](https://prism-break.org/en/)
+- [PrivacyTools - Encryption Against Global Mass Surveillance](https://www.privacytools.io/)
+- [Privacy Tools - How to Restore Your Online Privacy in 2021](https://restoreprivacy.com/privacy-tools/)
+
+
 
 
 ## Browsers
