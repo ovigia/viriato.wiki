@@ -17,6 +17,11 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 - [IPFS](https://ipfs.io/) ; ipns://ipfs.io/
 - Awesome IPFS ipns://awesome.ipfs.io/
 - [The Complete Beginner's Guide to Deploying Your First Static Website to IPFS - DEV Community](https://dev.to/agentofuser/the-complete-beginner-s-guide-to-deploying-your-first-static-website-to-ipfs-33po)
+- [IPFS Browser](https://ipfsbrowser.com/)
+- [Are we distributed yet?](https://arewedistributedyet.com/)
+- [ipfs/in-web-browsers: Tracking the endeavor towards getting web browsers to natively support IPFS.](https://github.com/ipfs/in-web-browsers)
+- [Beaker Browser](https://beakerbrowser.com/)
+- [Compare Webs | dWebs](https://dwebx.org/compare-webs.html)
 
 
 ## Privacidade
