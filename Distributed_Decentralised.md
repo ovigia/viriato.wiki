@@ -9,6 +9,7 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 
 
 - [Scuttlebutt](https://scuttlebutt.nz/get-started/)
+- [List of search engines - Wikipedia](https://en.wikipedia.org/wiki/List_of_search_engines#Metasearch_engines)
 - [Searx instances](https://searx.space/)
 
 
