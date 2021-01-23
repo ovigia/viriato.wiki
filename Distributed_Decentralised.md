@@ -31,6 +31,7 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 - [Opt out of global data surveillance programs like PRISM, XKeyscore, and Tempora - PRISM Break - PRISM Break](https://prism-break.org/en/)
 - [PrivacyTools - Encryption Against Global Mass Surveillance](https://www.privacytools.io/)
 - [Privacy Tools - How to Restore Your Online Privacy in 2021](https://restoreprivacy.com/privacy-tools/)
+- [The ultimate Online Privacy Test Resource List - gHacks Tech News](https://www.ghacks.net/2015/12/28/the-ultimate-online-privacy-test-resource-list/)
 
 
 
