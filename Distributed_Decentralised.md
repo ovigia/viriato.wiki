@@ -13,6 +13,16 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 - [Searx instances](https://searx.space/)
 
 
+## Social Media
+
+- [Fediverse - Wikipedia](https://en.wikipedia.org/wiki/Fediverse)
+- [Comparison of microblogging and similar services - Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_microblogging_and_similar_services)
+- [Comparison of software and protocols for distributed social networking - Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking)
+- [ActivityPub - Wikipedia](https://en.wikipedia.org/wiki/ActivityPub)
+
+- [Traboone Social](https://traboone.com/)
+- [Gleasonator](https://gleasonator.com/)
+
 ## IPFS
 
 - [IPFS](https://ipfs.io/) ; ipns://ipfs.io/
