@@ -23,6 +23,9 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 - [Traboone Social](https://traboone.com/)
 - [Gleasonator](https://gleasonator.com/)
 
+## Intances
+- [Zotum](https://zotum.net/register)
+
 ## IPFS
 
 - [IPFS](https://ipfs.io/) ; ipns://ipfs.io/
