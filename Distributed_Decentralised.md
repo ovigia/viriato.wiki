@@ -20,11 +20,12 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 - [Comparison of software and protocols for distributed social networking - Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking)
 - [ActivityPub - Wikipedia](https://en.wikipedia.org/wiki/ActivityPub)
 
-- [Traboone Social](https://traboone.com/)
-- [Gleasonator](https://gleasonator.com/)
+
 
 ## Intances
 - [Zotum](https://zotum.net/register)
+- [Traboone Social](https://traboone.com/)
+- [Gleasonator](https://gleasonator.com/)
 
 ## IPFS
 
