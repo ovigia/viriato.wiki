@@ -19,6 +19,7 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 - [Comparison of microblogging and similar services - Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_microblogging_and_similar_services)
 - [Comparison of software and protocols for distributed social networking - Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking)
 - [ActivityPub - Wikipedia](https://en.wikipedia.org/wiki/ActivityPub)
+- [The e-mail messenger - Delta Chat](https://delta.chat/en/)
 
 
 
