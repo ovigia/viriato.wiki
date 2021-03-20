@@ -13,6 +13,7 @@ Relativamente a telemóveis/spyphones ver a página [Mobile](./mobile)
 - [Aplicações](#Aplicações)
 - [Motores de busca](#Motores-de-busca)
 - [DNS e SSL](#DNS-e-SSL)
+- [addblocks](#addblocks)
 
 >In 2013, Edward Snowden blew the whistle on the systematic US spy program he helped to architect. Perhaps the largest revelation to come out of the trove of documents he released were the details of **PRISM, an NSA program that collects internet communications data from US telecommunications companies like Microsoft, Yahoo, Google, Facebook and Apple. The data collected included audio and video chat logs, photographs, emails, documents and connection logs of anyone using the services of 9 leading US internet companies.** PRISM benefited from changes to FISA that allowed warrantless domestic surveillance of any target without the need for probable cause. Bill Binney, former US intelligence official, explains how, for instances **where corporate control wasn’t achievable, the NSA enticed third party countries to clandestinely tap internet communication lines on the internet backbone via the RAMPART-A program.
 What this means is that the NSA was able to assemble near complete dossiers of all web activity carried out by anyone using the internet.**
@@ -621,7 +622,10 @@ Ativa: false
 ID: vim-vixen@i-beam.org
 ```
 
+### addblocks
 
+- [hectorm/hblock: Improve your security and privacy by blocking ads, tracking and malware domains.](https://github.com/hectorm/hblock)
+- [StevenBlack/hosts: Consolidating and extending hosts files from several well-curated sources. You can optionally pick extensions to block pornography, social media, and other categories.](https://github.com/StevenBlack/hosts)
 
 
 
