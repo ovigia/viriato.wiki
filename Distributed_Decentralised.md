@@ -11,6 +11,7 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 - [Scuttlebutt](https://scuttlebutt.nz/get-started/)
 - [List of search engines - Wikipedia](https://en.wikipedia.org/wiki/List_of_search_engines#Metasearch_engines)
 - [Searx instances](https://searx.space/)
+- [procurX](https://procurx.pt/)
 
 
 ## Social Media
@@ -20,6 +21,7 @@ redes distribuídas (menos vulnerável) e descentralisadas.
 - [Comparison of software and protocols for distributed social networking - Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking)
 - [ActivityPub - Wikipedia](https://en.wikipedia.org/wiki/ActivityPub)
 - [The e-mail messenger - Delta Chat](https://delta.chat/en/)
+- [Converse | xmpp](https://conversejs.org/fullscreen.html)
 
 
 
