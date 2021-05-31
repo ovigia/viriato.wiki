@@ -294,7 +294,11 @@ Não uso o duckduckgo (ddg), **principalmente** porque está alojado nos EUA e c
 8. [Search Engines | PrivacyTools](https://www.privacytools.io/providers/search-engines/)
 9. [search.privacytools.io](https://search.privacytools.io/)
 10. [PRVCY searx](https://searx.prvcy.eu/)
-
+11. [MetaGer: Privacy Protected Search & Find](https://metager.org/)
+12. [Mojeek](https://www.mojeek.com/)
+13. [Gibiru – Protecting your privacy since 2009](https://gibiru.com/)
+14. [peekier](https://peekier.com/)
+15. [Presearch](https://presearch.org/)
 
 _**Outros**_  
 Torrents e open directories		
